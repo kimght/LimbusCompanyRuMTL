@@ -3300,6 +3300,370 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1011701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Свежевание",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[DefeatDuel] Получает <color=#366ffb>OЗ Щита</color> в размере 5% от своих максимальных <color=#00ff9c>ОЗ</color> и повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration:`Тремор`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Свежевание",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на 10% больше урона</style>\n[DefeatDuel] Получает <color=#366ffb>OЗ Щита</color> в размере 5% от своих максимальных <color=#00ff9c>ОЗ</color> и повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <style=\"highlight\">2</style> [Vibration:`Тремора`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Свежевание",
+          "desc": "<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`] на цели (До 3)</style>\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на <style=\"highlight\">20%</style> больше урона\n[DefeatDuel] Получает <color=#366ffb>OЗ Щита</color> в размере 5% от своих максимальных <color=#00ff9c>ОЗ</color> и повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <style=\"highlight\">3</style> [Vibration:`Тремора`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разделение",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 3 и более [BulletJoesu:`Заключённых`] наносит 1 [HitTakeDamageUp:`Уязвимость к Дробящему урону`] (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Тратит 3 [BulletJoesu:`Заключённых`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Разделение",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на 10% больше урона</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 3 и более [BulletJoesu:`Заключённых`] наносит 1 [HitTakeDamageUp:`Уязвимость к Дробящему урону`] (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Тратит 3 [BulletJoesu:`Заключённых`]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Разделение",
+          "desc": "<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`]</style>\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на <style=\"highlight\">20%</style> больше урона",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 3 и более [BulletJoesu:`Заключённых`] наносит 1 [HitTakeDamageUp:`Уязвимость к Дробящему урону`] (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Тратит 3 [BulletJoesu:`Заключённых`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">2</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Кожа, скрученная в мозговом жире: стиль первородного греха",
+          "desc": "[BeforeUse] Если имеется 6 [BulletJoesu:`Заключённых`], то этот навык атакует [WideAreaRampage:`Нефокусированным залпом`] и получает +2 к Количеству целей (Единожды за ход)\n\n[WhenUse] Сила монет +1 против целей с 6 и более единицами в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`]\n[WhenUse] Тратит 5 единиц счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +2 к Итоговой силе\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на 10% больше урона\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × 20)% больше урона (В фокусированных битвах считаются Части)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Тратит 6 [BulletJoesu:`Заключённых`]"
+                },
+                {
+                  "desc": "Эта монета попадает по всем целям навыка независимо от эффекта [WideAreaRampage:`Нефокусированного залпа`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Кожа, скрученная в мозговом жире: стиль первородного греха",
+          "desc": "[BeforeUse] Если имеется 6 [BulletJoesu:`Заключённых`], то этот навык атакует [WideAreaRampage:`Нефокусированным залпом`] и получает +2 к Количеству целей (Единожды за ход)\n\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Тратит 5 единиц счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +2 к Итоговой силе\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на <style=\"highlight\">20%</style> больше урона\n[WhenUse] Наносит на (Излишнее Количество целей этого навыка по сравнению с фактическим × <style=\"highlight\">30</style>)% больше урона (В фокусированных битвах считаются Части)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Тратит 6 [BulletJoesu:`Заключённых`]"
+                },
+                {
+                  "desc": "Эта монета попадает по всем целям навыка независимо от эффекта [WideAreaRampage:`Нефокусированного залпа`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">2</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<size=120%>К</size>ОНТРОЛЬНЫЙ<size=120%>Н</size>АДЗОР<size=120%>Д</size>ЛЯ<size=120%>К</size>ОНТРОЛЯ",
+          "desc": "[CanDuelGuard:`Блок столкновением`]\n\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)\n[WhenUse] Сила монет +1 за каждые 2 [MoodooJoesu:`Дублёных заключённых`] на атакующем (До 3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "<size=120%>К</size>ОНТРОЛЬНЫЙ<size=120%>Н</size>АДЗОР<size=120%>Д</size>ЛЯ<size=120%>К</size>ОНТРОЛЯ",
+          "desc": "[CanDuelGuard:`Блок столкновением`]\n\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)\n[WhenUse] Сила монет +1 за каждые 2 [MoodooJoesu:`Дублёных заключённых`] на атакующем (До 3)\n\n<style=\"highlight\">[StartDuel] Получает 1 [RuleSanction:`<size=120%>Н</size>АСИЛИЕ<size=120%>З</size>А<size=120%>Н</size>АРУШЕНИЕ<size=120%>П</size>РАВИЛ`] (Единожды за ход)</style>\n<style=\"highlight\">[WinDuel] Наносит атаковавшему 1 [RuleViolation] (Единожды за ход)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "<size=120%>К</size>ОНТРОЛЬНЫЙ<size=120%>Н</size>АДЗОР<size=120%>Д</size>ЛЯ<size=120%>К</size>ОНТРОЛЯ",
+          "desc": "[CanDuelGuard:`Блок столкновением`]\n\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4 (Единожды за ход)\n[WhenUse] Сила монет +1 за каждые 2 [MoodooJoesu:`Дублёных заключённых`] на атакующем (До 3)\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Итоговая сила +1</style>\n\n[StartDuel] Получает 1 [RuleSanction:`<size=120%>Н</size>АСИЛИЕ<size=120%>З</size>А<size=120%>Н</size>АРУШЕНИЕ<size=120%>П</size>РАВИЛ`] (Единожды за ход)\n[WinDuel] Наносит атаковавшему 1 [RuleViolation] (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Упрочнение Полирование Финиширование",
+          "desc": "[CantDuel]\n\n[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`] на цели (До 2)\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +2 к Итоговой силе и нанести на 20% больше урона\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1 на 30% больше урона\n\n[EndSkill] Теряет 3 [RuleSanction:`<size=120%>Н</size>АСИЛИЯ<size=120%>З</size>А<size=120%>Н</size>АРУШЕНИЕ<size=120%>П</size>РАВИЛ`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "На 100% больше урона этой монетой"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный Пронзающий урон, равный (Количество [MoodooJoesu:`Дублёный заключённый`] на цели × 4)% от итогового урона этой монеты (До 16%; округляется вниз)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Упрочнение Полирование Финиширование",
+          "desc": "[CantDuel]\n\n[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы [Vibration:`Тремора`] и [MoodooJoesu:`Дублёных заключённых`] на цели (До <style=\"highlight\">3</style>)\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +2 к Итоговой силе и нанести на <style=\"highlight\">40%</style> больше урона\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +<style=\"highlight\">2</style> на <style=\"highlight\">60%</style> больше урона\n\n[EndSkill] Теряет 3 [RuleSanction:`<size=120%>Н</size>АСИЛИЯ<size=120%>З</size>А<size=120%>Н</size>АРУШЕНИЕ<size=120%>П</size>РАВИЛ`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "На <style=\"highlight\">120%</style> больше урона этой монетой"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит <style=\"highlight\">4</style> [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный Пронзающий урон, равный (Количество [MoodooJoesu:`Дублёный заключённый`] на цели × <style=\"highlight\">5</style>)% от итогового урона этой монеты (До <style=\"highlight\">20%</style>; округляется вниз)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
