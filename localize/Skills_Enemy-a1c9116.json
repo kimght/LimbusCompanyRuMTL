@@ -268,7 +268,7 @@
                   "desc": "[OnSucceedAttack] Восстанавливает себе <color=#00ff9c>ОЗ</color> на 30% от нанесённого монетой урона"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Вновь подкидывает монету (До 3 раз за навык)"
+                  "desc": "[OnSucceedAttackHead] Вновь подкидывает эту монету (До 3 раз)"
                 }
               ]
             }

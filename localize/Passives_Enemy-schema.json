@@ -1,0 +1,67 @@
+{
+  "dataList": [
+    {
+      "id": 600201,
+      "name": "Схемакрафт",
+      "desc": "Имеет [PanicChangeLock:`Неизменный тип паники`], <color=#80c9ff>СД</color> не падает ниже 0.\n\nСила в столкновении -5 <color=#ff6000><mark=#ff000040><b><u>против ЭГО Навыков</u></b></mark></color>. Получает на (150 / Количество монет ЭГО Навыка)% больше урона <color=#ff6000><mark=#ff000040><b><u>от ЭГО Навыков</u></b></mark></color>.",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600202,
+      "name": "Искусство обнажения меча Курокумо【Battōjutsu】",
+      "desc": "Начало 3-го хода:\n- Экипирует навык <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color> и использует его в течение хода;\n- Получает (25 + (Процент своих потерянных <color=#00ff9c>ОЗ</color>) / 2) [SharpSensibility:`Упоительной резни`]; (Округляется вниз)\n- При получении во время хода урона от ЭГО Навыка Грешника, имеющего 1 базовое Количество целей (Единожды за ЭГО Навык атаковавшего):\n  · Отменяет навык <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color>;\n  · Теряет всю накопленную [SharpSensibility:`Упоительную резню`] и получает 5 [Vulnerable:`Уязвимости`] на следующий ход;\n  · Навыки <color=#fe6f01>「Облачный разрез 【Kumogiri】」</color> и <color=#fe6f01>「Разделение пространства - Курокумо」</color> получают -5 к Силе в столкновении.\n- Эти эффекты активируются каждые 2 хода начиная с 3-го; с каждым повторением требуемое для отмены навыка <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color> количество попаданий ЭГО Навыками увеличивается на 1 (До 4 необходимых попаданий в итоге).\n\nНачало хода: экипирует навык <color=#fe6f01>「Облачный разрез 【Kumogiri】」</color>, если экипировал навык <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color> в прошлом ходе.\n\nКогда <color=#00ff9c>ОЗ</color> падают ниже 50% впервые за битву:\n- Заканчивает текущий ход и меняет поведение: наносит на (Процент потерянных ОЗ)% больше урона (До 100%), а также использует <color=#fe6f01>「Разделение пространства - Курокумо」</color> вместо навыка <color=#fe6f01>「Облачный разрез 【Kumogiri】」</color>;\n- Если на поле боя менее 5 живых союзников из Клана «Курокумо» кроме <b>Дзюна</b>, то призывает в следующем ходе 5 союзников из Клана «Курокумо» с 30 <color=#80c9ff>СД</color>.",
+      "summary": "Испольщует навык <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color> каждые 2 хода начиная с 3-го",
+      "flavor": "The Kurokumo Clan owes its signature sword-drawing technique to its very first Patriarch. Keep a wary eye on the bank of black clouds all you like, but you will never predict where the flash of the lightning-fast sword will strike, or when."
+    },
+    {
+      "id": 600203,
+      "name": "Патриарх Третьей Семьи, филиала клана Курокумо",
+      "desc": "<b>Мин</b> и все его союзники из Клана «Курокумо» получают [BlackCloudBladeEnemy:`Клинок тёмных туч`](;BlackCloudBlade).\n- К этому эффекту добавляется [EngageToBattleEnemy:`Готовность к бою`](;EngageToBattle), когда <color=#00ff9c>ОЗ</color> падают ниже 50%.\n\nКогда союзника из Клана «Курокумо» убивают, <b>Мин</b> получает +1 к Максимальной и Минимальной Скорости. (До 5 раз)",
+      "flavor": "The Kurokumo Clan's reach extends from the South of the City all the way to the East. Its subsidiaries are many, but only the First through the Fourth have each acquired an identity of their own. In the character of each, one may recognize the hand of its Patriarch.\n\nThe First rules the Clan. The Second became its keenest blade. The Third enjoys a good battle of blades and the slaughter that comes with it, going wherever there's plenty of both. As for the Fourth... one day the Fourth simply vanished. To where, no one can say."
+    },
+    {
+      "id": 601305,
+      "name": "Схемакрафт",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> увеличиваются на 75%. Граница Выносливости исчезает.\n\nПолучает на 50% больше Рубящего урона от [@Hint(ATL_Breath):`Базовых`] <color=#ff6000><mark=#ff000040><b><u>навыков Идентичностей</u></b></mark></color> и на 100% больше Рубящего урона от <color=#ff6000><mark=#ff000040><b><u>ЭГО Навыков</u></b></mark></color>.",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600405,
+      "name": "Схемакрафт",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> увеличиваются на 75%. Граница Выносливости исчезает.\n\nПолучает на 50% больше Рубящего урона от [@Hint(ATL_Breath):`Базовых`] <color=#ff6000><mark=#ff000040><b><u>навыков Идентичностей</u></b></mark></color> и на 100% больше Рубящего урона от <color=#ff6000><mark=#ff000040><b><u>ЭГО Навыков</u></b></mark></color>.\n\nКогда <color=#00ff9c>ОЗ</color> падают ниже 50% впервые за битву:\n- Заканчивает текущий ход;\n- Если на поле боя менее 5 живых союзников из Клана «Курокумо» кроме <b>Дзюна</b>, то призывает в следующем ходе 5 союзников из Клана «Курокумо» с 30 <color=#80c9ff>СД</color>.",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600508,
+      "name": "Схемакрафт",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> увеличиваются на 25%. Последняя Граница Выносливости исчезает. <color=#80c9ff>СД</color> не падает ниже 0.\n\nПолучает на 50% больше Дробящего урона от [@Hint(ATL_Breath):`Базовых`] <color=#ff6000><mark=#ff000040><b><u>навыков Идентичностей</u></b></mark></color> и на 100% больше Дробящего урона от <color=#ff6000><mark=#ff000040><b><u>ЭГО Навыков</u></b></mark></color>.\n\nКогда союзника из Среднего пальца убивают, <b>Рикардо</b> получает +1 к Максимальной и Минимальной Скорости. (До 3 раз)\n\nПризывает на 2 союзников из Среднего пальца больше, когда использует навык <color=#9808de>「Общий сбор」</color>.",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600605,
+      "name": "Схемакрафт",
+      "desc": "Получает на 25% больше Дробящего урона от [@Hint(ATL_Breath):`Базовых`] <color=#ff6000><mark=#ff000040><b><u>навыков Идентичностей</u></b></mark></color> и на 100% больше Дробящего урона от <color=#ff6000><mark=#ff000040><b><u>ЭГО Навыков</u></b></mark></color>.",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 601101,
+      "name": "Искра",
+      "desc": "Часть <b>「Телефонные столбы」</b> получает 10 [ElectricPolePower:`Высоковольтного разряда`] в начале каждого хода.\n- Если значение [ElectricPolePower:`Высоковольтного разряда`] падает до 0 в течение хода, то Часть <b>「Телефонные столбы」</b> отсекается;\n- Если [ElectricPolePower:`Высоковольтный разряд`] остаётся к конце хода, то экипирует мощный навык в следующем ходе."
+    },
+    {
+      "id": 601102,
+      "name": "Молниеотвод",
+      "desc": "При 5 и более [DogThunder:`Молниях`] все Части будут наносить 3 [ElectricShock:`Тока`] атаковавшему при получении удара начиная со следующего хода.\n\nЕсли получает урон от атак с грехом <color=#fed133>Лености</color>, то количество наносимого [ElectricShock:`Тока`] уменьшается вдвое. (Округляется вверх)"
+    },
+    {
+      "id": 601103,
+      "name": "Молния",
+      "desc": "Пока Часть <b>「Телефонные столбы」</b> не повреждена, получает 1 [DogThunder:`Молнию`] после атаки. Каждый раз, когда эта Часть получает удар, теряет 1 [DogThunder:`Молнию`]."
+    },
+    {
+      "id": 601104,
+      "name": "Сломанные фрагменты",
+      "desc": "Когда Часть <b>「Телефонные столбы」</b> Оглушается или повреждается: теряет [DogThunder:`Молнии`] и отменяет все навыки."
+    }
+  ]
+}

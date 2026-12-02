@@ -1,0 +1,483 @@
+{
+  "dataList": [
+    {
+      "id": 600201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Облачный шаг",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [AttackDown:`Понижения уровня атаки`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`] (Единожды за навык)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Вновь подкидывает эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мрачное облако",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Paralysis:`Паралич`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2 (Единожды за навык)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Вновь подкидывает эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Стойка обнажения меча【Battō Shisei】",
+          "desc": "[WhenUse] Восстанавливает себе 5 <color=#80c9ff>СД</color> (Если текущие <color=#00ff9c>ОЗ</color> ниже 50%, то восстанавливает 10 <color=#80c9ff>СД</color> вместо этого)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [SlashTakeDamageUp:`Уязвимости к Рубящему урону`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [DefenseDown:`Понижения уровня защиты`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Облачный разрез【Kumogiri】",
+          "desc": "※ Нацеливается на противников с наибольшей силой [Laceration:`Кровотечения`]\n\n[WhenUse]\n- Количество целей +1 и Сила монет +1 за каждые 50 [SharpSensibility:`Упоительной резни`]\n- Наносит на (Текущее значение [SharpSensibility:`Упоительной резни`])% больше урона\n[WhenUse] Наносит на (Сила [Laceration:`Кровотечения`] на главной цели)% больше урона (До 50%)\n[DefeatDuel] Получает 3 [Paralysis:`Паралича`], наносит на 75% меньше урона и не может Оглушить целей\n[EndSkillAll] Теряет всю [SharpSensibility:`Упоительную резню`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 3"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если счётчик [Laceration:`Кровотечения`] цели равен 5 и более, то активирует его 2 раза и понижает счётчик на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Дождевой разрез【Amegiri】",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [AttackDown:`Понижение уровня атаки`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если счётчик [Laceration:`Кровотечения`] цели равен 10 и более, то активирует его и понижает счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600206,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разрез тёмных туч【Kurokumogiri】",
+          "desc": "[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Paralysis:`Паралича`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если счётчик [Laceration:`Кровотечения`] цели равен 10 и более, то активирует его и понижает счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600207,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разделение пространства - Курокумо",
+          "desc": "※ Нацеливается на противников с наибольшей силой [Laceration:`Кровотечения`]\n\n[WhenUse]\n- Количество целей +1 за каждые 25 [SharpSensibility:`Упоительной резни`]\n- Сила монет +1 за каждые 50 [SharpSensibility:`Упоительной резни`]\n- Наносит на (Текущее значение [SharpSensibility:`Упоительной резни`])% больше урона\n[WhenUse] Наносит на (Сумма силы и счётчика [Laceration:`Кровотечения`] на главной цели)% больше урона (До 100%)\n[DefeatDuel] Получает 4 [Paralysis:`Паралича`], наносит на 75% меньше урона и не может Оглушить целей\n[EndSkillAll] Теряет всю [SharpSensibility:`Упоительную резню`]",
+          "flavor": "A sword art devised by the Patriarch of Kurokumo Clan's Second Family. The stroke falls short of perfection, but for one brief instant, it cuts space itself all the same.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`] и повышает его счётчик на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если счётчик [Laceration:`Кровотечения`] цели равен 5 и более, то активирует его 2 раза и понижает счётчик на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Поток электродвижения",
+          "desc": "[WhenUse] Сила монет +1 за каждую [DogThunder:`Молнию`] (До 3)\n[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме силы [Laceration:`Кровотечения`] и [Burst:`Разрыва`] на цели (До 60%)\n[WhenUse] Если на цели 3 и более [ElectricShock:`Тока`], то все монеты этого навыка становятся [SuperCoin:`Вечными`]\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst:`Разрыва`] на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 4 в следующем ходе"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Молниеотвод",
+          "desc": "[WhenUse] Сила монет +1 за каждую [DogThunder:`Молнию`] (До 3)\n[WhenUse] Наносит на 20% больше урона за каждые 5 единиц в сумме силы [Laceration:`Кровотечения`] и [Burst:`Разрыва`] на цели (До 80%)\n[WhenUse] Если на цели 3 и более [ElectricShock:`Тока`], то все монеты этого навыка становятся [SuperCoin:`Вечными`]\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [Burst:`Разрыва`] и повышает его счётчик на 2 в следующем ходе"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Красные молнии",
+          "desc": "[WhenUse] Количество целей +1 за каждые 2 [ElectricPolePower:`Высоковольтного разряда`] (До 5)\n[WhenUse] Итоговая сила +1 (До 10) и на 10% больше урона (До 100%) за каждую единицу значения [ElectricPolePower:`Высоковольтного разряда`]\n[WhenUse] Наносит на 15% больше урона за каждые 5 единиц в сумме силы [Laceration:`Кровотечения`] и [Burst:`Разрыва`] на цели (До 60%)\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить цель\n[EndSkill] Теряет весь [ElectricPolePower:`Высоковольтный разряд`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 10 [Burst:`Разрыва`] на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 2 в следующем ходе"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вынос мусора",
+          "desc": "Сила монет +1 против целей с 4 и более [Laceration:`Кровотечения`]\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает себе <color=#00ff9c>ОЗ</color> на 30% от нанесённого монетой урона"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Вновь подкидывает эту монету (До 3 раз)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "333..1973",
+          "desc": "[StartBattle] Получает 4 [Persistent:`Упорствоа`]\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает свою Границу Выносливости на 5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ночь в Подворотнях",
+          "desc": "Сила монет +1 против целей с 2 и более [Laceration:`Кровотечения`]\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает себе 8 <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает себе 8 <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает свою Границу Выносливости на 8"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [Laceration:`Кровотечение`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

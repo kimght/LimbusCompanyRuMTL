@@ -1,0 +1,50 @@
+{
+  "dataList": [
+    {
+      "id": "BlackCloudBladeEnemy",
+      "name": "Клинок тёмных туч",
+      "desc": "· Сила Рубящих навыков +1\n· Наносит 1 [Laceration:`Кровотечение`] при попадании Рубящими навыками",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "EngageToBattleEnemy",
+      "name": "Готовность к бою",
+      "desc": "· Наносит на 1 единицу силы и счётчика [Laceration:`Кровотечения`] больше эффектами навыков или монет\n· Получает 1 [SlashResultUp:`Повышение силы Рубящих атак`] и 3 [SlashDamageUp:`Повышения Рубящего урона`]",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SharpSensibility",
+      "name": "Упоительная резня",
+      "desc": "Максимальное значение: 100\n· Значение этого эффекта повышается на 10, когда <b>Мин</b> имеет экипированный навык <color=#9808de>「Стойка обнажения меча 【Battō Shisei】」</color> и попадает своими навыками по противникам (Единожды за навык)",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "'The mind settles on the hilt grasped within my palms, then the blade leaps outta its sheath. Blink, and somebody's already hittin' the floor. Swords go <i>clang</i>, and crossroads of life and death flash before our eyes... There ain't no better game than that.'"
+    },
+    {
+      "id": "InkwashShadow_LowMorale",
+      "name": "Заносчивое высокомерие (Низкий дух)",
+      "desc": "Получает 1 [AttackDmgUp:`Повышение урона`] и 1 [Vulnerable:`Уязвимость`]",
+      "summary": ""
+    },
+    {
+      "id": "InkwashShadow_Panic",
+      "name": "Заносчивое высокомерие (Паника)",
+      "desc": "Получает 2 [AttackDmgUp:`Повышения урона`] и 2 [Vulnerable:`Уязвимости`]",
+      "summary": ""
+    },
+    {
+      "id": "ElectricPolePower",
+      "name": "Высоковольтный разряд",
+      "desc": "Максимальное значение: 10\n· Не может быть Оглушён\n· Получает на 100% меньше урона от навыков с грехом Лености\n· Значение этого эффекта понижается на 5 при получении урона от [VibrationExplosion:`Провокации Тремора`] (Единожды за навык атакующего)\n· Значение этого эффекта понижается на 1 при получении урона от навыков с грехом <color=#fed133>Лености</color> (Единожды за навык атакующего)",
+      "summary": ""
+    },
+    {
+      "id": "SweeperSchema",
+      "name": "Время для <i>чистки</i>",
+      "desc": "Чистка закончится через {0} ход(а)",
+      "summary": ""
+    }
+  ]
+}
