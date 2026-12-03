@@ -27,6 +27,22 @@
     {
       "id": "dui_skin_name_1",
       "content": "Тёмный"
+    },
+    {
+      "id": "ui_skin_mode_name_0",
+      "content": "Обычный"
+    },
+    {
+      "id": "ui_skin_mode_name_1",
+      "content": "Тёмный"
+    },
+    {
+      "id": "dui_skin_name_10001",
+      "content": "Схемакрафт (Бета) - Тема интерфейса"
+    },
+    {
+      "id": "localize_dui_select_popup_not_possessed",
+      "content": "Не получено"
     }
   ]
 }
