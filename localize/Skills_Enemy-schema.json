@@ -244,7 +244,7 @@
           "level": 1,
           "name": "Разделение пространства - Курокумо",
           "desc": "※ Нацеливается на противников с наибольшей силой [Laceration:`Кровотечения`]\n\n[WhenUse]\n- Количество целей +1 за каждые 25 [SharpSensibility:`Упоительной резни`]\n- Сила монет +1 за каждые 50 [SharpSensibility:`Упоительной резни`]\n- Наносит на (Текущее значение [SharpSensibility:`Упоительной резни`])% больше урона\n[WhenUse] Наносит на (Сумма силы и счётчика [Laceration:`Кровотечения`] на главной цели)% больше урона (До 100%)\n[DefeatDuel] Получает 4 [Paralysis:`Паралича`], наносит на 75% меньше урона и не может Оглушить целей\n[EndSkillAll] Теряет всю [SharpSensibility:`Упоительную резню`]",
-          "flavor": "A sword art devised by the Patriarch of Kurokumo Clan's Second Family. The stroke falls short of perfection, but for one brief instant, it cuts space itself all the same.",
+          "flavor": "Техника меча, созданная Патриархом Второй семьи Клана Курокумо. Удар не достигает совершенства, но на один краткий миг он всё равно рассекает само пространство.",
           "coinlist": [
             {
               "coindescs": [

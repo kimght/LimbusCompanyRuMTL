@@ -5,6 +5,10 @@
       "content": "<cspace=1px>Геймплей</cspace>"
     },
     {
+      "id": "mainui_settings_ego_fast_forward_speed",
+      "content": "<cspace=1px>Скорость анимации ЭГО</cspace>"
+    },
+    {
       "id": "mainui_settings_graphic",
       "content": "<cspace=1px>Графика</cspace>"
     },
