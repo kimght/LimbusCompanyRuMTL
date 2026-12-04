@@ -1,0 +1,10 @@
+{
+  "dataList": [
+    {
+      "id": 1126,
+      "panicName": "Заносчивое высокомерие",
+      "lowMoraleDescription": "Получает 1 [AttackDmgUp:`Повышение урона`] и 1 [Vulnerable:`Уязвимость`]",
+      "panicDescription": "Получает 2 [AttackDmgUp:`Повышения урона`] и 2 [Vulnerable:`Уязвимости`]"
+    }
+  ]
+}

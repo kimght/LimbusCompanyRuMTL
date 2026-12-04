@@ -478,6 +478,189 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Необходимый штрих",
+          "desc": "[WhenUse] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 5\n[WhenUse] Базовая сила +1 против целей с 5 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 5"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ох, это не совсем тот стиль, который нам нужен.",
+          "desc": "[WhenUse] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 3\n[WhenUse] Сила монет +1 против целей с 5 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отзыв",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 единицы счётчика [Laceration:`Кровотечения`] на цели (До 2)\n[WhenUse] Если счётчик своей [ChargeRouge:`Пульсации`] равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет и сделать все монеты этого навыка [SuperCoin:`Вечными`]\n[WhenUse] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [AttackDown:`Понижения уровня атаки`] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Руководительство",
+          "desc": "[WhenUse] Итоговая сила +2 (До 10) и на 10% больше урона (До 50%) <color=#ff6000><mark=#ff000040><b><u>за каждую целую Часть</u></b></mark></color> <b>「Край фирменного рукава «Ле Руж»」</b>\n[WinDuel] Тратит весь счётчик своей [ChargeRouge:`Пульсации`], чтобы нанести на (Потраченный счётчик × 5)% больше урона (До 100%)\n[DefeatDuel] Наносит на 80% меньше урона и не может оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [Laceration:`Кровотечение`] на цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Настойчивый отзыв",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 единицы счётчика [Laceration:`Кровотечения`] на цели (До 2)\n[WhenUse] Если счётчик своей [ChargeRouge:`Пульсации`] равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет и сделать все монеты этого навыка [SuperCoin:`Вечными`]\n[WhenUse] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 5\n[WinDuel] Повышает счётчик своей [ChargeRouge:`Пульсации`] ещё на 5",
+          "flavor": "Just <b>who</b> in their right mind considered this a job well done? Show of hands?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:`Кровотечения`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Binding:`Связывание`] на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если счётчик своей [ChargeRouge:`Пульсации`] равен 10 и более, то тратит 10 его единиц, чтобы вновь подкинуть эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Прошу вашего внимания! Я хотела бы объявить о новом направлении развития бренда «Ле Руж».",
+          "desc": "<b>[SupportEnemy:`Двойственный`](;SupportAlly) навык</b>\n\n[CantDuel]\n[WhenUse] Повышает счётчик [ChargeRouge:`Пульсации`] на 10 всем остальным союзникам из «Ле Руж»"
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ребрендинг",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Убивает всех оставшихся <b>Старших сотрудников «Ле Руж»</b> в конце хода и получает  [RougeManagerInterior:`Приветствие багряного бога`] в их количестве\n- Получает на 1 [RougeManagerInterior:`Приветствие багряного бога`] больше за каждые 25% остававшихся <color=#00ff9c>ОЗ</color> у каждого убитого <b>Старшего сотрудника «Ле Руж»</b> (До 4)\n[EndBattle] Призывает 3 <b>Старших сотрудников «Ле Руж»</b> в следующем ходе"
+        }
+      ]
     }
   ]
 }

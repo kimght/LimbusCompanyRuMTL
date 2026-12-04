@@ -45,6 +45,22 @@
       "name": "Время для <i>чистки</i>",
       "desc": "Чистка закончится через {0} ход(а)",
       "summary": ""
+    },
+    {
+      "id": "RougeManagerTentacle",
+      "name": "Тянущийся рукав",
+      "desc": "· Получает на 50% меньше общего урона\n· Получает на 100% больше урона от ЭГО Навыков, чьё Количество целей равно 2 и более",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "A trailing sleeve hem that tenderly enfolds the cradle, yet ruthlessly sweeps aside anything that strays from the chosen course."
+    },
+    {
+      "id": "RougeManagerInterior",
+      "name": "Приветствие багряного бога",
+      "desc": "Максимальное значение: 40\n· Союзники из «Ле Руж» наносят на (Значение этого эффекта × 5)% больше урона (До 200)% и получают +1 к Силе в столкновении за каждые 10 единиц значения (До 3)",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "This dilapidated, foul-smelling alley is to become Le Rouge's flagship fashion store. We will dress it, prepare it with everything in our power so that our new god may find Their way home."
     }
   ]
 }
