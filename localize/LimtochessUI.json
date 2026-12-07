@@ -86,11 +86,11 @@
     },
     {
       "id": "limtochess_roominfo_bonus_mp_recover",
-      "content": "Восстановление СД +{0} (активируется при входе в комнату)"
+      "content": "Восстановление <color=#80c9ff>СД</color> +{0} (активируется при входе в комнату)"
     },
     {
       "id": "limtochess_roominfo_bonus_mp_risk",
-      "content": "Риск потери СД -{0} (активируется при входе в комнату)"
+      "content": "Риск потери <color=#80c9ff>СД</color> -{0} (активируется при входе в комнату)"
     },
     {
       "id": "limtochess_roominfo_list_effect",
@@ -114,7 +114,7 @@
     },
     {
       "id": "limtochess_roominfo_list_tempt_mp",
-      "content": "В зависимости от предложения: СД {0} для всех Идентичностей команды"
+      "content": "В зависимости от предложения: <color=#80c9ff>СД</color> {0} для всех Идентичностей команды"
     },
     {
       "id": "limtochess_roominfo_list_rest_pick",
@@ -122,7 +122,7 @@
     },
     {
       "id": "limtochess_roominfo_list_rest_mp",
-      "content": "Восстановить СД"
+      "content": "Восстановить <color=#80c9ff>СД</color>"
     },
     {
       "id": "limtochess_roominfo_list_rest_reroll",
@@ -274,15 +274,15 @@
     },
     {
       "id": "limtochess_defense_preset_desc_4",
-      "content": "Когда враг собирается применить Атакующий навык против этого грешника"
+      "content": "Когда противник собирается применить Атакующий навык против этого Грешника"
     },
     {
       "id": "limtochess_defense_preset_desc_6",
-      "content": "Когда этот грешник может получить смертельный урон"
+      "content": "Когда этот Грешник может получить смертельный урон"
     },
     {
       "id": "limtochess_defense_preset_desc_7",
-      "content": "Когда враг собирается применить против этого грешника свой 3-й или Усиленный 3-й навык"
+      "content": "Когда противник собирается применить против этого Грешника свой 3-й или Усиленный 3-й навык"
     },
     {
       "id": "limtochess_defense_preset_desc_11",
@@ -314,7 +314,7 @@
     },
     {
       "id": "limtochess_briefing_enemy_status",
-      "content": "Сводка о врагах"
+      "content": "Сводка о противниках"
     },
     {
       "id": "limtochess_briefing_speed",
@@ -322,11 +322,11 @@
     },
     {
       "id": "limtochess_briefing_ally",
-      "content": "Союзники"
+      "content": "Грешники"
     },
     {
       "id": "limtochess_briefing_enemy",
-      "content": "Враги"
+      "content": "Противники"
     },
     {
       "id": "limtochess_briefing_headcount",
@@ -370,23 +370,23 @@
     },
     {
       "id": "limtochess_briefing_refill",
-      "content": "Прибудет подкрепление врагов: {0}."
+      "content": "Прибудет подкрепление противников: {0}."
     },
     {
       "id": "limtochess_briefing_no_refill",
-      "content": "Дополнительные враги не появятся."
+      "content": "Дополнительные противники не появятся."
     },
     {
       "id": "limtochess_briefing_speed_faster",
-      "content": "Союзники обычно действуют первыми."
+      "content": "Грешники обычно действуют первыми."
     },
     {
       "id": "limtochess_briefing_speed_slower",
-      "content": "Враги обычно действуют первыми."
+      "content": "Противники обычно действуют первыми."
     },
     {
       "id": "limtochess_briefing_speed_similar",
-      "content": "Скорость союзников и врагов примерно равна."
+      "content": "Скорость Грешников и противников примерно равна."
     },
     {
       "id": "limtochess_briefing_multi_action_tag",
@@ -982,7 +982,7 @@
     },
     {
       "id": "limtochess_roll_penalty_level",
-      "content": "Уровень врагов +{0}"
+      "content": "Уровень противников +{0}"
     },
     {
       "id": "limtochess_roll_penalty_clash_power",
@@ -998,15 +998,15 @@
     },
     {
       "id": "limtochess_roll_penalty_max_hp",
-      "content": "Макс. ОЗ +{0}%"
+      "content": "Макс. <color=#00ff9c>ОЗ</color> +{0}%"
     },
     {
       "id": "limtochess_roll_penalty_boss_max_hp",
-      "content": "Макс. ОЗ босса +{0}%"
+      "content": "Макс. <color=#00ff9c>ОЗ</color> босса +{0}%"
     },
     {
       "id": "limtochess_roll_penalty_level_name",
-      "content": "Уровень врагов"
+      "content": "Уровень противников"
     },
     {
       "id": "limtochess_roll_penalty_clash_power_name",
@@ -1022,11 +1022,11 @@
     },
     {
       "id": "limtochess_roll_penalty_max_hp_name",
-      "content": "Макс. ОЗ"
+      "content": "Макс. <color=#00ff9c>ОЗ</color>"
     },
     {
       "id": "limtochess_roll_penalty_boss_max_hp_name",
-      "content": "Макс. ОЗ босса"
+      "content": "Макс. <color=#00ff9c>ОЗ</color> босса"
     },
     {
       "id": "limtochess_map_setting_title",
@@ -1070,15 +1070,15 @@
     },
     {
       "id": "limtochess_report_tab_hp",
-      "content": "График ОЗ союзников / врагов"
+      "content": "График <color=#00ff9c>ОЗ</color> Грешников / противников"
     },
     {
       "id": "limtochess_report_ally",
-      "content": "Союзники"
+      "content": "Грешники"
     },
     {
       "id": "limtochess_report_enemy",
-      "content": "Враги"
+      "content": "Противники"
     },
     {
       "id": "limtochess_report_legend_death",
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "limtochess_report_p0_line",
-      "content": "Общих ходов: {0} · Столкновений: {1} побед, {2} поражений · Одност. ат.: Союзники {3} / Враги {4} · СД {5} → {6} · Убито {7} · Защ. акт. {8} / Усл. вып. {9} / Проп. очер. {10}"
+      "content": "Общих ходов: {0} · Столкновений: {1} побед, {2} поражений · Одност. ат.: Грешники {3} / Противники {4} · <color=#80c9ff>СД</color> {5} → {6} · Убито {7} · Защ. акт. {8} / Усл. вып. {9} / Проп. очер. {10}"
     },
     {
       "id": "limtochess_report_p0_death",
@@ -1182,7 +1182,7 @@
     },
     {
       "id": "limtochess_rest_mp_title",
-      "content": "СД +{0}"
+      "content": "<color=#80c9ff>СД</color> +{0}"
     },
     {
       "id": "limtochess_rest_mp_desc",
@@ -1390,11 +1390,11 @@
     },
     {
       "id": "limtochess_briefing_appear",
-      "content": "Враги\nв бою"
+      "content": "Противники\nв бою"
     },
     {
       "id": "limtochess_briefing_reinforce",
-      "content": "Подкрепление врагов: {0}"
+      "content": "Подкрепление противников: {0}"
     },
     {
       "id": "limtochess_briefing_refill_card",
@@ -1650,11 +1650,11 @@
     },
     {
       "id": "limtochess_battle_toggle_ally_cards",
-      "content": "Карты союзников"
+      "content": "Карты Грешников"
     },
     {
       "id": "limtochess_battle_toggle_enemy_cards",
-      "content": "Карты врагов"
+      "content": "Карты противников"
     },
     {
       "id": "limtochess_battle_stage",
@@ -1674,7 +1674,7 @@
     },
     {
       "id": "limtochess_roominfo_enemy_avg_level",
-      "content": "Сред. ур. врагов"
+      "content": "Сред. ур. противников"
     },
     {
       "id": "limtochess_gauge_skill_tier",
@@ -1730,7 +1730,7 @@
     },
     {
       "id": "limtochess_elite_fx_brawler_desc",
-      "content": "Все враги получают +{0} к Силе в столкновении"
+      "content": "Все противники получают +{0} к Силе в столкновении"
     },
     {
       "id": "limtochess_elite_fx_footwork",
@@ -1738,7 +1738,7 @@
     },
     {
       "id": "limtochess_elite_fx_footwork_desc",
-      "content": "Мин. и макс. Скорость всех врагов +{0}"
+      "content": "Мин. и макс. Скорость всех противников +{0}"
     },
     {
       "id": "limtochess_elite_fx_weapon",
@@ -1746,7 +1746,7 @@
     },
     {
       "id": "limtochess_elite_fx_weapon_desc",
-      "content": "Все враги наносят на +{0}% больше урона"
+      "content": "Все противники наносят на +{0}% больше урона"
     },
     {
       "id": "limtochess_elite_fx_firststrike",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": "limtochess_elite_fx_firststrike_desc",
-      "content": "Враги на поле боя наносят на +{1}% больше урона в течение {0} ходов"
+      "content": "Противники на поле боя наносят на +{1}% больше урона в течение {0} ходов"
     },
     {
       "id": "limtochess_elite_fx_tough",
@@ -1762,7 +1762,7 @@
     },
     {
       "id": "limtochess_elite_fx_tough_desc",
-      "content": "Макс. ОЗ всех врагов +{0}%"
+      "content": "Макс. <color=#00ff9c>ОЗ</color> всех противников +{0}%"
     },
     {
       "id": "limtochess_elite_fx_struggle",
@@ -1770,7 +1770,7 @@
     },
     {
       "id": "limtochess_elite_fx_struggle_desc",
-      "content": "Начало хода: враги с 50% ОЗ или менее получают {0} Повышения урона и {1} Спешки"
+      "content": "Начало хода: противники с 50% <color=#00ff9c>ОЗ</color> или менее получают {0} [AttackDmgUp:`Повышения урона`] и {1} [Agility:`Спешки`]"
     },
     {
       "id": "limtochess_elite_fx_boss",
@@ -1778,7 +1778,7 @@
     },
     {
       "id": "limtochess_elite_fx_boss_desc",
-      "content": "Начало боя: 1 враг с наибольшим макс. ОЗ получает +{0}% к макс. ОЗ и наносит на +{1}% больше урона"
+      "content": "Начало боя: 1 противник с наибольшим макс. <color=#00ff9c>ОЗ</color> получает +{0}% к макс. <color=#00ff9c>ОЗ</color> и наносит на +{1}% больше урона"
     },
     {
       "id": "limtochess_elite_fx_brawl",
@@ -1786,7 +1786,7 @@
     },
     {
       "id": "limtochess_elite_fx_brawl_desc",
-      "content": "Враги наносят +{0}% урона и получают +{1}% урона"
+      "content": "Противники наносят +{0}% урона и получают +{1}% урона"
     },
     {
       "id": "limtochess_elite_fx_loyalty",
@@ -1794,7 +1794,7 @@
     },
     {
       "id": "limtochess_elite_fx_loyalty_desc",
-      "content": "При гибели врага все остальные враги получают {0} Уровня атаки на следующий ход"
+      "content": "При гибели противника все остальные противники получают {0} Уровня атаки на следующий ход"
     },
     {
       "id": "limtochess_elite_fx_interest",
@@ -1802,7 +1802,7 @@
     },
     {
       "id": "limtochess_elite_fx_interest_desc",
-      "content": "Все враги получают +{0} Уровня атаки; увеличивается на +{1} с каждым ходом (макс. +{2})"
+      "content": "Все противники получают +{0} Уровня атаки; увеличивается на +{1} с каждым ходом (макс. +{2})"
     },
     {
       "id": "limtochess_elite_fx_companion",
@@ -1810,7 +1810,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "Враги получают +{0}% урона от навыков и отражают {1}% итогового полученного урона обратно в атакующего Грешника"
+      "content": "Противники получают +{0}% урона от навыков и отражают {1}% итогового полученного урона обратно в атакующего Грешника"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -1818,7 +1818,7 @@
     },
     {
       "id": "limtochess_elite_fx_intimidate_desc",
-      "content": "Потеря x{0} СД при поражении Грешника в столкновении или гибели другого Грешника"
+      "content": "Потеря x{0} <color=#80c9ff>СД</color> при поражении Грешника в столкновении или гибели другого Грешника"
     },
     {
       "id": "limtochess_elite_fx_backer",
@@ -1826,7 +1826,7 @@
     },
     {
       "id": "limtochess_elite_fx_backer_desc",
-      "content": "При выходе резервного врага на поле боя все враги с СД восстанавливают +{0} СД, а затем получают {1} Спешки и {2} Усиления монет плюса на следующий ход"
+      "content": "При выходе резервного противника на поле боя все противники с <color=#80c9ff>СД</color> восстанавливают +{0} <color=#80c9ff>СД</color>, а затем получают {1} [Agility:`Спешки`] и {2} [PlusCoinValueUp:`Усиления положительных монет`] на следующий ход"
     },
     {
       "id": "limtochess_event_deck_title",
@@ -1834,7 +1834,7 @@
     },
     {
       "id": "limtochess_event_deck_text",
-      "content": "Время отточить команду. Все враги получают «Последствия» до конца забега."
+      "content": "Время отточить команду. Все противники получают «Последствия» до конца забега."
     },
     {
       "id": "limtochess_event_boss_title",
@@ -1978,11 +1978,11 @@
     },
     {
       "id": "limtochess_event_hardship_hp",
-      "content": "ОЗ всех врагов +{0}%"
+      "content": "<color=#00ff9c>ОЗ</color> всех противников +{0}%"
     },
     {
       "id": "limtochess_event_hardship_dmg",
-      "content": "Урон всех врагов +{0}%"
+      "content": "Урон всех противников +{0}%"
     },
     {
       "id": "limtochess_event_hardship_none",
@@ -2038,7 +2038,7 @@
     },
     {
       "id": "limtochess_event_skip_text",
-      "content": "Случайный штраф x1 (из: потеря СД / Крупиц / ОЗ / Уровня атаки / Силы в столкновении)"
+      "content": "Случайный штраф x1 (из: потеря Крупиц / <color=#80c9ff>СД</color> / <color=#00ff9c>ОЗ</color> / Уровня атаки / Силы в столкновении)"
     },
     {
       "id": "limtochess_event_skip_short",
@@ -2046,7 +2046,7 @@
     },
     {
       "id": "limtochess_event_skip_text_reserve_roll",
-      "content": "Случайный штраф x1 (из: потеря СД / Крупиц / ОЗ / Уровня атаки / Силы в столкновении)"
+      "content": "Случайный штраф x1 (из: потеря Крупиц / <color=#80c9ff>СД</color> / <color=#00ff9c>ОЗ</color> / Уровня атаки / Силы в столкновении)"
     },
     {
       "id": "limtochess_event_skip_short_reserve_roll",
@@ -2058,11 +2058,11 @@
     },
     {
       "id": "limtochess_event_penalty_mentalall",
-      "content": "Все Грешники в команде: СД -{0}"
+      "content": "Все Грешники в команде: <color=#80c9ff>СД</color> -{0}"
     },
     {
       "id": "limtochess_event_penalty_mentalrandom",
-      "content": "{0} случайных Грешников: СД -{1}"
+      "content": "{0} случайных Грешников: <color=#80c9ff>СД</color> -{1}"
     },
     {
       "id": "limtochess_event_penalty_fragmentsinner",
@@ -2078,19 +2078,19 @@
     },
     {
       "id": "limtochess_event_penalty_hpall",
-      "content": "Начало боя: все выставленные Идентичности теряют {0}% ОЗ"
+      "content": "Начало боя: все выставленные Идентичности теряют {0}% <color=#00ff9c>ОЗ</color>"
     },
     {
       "id": "limtochess_event_penalty_hprandom",
-      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1}% ОЗ"
+      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1}% <color=#00ff9c>ОЗ</color>"
     },
     {
       "id": "limtochess_event_penalty_attackdownall",
-      "content": "Начало боя: все выставленные Идентичности теряют {0} Уровня атаки"
+      "content": "Начало боя: все выставленные Идентичности теряют {0} Уровней атаки"
     },
     {
       "id": "limtochess_event_penalty_attackdownrandom",
-      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1} Уровня атаки"
+      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1} Уровней атаки"
     },
     {
       "id": "limtochess_event_penalty_clashdownall",
@@ -2134,11 +2134,11 @@
     },
     {
       "id": "limtochess_hud_hardship_hp",
-      "content": "ОЗ врагов {0}%"
+      "content": "<color=#00ff9c>ОЗ</color> противников {0}%"
     },
     {
       "id": "limtochess_hud_hardship_dmg",
-      "content": "Урон врагов {0}%"
+      "content": "Урон противников {0}%"
     },
     {
       "id": "limtochess_hud_hardship_atk",
@@ -2202,15 +2202,15 @@
     },
     {
       "id": "limtochess_synergy_set_full_stop_office",
-      "content": "Офис «Точка»"
+      "content": "Офис «Точки»"
     },
     {
       "id": "limtochess_synergy_set_black_beast_hongyuan_lord",
-      "content": "Хэйшоу + Владыка Хунъюаня Хон Лу"
+      "content": "Хэйшоу + <b>「Владыка Хунъюаня」</b> Хон Лу"
     },
     {
       "id": "limtochess_synergy_set_black_beast_horse_family_ga",
-      "content": "Стая Хэйшоу — Адепт ветви У И Сан + Претендентка на титул Главы Семьи Измаил"
+      "content": "<b>「Стая Хэйшоу — Адепт ветви «У»」</b> И Сан + <b>「Кандидатка на пост Главы Семьи」</b> Измаил"
     },
     {
       "id": "limtochess_synergy_set_blade_lineage",
@@ -2218,23 +2218,23 @@
     },
     {
       "id": "limtochess_synergy_set_blade_lineage_chakyeong_hwido",
-      "content": "Родословная Клинка + Облачённый в тень певец клинка"
+      "content": "Родословная Клинка + <color=#014fd6>「Окутанный тенью опеватель меча」</color> (ЭГО)"
     },
     {
       "id": "limtochess_synergy_set_black_cloud",
-      "content": "Клан Курокумо"
+      "content": "Клан «Курокумо»"
     },
     {
       "id": "limtochess_synergy_set_wedge_office",
-      "content": "Офис «Клин»"
+      "content": "Офис «Клина»"
     },
     {
       "id": "limtochess_synergy_set_wedge_dawn_office",
-      "content": "Офис «Клин» + Офис «Рассвет»"
+      "content": "Офис «Клина» + Офис «Рассвета»"
     },
     {
       "id": "limtochess_synergy_set_dawn_office",
-      "content": "Офис «Рассвет»"
+      "content": "Офис «Рассвета»"
     },
     {
       "id": "limtochess_synergy_set_spider_house",
@@ -2278,11 +2278,11 @@
     },
     {
       "id": "limtochess_synergy_set_le_rouge",
-      "content": "«Ле Ру́ж»"
+      "content": "«Ле Руж»"
     },
     {
       "id": "limtochess_synergy_set_le_noir",
-      "content": "«Ле Нуа́р»"
+      "content": "«Ле Нуар»"
     },
     {
       "id": "limtochess_synergy_set_la_mancha_land",
@@ -2290,7 +2290,7 @@
     },
     {
       "id": "limtochess_synergy_set_la_mancha_land_mircalla",
-      "content": "Ла-Манчаленд + Тоска-Миркалла"
+      "content": "Ла-Манчаленд + <color=#fe6f01>「Жаждущая - Миркалла」</color> (ЭГО)"
     },
     {
       "id": "limtochess_synergy_set_n_corp_ego",
@@ -2302,39 +2302,39 @@
     },
     {
       "id": "limtochess_synergy_set_ego_solemn_lament",
-      "content": "Торжественный плач"
+      "content": "<color=#1cc7f1>「Торжественный траур」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_hyungtan",
-      "content": "Роковая пуля"
+      "content": "<color=#014fd6>「Роковая пуля」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_gyeongmyeol_gyeongoe",
-      "content": "Презрение, Благоговение"
+      "content": "<color=#fe6f01>「Презрение, Трепет」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_hongyeomsal",
-      "content": "Звезда пылающего цвета"
+      "content": "<color=#fe0101>「Вспышка алых лепестков」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_aedd",
-      "content": "AEDD"
+      "content": "<color=#1cc7f1>「РАНД」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_matan",
-      "content": "Волшебная пуля"
+      "content": "<color=#014fd6>「Магическая пуля」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_love_and_hate",
-      "content": "Во имя Любви и Ненависти"
+      "content": "<color=#9808de>「Во имя Любви и Ненависти」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_ohyeol_eupru",
-      "content": "Слёзы потускневшей крови"
+      "content": "<color=#a5fe06>「Слёзы осквернённой крови」</color>"
     },
     {
       "id": "limtochess_synergy_set_ego_samcheon_daesegye",
-      "content": "Великий трихилиокосм"
+      "content": "<color=#fe0101>「Великий трихилиокосм」</color>"
     },
     {
       "id": "limtochess_synergy_set_wuthering_heights",
@@ -2346,11 +2346,11 @@
     },
     {
       "id": "limtochess_synergy_set_dieci",
-      "content": "Ассоциация «Диечи»"
+      "content": "Ассоциация «Дьечи»"
     },
     {
       "id": "limtochess_synergy_set_pequod",
-      "content": "«Пекод»"
+      "content": "Экипаж «Пекода»"
     },
     {
       "id": "limtochess_synergy_set_seven",
@@ -2486,7 +2486,7 @@
     },
     {
       "id": "limtochess_reward_no_target_sync",
-      "content": "Нет подходящих грешников (※ Либо все грешника уже достигли Связи {0}+, либо их нет в команде)"
+      "content": "Нет подходящих Грешников (※ Либо все Грешника уже достигли Связи {0}+, либо их нет в команде)"
     },
     {
       "id": "limtochess_reward_face_sync_plus",
@@ -2590,7 +2590,7 @@
     },
     {
       "id": "limtochess_part_focus_6011_pole",
-      "content": "Приоритет на Телеполюс"
+      "content": "Приоритет на Часть <b>「Телефонные столбы」</b>"
     },
     {
       "id": "limtochess_entrance_pass_locked_title",
@@ -2670,7 +2670,7 @@
     },
     {
       "id": "limtochess_final_battle_log_line",
-      "content": "{0} — {1} (прошло ходов: {2}) · Время: {3} · Потеряно союзников: {4}"
+      "content": "{0} — {1} (прошло ходов: {2}) · Время: {3} · Потеряно Грешников: {4}"
     },
     {
       "id": "limtochess_battle_result_win",
@@ -2710,7 +2710,7 @@
     },
     {
       "id": "limtochess_event_pick_guide",
-      "content": "Добавленные Препятствия суммируются и действуют на врагов во всех последующих битвах."
+      "content": "Добавленные Препятствия суммируются и действуют на противников во всех последующих битвах."
     },
     {
       "id": "limtochess_event_card_selected",
@@ -2918,7 +2918,7 @@
     },
     {
       "id": "limtochess_report_mp_avg",
-      "content": "Средний СД (союзники)"
+      "content": "Средний <color=#80c9ff>СД</color> (Грешники)"
     },
     {
       "id": "limtochess_report_table_title",
@@ -2982,11 +2982,11 @@
     },
     {
       "id": "limtochess_report_total_ally",
-      "content": "Итого союзники"
+      "content": "Итого Грешники"
     },
     {
       "id": "limtochess_report_total_enemy",
-      "content": "Итого враги"
+      "content": "Итого противники"
     },
     {
       "id": "limtochess_sweeper_banner_start_time",
@@ -3326,7 +3326,7 @@
     },
     {
       "id": "limtochess_ink_start_ego_resource",
-      "content": "Стартовые ресурсы ЭГО"
+      "content": "Стартовые ЭГО Ресурсы"
     },
     {
       "id": "limtochess_ink_start_primary",
@@ -3438,7 +3438,7 @@
     },
     {
       "id": "limtochess_ego_guide_aim_click",
-      "content": "Выберите врага-цель"
+      "content": "Выберите противника-цель"
     },
     {
       "id": "limtochess_ego_guide_aim_cancel",
@@ -3446,11 +3446,11 @@
     },
     {
       "id": "limtochess_ego_guide_drop_fire",
-      "content": "Наведите на врага для активации"
+      "content": "Наведите на противника для активации"
     },
     {
       "id": "limtochess_ego_guide_drop_reserve",
-      "content": "Наведите на врага для постановки в очередь"
+      "content": "Наведите на противника для постановки в очередь"
     },
     {
       "id": "limtochess_ego_guide_drop_cancel",
@@ -3482,7 +3482,7 @@
     },
     {
       "id": "limtochess_egoaim_guide",
-      "content": "Перетащите на врага"
+      "content": "Перетащите на противника"
     },
     {
       "id": "limtochess_egoaim_resonance",
@@ -3566,7 +3566,7 @@
     },
     {
       "id": "limtochess_battle_effect_level",
-      "content": "Ур. врагов {0}"
+      "content": "Ур. противников {0}"
     },
     {
       "id": "limtochess_roster_replace_power_now",
@@ -3578,371 +3578,371 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10910",
-      "content": "Использовать Защитный навык при 15+ «Курьерских сумках — Родя», если доступно Отступление"
+      "content": "Использовать Защитный навык при 15+ [DevyatDimensionalSack:`Курьерской сумки - Родион`](#6fb78f), если доступно Отступление"
     },
     {
       "id": "limtochess_defense_identity_condition_11011",
-      "content": "Использовать Защитный навык при 15+ «Курьерских сумках — Синклер», если доступно Отступление"
+      "content": "Использовать Защитный навык при 15+ [DevyatDimensionalSackSinclair:`Курьерской сумки - Родион`](#6fb78f), если доступно Отступление"
     },
     {
       "id": "limtochess_defense_identity_condition_10812",
-      "content": "Использовать Защитный навык при 3+ «Начинаниях [始]», если доступно Отступление"
+      "content": "Использовать Защитный навык при 3+ [StartXichun:`Начинания`], если доступно Отступление"
     },
     {
       "id": "limtochess_defense_identity_condition_10613",
-      "content": "Использовать Защитный навык, если в Резерве есть доступный или возвращающийся грешник и Хэйшоу может отступить"
+      "content": "Использовать Защитный навык, если в Резерве есть доступный или возвращающийся Грешник и Хэйшоу может отступить"
     },
     {
       "id": "limtochess_defense_identity_condition_10710",
-      "content": "Использовать Защитный навык при подготовке «Дуллахана», либо когда этот грешник выбран целью атаки при активном «Дуллахане» и 15+ СД (доступна усиленная Контратака)"
+      "content": "Использовать Защитный навык при подготовке [NightPathfinding:`Дуллахана`], либо когда этот Грешник выбран целью атаки при активном [NightPathfinding:`Дуллахане`] и 15+ <color=#80c9ff>СД</color> (доступна усиленная Контратака)"
     },
     {
       "id": "limtochess_defense_identity_condition_10415",
-      "content": "Использовать Защитный навык, когда против союзника «Дома Пауков» на поле можно подготовить «Сразить небеса — Тяньша»"
+      "content": "Использовать Защитный навык, когда против Грешника «Дома Пауков» на поле можно подготовить навык <color=#fe0101>「Сразить небеса - Тяньша [天殺]」</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10416",
-      "content": "Использовать Защитный навык при переключении между «Ле Нуар: Габардиновое пальто» и «Армюр Эвейе», либо при выборе целью атаки, если доступна усиленная атака"
+      "content": "Использовать Защитный навык при переключении между [NoirSuitAlly:`Габардиновым пальто Ле Нуар`](;NoirSuit) и [RealisationAlly:`Бодрствующим доспехом`](;Realisation), либо будучи целью атаки, если доступен усиленный третий навык"
     },
     {
       "id": "limtochess_defense_identity_condition_10216",
-      "content": "Использовать Защитный навык при выборе целью атаки, если имеется 30+ «Гробах огненной бабочки» и нет «Перегретого гроба»"
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 30+ [StigmaWorkshopCelloCaseOne:`Гроба огненной бабочки`] и нет [CaseOverheating:`Перегретого гроба`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11216",
-      "content": "Использовать Защитный навык при выборе целью атаки, если имеется 30+ «Луча восхода»"
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 30+ [StigmaWorkshopHandStep1:`Луча восхода`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10110",
-      "content": "Использовать Защитный навык, когда сумма «Живых (Патроны)» и «Почивших (Патроны)» составляет 25% или меньше от макс. накоплений, а СД после перезарядки будет выше -40"
+      "content": "Использовать Защитный навык, когда сумма «[BulletLament:`Живущих и Почивших`] составляет 25% или меньше от максимума, а <color=#80c9ff>СД</color> после [ReloadLament:`Перезарядки`] будет выше -40"
     },
     {
       "id": "limtochess_defense_identity_condition_10115",
-      "content": "Использовать Защитный навык, когда можно подготовить «Разблокировка — II»"
+      "content": "Использовать Защитный навык, когда можно подготовить [UnlockBuffAlly_2:`Разблокировку — II`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10213",
-      "content": "Использовать Защитный навык, когда можно подготовить «Готовность выстрелить» или переключить навык на «Мерцание лука»"
+      "content": "Использовать Защитный навык, когда можно подготовить [SnipingArrowMode:`Готовность выстрелить`] или переключить навык на <color=#fe6f01>「Мерцание лука」</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10309",
-      "content": "Использовать Защитный навык, когда можно активировать «Одолженное время»"
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRental_Re:`Одолженное время`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10314",
-      "content": "Использовать Защитный навык, когда «Разблокировка» может перейти на следующую стадию"
+      "content": "Использовать Защитный навык, когда [UnlockBuff_Base:`Разблокировка`] может перейти на следующую стадию"
     },
     {
       "id": "limtochess_defense_identity_condition_10315",
-      "content": "Использовать Защитный навык при 100+ «Благословение обсидианового бога», если доступна усиленная атака"
+      "content": "Использовать Защитный навык при 100+ [NoirShieldUpDonQuixote:`Благословения обсидианового бога`], если доступен усиленный третий навык"
     },
     {
       "id": "limtochess_defense_identity_condition_10412",
-      "content": "Использовать Защитный навык, когда можно активировать «Презрение взора»"
+      "content": "Использовать Защитный навык, когда можно активировать [ContemptPersonality:`Презрение взора`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10514",
-      "content": "Использовать Защитный навык, когда сумма «Споровых патронов [Основных]» и «Споровых патронов [Картечь]» составляет 25% или меньше от макс. накоплений, а СД после перезарядки будет выше -40"
+      "content": "Использовать Защитный навык, когда сумма [MeursaultSporeBulletLong:`Споровых патронов 【Основные】`] и [MeursaultSporeBulletShort:`Споровых патронов 【Картечь】`] составляет 25% или меньше от максимума, а <color=#80c9ff>СД</color> после [MeursaultSporeBulletReloading:`Перезарядки 【Прорастание】`] будет выше -40"
     },
     {
       "id": "limtochess_defense_identity_condition_10611",
-      "content": "Использовать Защитный навык, когда кончились Патроны, если доступна перезарядка"
+      "content": "Использовать Защитный навык, когда кончились [Bullet:`Патроны`], если доступна [FullReload:`Перезарядка`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10713",
-      "content": "Использовать Защитный навык при счётчике Заряда менее 15, если можно подготовить «Перегрузку»"
+      "content": "Использовать Защитный навык при счётчике [Charge:`Заряда`] менее 15, если можно подготовить [WOverCharge:`Перегрузку`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10813",
-      "content": "Использовать Защитный навык для смены Мастей, когда в очереди стоит не менее 2 копий 1-го навыка"
+      "content": "Использовать Защитный навык для смены текущей [@Tuple(HanafudaOne,HanafudaTwo,HanafudaThree):`Масти`](#9f6a3a), когда в очереди стоит не менее двух копий 1-го навыка"
     },
     {
       "id": "limtochess_defense_identity_condition_10816",
-      "content": "Использовать Защитный навык для входа в «Примерочную» при 10% ОЗ или менее, либо для исцеления в «Примерочной», если ОЗ не максимальны"
+      "content": "Использовать Защитный навык для входа в состояние [RougeIshmaelCocoon:`Примерочной`] при менее чем 10% <color=#00ff9c>ОЗ</color>, либо для восстановления <color=#00ff9c>ОЗ</color>, если они не максимальны"
     },
     {
       "id": "limtochess_defense_identity_condition_10902",
-      "content": "Использовать Защитный навык при выборе целью атаки, если имеется 5+ силы Дыхания активирует усиленную контратаку пассивного навыка «Клинок тёмного облака»"
+      "content": "Использовать Защитный навык будучи целью атаки, если имеющиеся 5+ силы [Breath:`Дыхания`] активируют усиленную контратаку <color=#fe6f01>「Правила подворотен」</color> через пассивное умение <b>「Клинок тёмного облака」</b>"
     },
     {
       "id": "limtochess_defense_identity_condition_10909",
-      "content": "Использовать Защитный навык, когда можно активировать «Одолженное время»"
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRentalTwoPersonality:`Одолженное время`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10913",
-      "content": "Использовать Защитный навык при менее 3 «Терзаний слезами», если после использования СД останется выше -40"
+      "content": "Использовать Защитный навык при менее 3 чем [SwordCutwithTear:`Терзаниях слезами`], если после его использования <color=#80c9ff>СД</color> останется выше -40"
     },
     {
       "id": "limtochess_defense_identity_condition_10915",
-      "content": "Использовать Защитный навык, если у этой грешника нет «Рефлексии», а у атакующего врага 3+ вида негативных эффектов, что позволит активировать «Критику»"
+      "content": "Использовать Защитный навык, если нет [TestWaitDocentRodion:`Рефлексии`], а у атакующего 3+ типа негативных эффектов, что позволит активировать альтернативный Защитный навык <color=#fe6f01>「Критика」</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10916",
-      "content": "Использовать Защитный навык при менее 5 «Скоростных патронов», если их можно получить"
+      "content": "Использовать Защитный навык при менее чем 5 [AccelBullet:`Скоростных патронах`], если их можно получить"
     },
     {
       "id": "limtochess_defense_identity_condition_11113",
-      "content": "Использовать Защитный навык, когда можно активировать «Одолженное время»"
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRental_Re:`Одолженное время`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11213",
-      "content": "Использовать Защитный навык, если у врага 40% ОЗ или менее и можно подготовить дополнительную атаку «Милость»"
+      "content": "Использовать Защитный навык, если у противника 40% <color=#00ff9c>ОЗ</color> или менее и можно подготовить альтернативный первый навык <color=#fed133>「Милость」</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10111",
-      "content": "Использовать Защитный навык вместо 1-го навыка при менее 3 «Фей приманок»"
+      "content": "Использовать Защитный навык вместо 1-го навыка при менее чем 3 [GlowingLantern:`Феи-приманки`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10113",
-      "content": "Использовать Защитный навык, когда есть враг для Контратаки и менее 2 «Разорванных воспоминаний»"
+      "content": "Использовать Защитный навык при менее чем 2 [BoseProjektil:`Разорванных воспоминаниях`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_10114",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Стремительности [У]» и он не должен получить его на следующем ходу"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [LegStrengthHorseYisang:`Стремительности 【У】`] и она не получается на следующий ход"
     },
     {
       "id": "limtochess_defense_identity_condition_10207",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Тремора меньше 6"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Vibration:`Тремора`] меньше 6"
     },
     {
       "id": "limtochess_defense_identity_condition_10210",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 5"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_10211",
-      "content": "Использовать Защитный навык при выборе целью атаки, если на этом грешнике 10+ Огня"
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 10+ [Combustion:`Огня`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10212",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этого грешника нет «Стремительности [Мао]»"
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_10312",
-      "content": "Использовать Защитный навык при выборе целью атаки при счётчике «Любви и Ненависти» меньше 4"
+      "content": "Использовать Защитный навык будучи целью атаки, если счётчик своей [ThePowerOfLoveAndHate:`Любви и ненависти`] меньше 4"
     },
     {
       "id": "limtochess_defense_identity_condition_10313",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этого грешника нет «Проявляющихся рогов [發角]»"
+      "content": "Использовать Защитный навык при отсутствии [GrownHorns:`Проявляющихся рогов`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_10411",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этогоы грешника нет «Стремительности [Мао]»"
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_10413",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Стойки защитника»"
+      "content": "Использовать Защитный навык вместо 1-го навыка, при отсутствии [ProtectStanceRyoshu:`Стойки защитника`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10503",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если счётчик Заряда меньше 5"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_10506",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 5"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_10612",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 10"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 10"
     },
     {
       "id": "limtochess_defense_identity_condition_10709",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 5"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_10714",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этого грешника нет «Кровавого пламени [血炎]»"
+      "content": "Использовать Защитный навык при отсутствии [ChickenStance:`Кровавого пламени`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_10810",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Защитной стойки»"
+      "content": "Использовать Защитный навык вместо 1-го навыка при отсутствии [DefensiveStance:`Защитной стойки`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10905",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если счётчик Заряда меньше 5"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_10912",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Змеиной руки» и она не должна получить её на следующем ходу"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [SnakeStance:`Змеиной руки`] и она не получается на следующий ход"
     },
     {
       "id": "limtochess_defense_identity_condition_10914",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 5"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
     },
     {
       "id": "limtochess_defense_identity_condition_11010",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Тремора меньше 3"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Vibration:`Тремора`] меньше 3"
     },
     {
       "id": "limtochess_defense_identity_condition_11014",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этого грешника нет «Кровавого пламени [血炎]»"
+      "content": "Использовать Защитный навык при отсутствии [ChickenStance:`Кровавого пламени`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_11015",
-      "content": "Использовать Защитный навык вместо 1-го навыка при силе Дыхании меньше 25. При 25+ силы Дыхания использовать Защитный навык при выборе целью атаки"
+      "content": "Использовать Защитный навык вместо 1-го навыка при силе [Breath:`Дыхания`] меньше 25; при 25+ силы [Breath:`Дыхания`] использовать Защитный навык будучи целью атаки"
     },
     {
       "id": "limtochess_defense_identity_condition_11110",
-      "content": "При выборе целью атаки использовать Защитный навык, если счётчик Заряда меньше 15"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 15"
     },
     {
       "id": "limtochess_defense_identity_condition_11112",
-      "content": "Использовать Защитный навык, когда есть цель для Контратаки и у этого грешника нет «Стремительности [Мао]»"
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
     },
     {
       "id": "limtochess_defense_identity_condition_11211",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если «Топливо 12-го Района» меньше 50"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если [FirePunchFuel:`Топливо 12-го Района`] меньше 50"
     },
     {
       "id": "limtochess_defense_identity_condition_11212",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Змеиной руки» и он не должен получить её на следующем ходу"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [SnakeStance:`Змеиной руки`] и она не получается на следующий ход"
     },
     {
       "id": "limtochess_defense_identity_condition_11215",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если у этого грешника нет «Высоковольтного экзоскелета»"
+      "content": "Использовать Защитный навык вместо 1-го навыка при отсутствии [HighVoltageExoshell:`Высоковольтного экзоскелета`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10105",
-      "content": "При выборе целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыков"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыка"
     },
     {
       "id": "limtochess_defense_identity_condition_11105",
-      "content": "При выборе целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыков"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыка"
     },
     {
       "id": "limtochess_defense_identity_condition_10108",
-      "content": "При выборе целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить Сброс для поддержания или получения Откровений"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить [Discard:`Сброс`] для поддержания или получения [KnowledgeExplored:`Откровений`](#f8c200)"
     },
     {
       "id": "limtochess_defense_identity_condition_10608",
-      "content": "При выборе целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить Сброс для поддержания или получения Откровений"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить [Discard:`Сброс`] для поддержания или получения [KnowledgeExplored:`Откровений`](#f8c200)"
     },
     {
       "id": "limtochess_defense_identity_condition_10510",
-      "content": "При выборе целью атаки использовать Защитный навык, если можно поддержать или получить Откровения, не расходуя 3-й навык из очереди"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если можно поддержать или получить [KnowledgeExplored:`Откровения`](#f8c200), не расходуя 3-й навык из очереди"
     },
     {
       "id": "limtochess_defense_identity_condition_10907",
-      "content": "При выборе целью атаки использовать Защитный навык, если можно поддержать или получить Откровения, не расходуя 3-й навык из очереди"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если можно поддержать или получить [KnowledgeExplored:`Откровения`](#f8c200), не расходуя 3-й навык из очереди"
     },
     {
       "id": "limtochess_defense_identity_condition_10116",
-      "content": "Использовать Защитный навык вместо 1-го навыка при счётчике Заряда меньше 7, если ОЗ после использования будут 60%+. Также использовать Защитный навык при Заряде выше 15 и ОЗ ниже 85%"
+      "content": "Использовать Защитный навык вместо 1-го навыка при счётчике [Charge:`Заряда`] меньше 7, если <color=#00ff9c>ОЗ</color> после его использования будут больше 60%; использовать Защитный навык при счётчике [Charge:`Заряда`] выше 15 и <color=#00ff9c>ОЗ</color> ниже 85%"
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
-      "content": "Использовать Защитный навык вместо 1-го навыка при 10+ Кровавого пиршества, менее 10 Брони из застывшей крови и 60%+ ОЗ"
+      "content": "Использовать Защитный навык вместо 1-го навыка при 10+ [BloodDinner:`Кровавого пиршества`], менее чем 10 [BloodArmorMeursault:`Брони из застывшей крови`] и 60%+ <color=#00ff9c>ОЗ</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10414",
-      "content": "При выборе целью атаки использовать Защитный навык при 80%+ ОЗ, менее 10 Лепестков и отсутствии Уязвимости"
+      "content": "Оказавшись целью атаки использовать Защитный навык при 80%+ <color=#00ff9c>ОЗ</color>, менее чем 10 [AlriuneEGOWe:`Лепестках`] и отсутствии [Vulnerable:`Уязвимости`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10513",
-      "content": "При выборе целью атаки использовать Защитный навык при менее 3 «Кровавой брони», если ОЗ целевого союзника будут 60%+ после поглощения Кровотечения"
+      "content": "Оказавшись целью атаки использовать Защитный навык при менее чем 3 [BloodArmor:`Кровавой брони`], если <color=#00ff9c>ОЗ</color> Грешника с наименьшими текущими <color=#00ff9c>ОЗ</color> (Возможно себя) будут выше 60% после поглощения [Laceration:`Кровотечения`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10605",
-      "content": "При выборе целью атаки использовать Защитный навык при 50% ОЗ или менее 2 Ампул Корп. K"
+      "content": "Оказавшись целью атаки использовать Защитный навык при менее чем 50% <color=#00ff9c>ОЗ</color> или менее чем 2 [KCorpSerum:`Ампулах Корп. K`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10702",
-      "content": "При выборе целью атаки использовать Защитный навык при счётчике Дыхания 3+, если ОЗ будут 60%+ после расхода 5 ОЗ"
+      "content": "Оказавшись целью атаки использовать Защитный навык при счётчике [Breath:`Дыхания`] 3+, если свои <color=#00ff9c>ОЗ</color> будут выше 60% после расхода 5 <color=#00ff9c>ОЗ</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10705",
-      "content": "При выборе целью атаки использовать Защитный навык при 60%+ ОЗ, СД от -20 до 0 и менее 5 Утопания на себе"
+      "content": "Оказавшись целью атаки использовать Защитный навык при <color=#80c9ff>СД</color> от -20 до 0, более чем 60% <color=#00ff9c>ОЗ</color> и менее чем 5 [Sinking:`Утопания`] на себе"
     },
     {
       "id": "limtochess_defense_identity_condition_11005",
-      "content": "Использовать Защитный навык при СД -30 или ниже"
+      "content": "Использовать Защитный навык при -30 <color=#80c9ff>СД</color> или ниже"
     },
     {
       "id": "limtochess_defense_identity_condition_11006",
-      "content": "При выборе целью атаки использовать Защитный навык при наличии 4 Талисманов и доступного после этого 3-го навыка для их передачи"
+      "content": "Оказавшись целью атаки использовать Защитный навык при наличии 4 [Talisman:`Оберегов`] и доступного после этого 3-го навыка для их передачи противнику"
     },
     {
       "id": "limtochess_defense_identity_condition_11016",
-      "content": "Использовать Защитный навык вместо 1-го навыка, если грешник не в состоянии «Неудержимого неистовства», счётчик Пульсации меньше 15, а ОЗ после использования будут 60%+"
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [BuffetSinclair:`Неудержимого неистовствоа`], счётчик [ChargeRougeAlly:`Пульсации`](;ChargeRouge) меньше 15, а свои <color=#00ff9c>ОЗ</color> после его использования будут выше 60%"
     },
     {
       "id": "limtochess_defense_identity_condition_11107",
-      "content": "При выборе целью атаки использовать Защитный навык, если Магических пуль меньше 6, а СД после использования останется 20+"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если количество [FreischutzShotCount:`Магических пуль`] меньше 6, а <color=#80c9ff>СД</color> после использования останется выше 20"
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "Использовать Защитный навык при ОЗ ниже 40% и наличии Кровавого пиршества. В любом другом случае использовать Защитный навык вместо 1-го при менее 3 «Болезненных сердец» и 60%+ ОЗ после получения Кровотечения"
+      "content": "Использовать Защитный навык при менее чем 40% <color=#00ff9c>ОЗ</color> и наличии [BloodDinner:`Кровавого пиршества`]; в любом другом случае использовать Защитный навык вместо 1-го при менее чем 3 [WornHeartGreg:`Болезненного сердца`] и более чем 60% <color=#00ff9c>ОЗ</color> после получения [Laceration:`Кровотечения`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
-      "content": "Использовать Защитный навык вместо 1-го при менее 8 «Ламп» и 60%+ ОЗ после потери ОЗ"
+      "content": "Использовать Защитный навык вместо 1-го при менее чем 8 [LanternGregBigBird:`Лампах`](;LanternHohenheimBigBird) и более чем 60% остающихся <color=#00ff9c>ОЗ</color> после потери <color=#00ff9c>ОЗ</color> от него"
     },
     {
       "id": "limtochess_defense_identity_condition_10215",
-      "content": "Использовать Защитный навык в состоянии «Самоосвобождение — состояние потока», если у союзника 70% ОЗ или менее и нет Вспомогательной защиты"
+      "content": "Использовать Защитный навык в состоянии [SilverOpportunity:`Самоосвобождения - состояние потока`], если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10614",
-      "content": "Использовать Защитный навык, если у союзника 70% ОЗ или менее и нет Вспомогательной защиты"
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10615",
-      "content": "При выборе целью атаки использовать Защитный навык при силе Дыхании меньше 5, если ни на одном враге нет «Опутывание [Хон Лу]»"
+      "content": "Оказавшись целью атаки использовать Защитный навык при силе [Breath:`Дыхания`] меньше 5, если ни на одном противнике нет [TiedRopeHonglu:`Опутывания 【Хон Лу】`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10711",
-      "content": "При выборе целью атаки использовать Защитный навык, если Хон Лу из Офиса «Точки» доступен для поддержки и у этого грешника нет «Концентрация【Снайпер】»"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если <b>「Представитель Офиса «Точки»」</b> Хон Лу находится на поле боя и у <b>「Корректировщика Офиса «Точки»」</b> Хитклифа нет [LogicAtelierAM:`Концентрации 【Снайпер】`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10808",
-      "content": "При выборе целью атаки использовать Защитный навык, если у одного из соседних союзников 35 СД или меньше"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если <color=#80c9ff>СД</color> одного из Грешников рядом с собой на приборной панели равна 35 или меньше"
     },
     {
       "id": "limtochess_defense_identity_condition_10811",
-      "content": "Использовать Защитный навык, если у одного из 2 самых быстрых союзников из Клана Курокумо 70% ОЗ или менее и нет Повышения силы защиты"
+      "content": "Использовать Защитный навык, если нет [Endurance:`Повышения силы защиты`] и <color=#00ff9c>ОЗ</color> одного из 2 самых быстрых Грешников Клана «Курокумо» менее 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10815",
-      "content": "Использовать Защитный навык, если у союзника 70% ОЗ или менее и нет Вспомогательной защиты"
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10911",
-      "content": "При выборе целью атаки использовать Защитный навык, если на другом союзнике 3+ Кровотечения"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если на другом Грешнике 3+ [Laceration:`Кровотечения`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10917",
-      "content": "Использовать Защитный навык, если у этого грешника или у одного из 2 союзников с наименьшим % ОЗ имеется 70% ОЗ или менее и нет Щита"
+      "content": "Использовать Защитный навык, если текущие <color=#00ff9c>ОЗ</color> этого Грешника или одного из 2 Грешников с наименьшим процентом ниже 70% и не имеется <color=#366ffb>OЗ Щита</color>"
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "При выборе целью атаки использовать Защитный навык, если Контратака даст меньше 7 «Красных глаз» или «Раскаяния»"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если он даст меньше 7 [RedEyeFirst:`Красных глаз`] или [PenanceFirst:`Раскаяния`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
-      "content": "Использовать Защитный навык, если у союзника 70% ОЗ или менее и нет Вспомогательной защиты"
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10316",
-      "content": "Использовать Защитный навык, если на атакующем враге 4+ «Клин — Синклер»"
+      "content": "Использовать Защитный навык, если на атакующем противнике 4+ [WedgeMarkGreen:`Клина - Синклер`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11017",
-      "content": "Использовать Защитный навык, если на атакующем враге 4+ «Клин — Дон Кихот»"
+      "content": "Использовать Защитный навык, если на атакующем противнике 4+ [WedgeMarkYellow:`Клина - Дон Кихот`]"
     },
     {
       "id": "limtochess_defense_identity_condition_10617",
-      "content": "Если есть «Время слушать», использовать Защитный навык при выборе целью атаки. Иначе использовать Защитный навык, если у союзника 70% ОЗ или менее и нет Вспомогательной защиты"
+      "content": "Если есть [TimeToListenHonglu:`Время для слушания`], использовать Защитный навык будучи целью атаки; в любом другом случае использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
     },
     {
       "id": "limtochess_defense_identity_condition_10717",
-      "content": "При выборе целью атаки использовать Защитный навык, если ОЗ этого грешника составляют 50%+"
+      "content": "Оказавшись целью атаки использовать Защитный навык, если свои <color=#00ff9c>ОЗ</color> выше 50%"
     },
     {
       "id": "limtochess_defense_identity_condition_10117",
-      "content": "Использовать Защитный навык, если на атакующем враге есть «Правило: выбор Защитных навыков в качестве цели запрещён»"
+      "content": "Использовать Защитный навык, если на атакующем противнике есть [RuleDontC:`Правило: Запрещено нацеливаться на защищающихся`]"
     },
     {
       "id": "limtochess_defense_identity_condition_11217",
-      "content": "Использовать Защитный навык, если ни у одного союзника нет «Нитяной привязи»"
+      "content": "Использовать Защитный навык, если ни у одного Грешника нет [RougeGregLink:`Привязи из нити`]"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -4046,11 +4046,11 @@
     },
     {
       "id": "limtochess_part_focus_6011_pole_broken",
-      "content": "Телефонный столб разрушен"
+      "content": "Часть <b>「Телефонные столбы」</b> отсечена"
     },
     {
       "id": "limtochess_part_focus_6011_pole_failed",
-      "content": "Не удалось разрушить Телефонный столб"
+      "content": "Не удалось отсечь Часть <b>「Телефонные столбы」</b>"
     },
     {
       "id": "limtochess_part_focus_6011_pole_imminent",
@@ -4070,7 +4070,7 @@
     },
     {
       "id": "limtochess_ink_start_ego_resource_help",
-      "content": "Ресурсы ЭГО не переносятся между боями. В начале каждого боя вы получаете ресурсы ЭГО в зависимости от текущей команды.\n\nЗа каждый грех вы получаете половину от общего числа навыков этого греха среди всех Идентичностей отряда, включая Резервных (с округлением вниз).\n · Навыки 1, 2 и 3 засчитываются за 3, 2 и 1 соответственно.\n · Защитные навыки не учитываются."
+      "content": "ЭГО Ресурсы не переносятся между боями. В начале каждого боя вы получаете ЭГО Ресурсы в зависимости от текущей команды.\n\nЗа каждый грех вы получаете половину от общего числа навыков этого греха среди всех Идентичностей отряда, включая Резервных (с округлением вниз).\n · Навыки 1, 2 и 3 засчитываются за 3, 2 и 1 соответственно.\n · Защитные навыки не учитываются."
     },
     {
       "id": "limtochess_pass_weekly_max_limit",
@@ -4270,11 +4270,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401003011",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями «Корп. H» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Корп. H в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003012",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями «Дома Пауков» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Дома Пауков в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003013",
@@ -4282,7 +4282,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401003014",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями «Сизифа» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Сизифов (Гран-магазэна «Сизиф») в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003015",
@@ -4290,27 +4290,27 @@
     },
     {
       "id": "mission_ui_condition_tags_401003016",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями «Большого Пальца» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями Большого Пальца в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003017",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями «Указательного Пальца» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Указательного Пальца в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003018",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями «Среднего Пальца» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Среднего Пальца в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003019",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями «Безымянного Пальца» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями Безымянного Пальца в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003020",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями «Офиса „Рассвета“» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Офиса «Рассвета» в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003021",
-      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями «Офиса „Клина“» в команде"
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Офиса «Клина» в команде"
     },
     {
       "id": "mission_ui_condition_tags_401003022",
