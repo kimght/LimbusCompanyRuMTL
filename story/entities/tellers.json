@@ -4176,7 +4176,7 @@
   },
   {
     "original": "Leather Glove",
-    "translation": "Кожаная Перчатка",
+    "translation": "Кожаная перчатка",
     "model": null
   },
   {
@@ -4497,6 +4497,11 @@
   {
     "original": "Le Rouge Store Manager",
     "translation": "Менеджер магазина Ле Руж",
+    "model": null
+  },
+  {
+    "original": "Dubois?",
+    "translation": "Дюбуа?",
     "model": null
   }
 ]
