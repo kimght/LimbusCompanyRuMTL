@@ -87,7 +87,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "На 15% больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%,"
+                  "desc": "На 15% больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%"
                 }
               ]
             }
@@ -109,7 +109,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "На <style=\"highlight\">20%</style> больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%,"
+                  "desc": "На <style=\"highlight\">20%</style> больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%"
                 },
                 {
                   "desc": "<style=\"highlight\">[TargetKill] Получает 1 [Agility:`Спешку`] на следующий ход</style>"
@@ -134,7 +134,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "На <style=\"highlight\">30%</style> больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%,"
+                  "desc": "На <style=\"highlight\">30%</style> больше урона, если <color=#00ff9c>ОЗ</color> цели ниже 30%"
                 },
                 {
                   "desc": "[TargetKill] Получает <style=\"highlight\">3</style> [Agility:`Спешки`] на следующий ход"

@@ -2103,6 +2103,10 @@
     {
       "id": "limtochess_entrance_coming_soon",
       "content": "В работе"
+    },
+    {
+      "id": "unitinfo_synergy_member_ego_required_level",
+      "content": "{0} - Уровень связи {1}"
     }
   ]
 }

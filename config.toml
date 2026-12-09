@@ -135,6 +135,7 @@ apply_for = [
   "Bufs*.json",
   "BattleResultHint-*.json",
   "Walpu*EventText.json",
+  "LimtochessUI.json",
   "UI_Mission_MirrorDungeon*Event.json",
   "RPGSystem/rpg-loc-item-common-*.json"
 ]

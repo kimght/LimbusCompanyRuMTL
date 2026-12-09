@@ -1058,7 +1058,7 @@
         {
           "level": 3,
           "name": "Непростительный грех",
-          "desc": "При попадании этим навыком восстанавливает свои <color=#00ff9c>ОЗ</color> на 50% от нанесённого урона (До 100 за навык)\n\n[WhenUse] Наносит на (Процент своих потерянных <color=#00ff9c>ОЗ</color>)% больше урона (До 60%)\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]\n[WhenUse] Тратит всё имеющееся значение [BloodyHandGregFirst:`Окровавленной руки`] свыше 10 и получает следующие эффекты:\n- Восстанавливает (Потраченное количество × 3) <color=#00ff9c>ОЗ</color>\n- Если было потрачено 10 и более, Сила монет +1\n[WhenUse] Получает 10 [Laceration:`Кровотечения`]\n[EndSkill] Восстанавливает себе 10% <color=#00ff9c>ОЗ</color>",
+          "desc": "※ При попадании этим навыком восстанавливает свои <color=#00ff9c>ОЗ</color> на 50% от нанесённого урона (До 100 за навык)\n\n[WhenUse] Наносит на (Процент своих потерянных <color=#00ff9c>ОЗ</color>)% больше урона (До 60%)\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]\n[WhenUse] Тратит всё имеющееся значение [BloodyHandGregFirst:`Окровавленной руки`] свыше 10 и получает следующие эффекты:\n- Восстанавливает (Потраченное количество × 3) <color=#00ff9c>ОЗ</color>\n- Если было потрачено 10 и более, Сила монет +1\n[WhenUse] Получает 10 [Laceration:`Кровотечения`]\n[EndSkill] Восстанавливает себе 10% <color=#00ff9c>ОЗ</color>",
           "coinlist": [
             {
               "coindescs": [
@@ -1092,7 +1092,7 @@
         {
           "level": 4,
           "name": "Непростительный грех",
-          "desc": "При попадании этим навыком восстанавливает свои <color=#00ff9c>ОЗ</color> на 50% от нанесённого урона (До 100 за навык)\n\n[WhenUse] Наносит на (Процент своих потерянных <color=#00ff9c>ОЗ</color> <style=\"highlight\">× 1.5</style>)% больше урона (До <style=\"highlight\">90%</style>)\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]\n[WhenUse] Тратит всё имеющееся значение [BloodyHandGregFirst:`Окровавленной руки`] свыше 10 и получает следующие эффекты:\n- Восстанавливает (Потраченное количество × 3) <color=#00ff9c>ОЗ</color>\n- Если было потрачено 10 и более, Сила монет +1\n<style=\"highlight\">- Если было потрачено 20 и более, вновь подкидывает последнюю монету 1 раз</style>\n[WhenUse] Получает 10 [Laceration:`Кровотечения`]\n[EndSkill] Восстанавливает себе 10% <color=#00ff9c>ОЗ</color>",
+          "desc": "※ При попадании этим навыком восстанавливает свои <color=#00ff9c>ОЗ</color> на 50% от нанесённого урона (До 100 за навык)\n\n[WhenUse] Наносит на (Процент своих потерянных <color=#00ff9c>ОЗ</color> <style=\"highlight\">× 1.5</style>)% больше урона (До <style=\"highlight\">90%</style>)\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]\n[WhenUse] Тратит всё имеющееся значение [BloodyHandGregFirst:`Окровавленной руки`] свыше 10 и получает следующие эффекты:\n- Восстанавливает (Потраченное количество × 3) <color=#00ff9c>ОЗ</color>\n- Если было потрачено 10 и более, Сила монет +1\n<style=\"highlight\">- Если было потрачено 20 и более, вновь подкидывает последнюю монету 1 раз</style>\n[WhenUse] Получает 10 [Laceration:`Кровотечения`]\n[EndSkill] Восстанавливает себе 10% <color=#00ff9c>ОЗ</color>",
           "coinlist": [
             {
               "coindescs": [
@@ -3302,6 +3302,323 @@
               "coindescs": [
                 {
                   "desc": "[OnSucceedAttack] Наносит 1 [Vibration:`Тремор`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пульсирующая нить",
+          "desc": "[StartBattle] Восстанавливает 10% <color=#00ff9c>ОЗ</color> для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[WhenUse] Если счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) ниже 5, то тратит (2 × (5 - Текущий счётчик [ChargeRougeAlly:`Пульсации`](;ChargeRouge)))% <color=#00ff9c>ОЗ</color> для его повышения до 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Пульсирующая нить",
+          "desc": "[StartBattle] Восстанавливает 10% <color=#00ff9c>ОЗ</color> для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[WhenUse] Если счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) ниже 5, то тратит (2 × (5 - Текущий счётчик [ChargeRougeAlly:`Пульсации`](;ChargeRouge)))% <color=#00ff9c>ОЗ</color> для его повышения до 5\n<style=\"highlight\">[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Пульсирующая нить",
+          "desc": "[StartBattle] Восстанавливает 10% <color=#00ff9c>ОЗ</color> для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[WhenUse] Если счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) ниже 5, то тратит (2 × (5 - Текущий счётчик [ChargeRougeAlly:`Пульсации`](;ChargeRouge)))% <color=#00ff9c>ОЗ</color> для его повышения до 5\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 единицы силы своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) (До 2)</style>\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Тоска и желание в единой нити",
+          "desc": "[StartBattle] Повышает счётчик [Charge:`Заряда`] на 4 для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[StartBattle] Даёт 1 [AttackUp:`Повышение уровня атаки`] всем Идентичностям «Ле Руж», которые экипировали навыки с грехом <color=#fe6f01>Похоти</color> (Единожды за ход; учитывая себя)\n[WhenUse] Тратит 4 единицы счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы получить +1 к Итоговой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Тоска и желание в единой нити",
+          "desc": "[StartBattle] Повышает счётчик [Charge:`Заряда`] на 4 для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[StartBattle] Даёт 1 [AttackUp:`Повышение уровня атаки`] всем Идентичностям «Ле Руж», которые экипировали навыки с грехом <color=#fe6f01>Похоти</color> (Единожды за ход; учитывая себя)\n<style=\"highlight\">[WhenUse] Сила монет +1 за каждые 6 [Laceration:`Кровотечения`] на цели (До 2)</style>\n[WhenUse] Тратит 4 единицы счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы получить +1 к Итоговой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Тоска и желание в единой нити",
+          "desc": "[StartBattle] Повышает счётчик [Charge:`Заряда`] на 4 для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (Единожды за ход)\n[StartBattle] Даёт 1 [AttackUp:`Повышение уровня атаки`] всем Идентичностям «Ле Руж», которые экипировали навыки с грехом <color=#fe6f01>Похоти</color> (Единожды за ход; учитывая себя)\n<style=\"highlight\">[WhenUse] Итоговая сила +1 за каждые 2 единицы силы своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) (До 2)</style>\n[WhenUse] Сила монет +1 за каждые 6 [Laceration:`Кровотечения`] на цели (До 2)\n[WhenUse] Тратит 4 единицы счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы получить +1 к Итоговой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Сияющий клубок нитей",
+          "desc": "[StartBattle] Даёт 2 [AttackUp:`Повышения уровня атаки`] себе и Идентичности, которая имеет [RougeGregLink:`Привязь из нити`]\n[StartBattle] Даёт 2 [Enhancement:`Повышения силы атаки`] и 3 [RougeGregAutoHeal:`Стежка`] для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (До 2 раз за ход; если эта Идентичность принадлежит «Ле Руж», то даёт ей 2 [AttackDmgUp:`Повышения урона`] вместе с этим)\n\n[WhenUse] Если сила своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) равна 2 и более, Итоговая сила +1\n[WhenUse] Сила монет +1 против целей с 6 и более [Laceration:`Кровотечения`]\n[WhenUse] Наносит на (Текущее значение [RougeGregWarmUp:`Переплетённости в багрянце`] × 30)% больше урона (До 60%)\n\n[EndSkill] Тратит до 15 единиц счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы повысить счётчик [Charge:`Заряда`] на столько же единиц для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`]\n- Если счётчик [Charge:`Заряда`] этой Идентичности повышается сверх максимума из-за этого, то восстанавливает ей (Избыточный счётчик [Charge:`Заряда`])% <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [DefenseDown:`Понижение уровня защиты`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Сияющий клубок нитей",
+          "desc": "[StartBattle] Даёт 2 [AttackUp:`Повышения уровня атаки`] себе и Идентичности, которая имеет [RougeGregLink:`Привязь из нити`]\n[StartBattle] Даёт 2 [Enhancement:`Повышения силы атаки`] и 3 [RougeGregAutoHeal:`Стежка`] для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`] (До 2 раз за ход; если эта Идентичность принадлежит «Ле Руж», то даёт ей 2 [AttackDmgUp:`Повышения урона`] вместе с этим)\n\n[WhenUse] Итоговая сила +1 <style=\"highlight\">за каждые 2</style> единицы силы своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) <style=\"highlight\">(До 3)</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> [Laceration:`Кровотечения`] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Наносит на (Текущее значение [RougeGregWarmUp:`Переплетённости в багрянце`] × 30)% больше урона (До 60%)\n\n[EndSkill] Тратит до 15 единиц счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы повысить счётчик [Charge:`Заряда`] на столько же единиц для Идентичности, которая имеет [RougeGregLink:`Привязь из нити`]\n- Если счётчик [Charge:`Заряда`] этой Идентичности повышается сверх максимума из-за этого, то восстанавливает ей (Избыточный счётчик [Charge:`Заряда`])% <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [DefenseDown:`Понижение уровня защиты`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:`Кровотечения`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Там, где переплетаются нити",
+          "desc": "<b>[SupportAlly:`Двойственный`] навык</b>\n\n※ С этим навыком [CantDuel], если он направлен на слот навыков другой Идентичности\n\n[StartBattle] Получает 2 [RougeGregAutoHeal:`Стежка`] (Единожды за ход)\n[StartBattle] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 4 (До 2 раз за ход)\n[StartBattle] Если этот навык направлен на слот навыков другой Идентичности, то он заменяется на <b>[SupportAlly:`Двойственный`]</b> альтернативный первый навык <color=#9808de>「Завязывание свободных концов нити」</color> (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Там, где переплетаются нити",
+          "desc": "<b>[SupportAlly:`Двойственный`] навык</b>\n\n※ С этим навыком [CantDuel], если он направлен на слот навыков другой Идентичности\n\n[StartBattle] Получает 2 [RougeGregAutoHeal:`Стежка`] (Единожды за ход)\n<style=\"highlight\">[StartBattle] Повышает счётчик [Charge:`Заряда`] на 2 для Идентичностей, которые экипировали навыки с грехом <color=#fe6f01>Похоти</color> (Единожды за ход; учитывая себя)</style>\n[StartBattle] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 4 (До 2 раз за ход)\n[StartBattle] Если этот навык направлен на слот навыков другой Идентичности, то он заменяется на <b>[SupportAlly:`Двойственный`]</b> альтернативный первый навык <color=#9808de>「Завязывание свободных концов нити」</color> (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Завязывание свободных концов нити",
+          "desc": "<b>[SupportAlly:`Двойственный`] навык</b>\n\n※ Внешние эффекты не могут вызвать повторное использование этого навыка\n\n[BeforeUse] Получает другую [@Tuple(RougeGregRed,RougeGregYellow,RougeGregBlue):`Нить`](#f8c200) на другую в зависимости от текущей:\n- [RougeGregRed:`Рубиновая нить желания`] → [RougeGregYellow:`Золотая нить жажды`]\n- [RougeGregYellow:`Золотая нить жажды`] → [RougeGregBlue:`Сапфировая нить комфорта`]\n- [RougeGregBlue:`Сапфировая нить комфорта`] → [RougeGregRed:`Рубиновая нить желания`]\n- Отсутствует → [RougeGregRed:`Рубиновая нить желания`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Даёт являвшейся целью этого навыка Идентичности [RougeGregLink:`Привязь из нити`], а также один из следующих эффектов в зависимости от текущей <nobr>[@Tuple(RougeGregRed,RougeGregYellow,RougeGregBlue):`Нити`](#f8c200)</nobr>:\n- [RougeGregRed:`Рубиновая нить желания`]: повышает счётчик её [Charge:`Заряда`] на 6\n- [RougeGregYellow:`Золотая нить жажды`]: даёт ей 1 [Enhancement:`Повышение силы атаки`] и 1 [AttackDmgUp:`Повышение урона`]\n- [RougeGregBlue:`Сапфировая нить комфорта`]: восстанавливает ей и себе 15% <color=#00ff9c>ОЗ</color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Извлечь нить",
+          "desc": "※ При попадании этим навыком восстанавливает себе на 8% <color=#00ff9c>ОЗ</color> (Единожды за монету)\n\n[CantDuel]\n[WhenUse] Повышает счётчик своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge) на 3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:`Кровотечение`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Тратит 5 единиц счётчика своей [ChargeRougeAlly:`Пульсации`](;ChargeRouge), чтобы вновь подкинуть эту монету 1 раз"
                 }
               ]
             }

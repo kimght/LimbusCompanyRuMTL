@@ -3,7 +3,7 @@
     {
       "id": 9018601,
       "name": "Дарованная миссия",
-      "desc": "Входит в битву с [RepressedMurderousIntendHard:`Подавленная жаждой крови`]."
+      "desc": "Входит в битву с [RepressedMurderousIntendHard:`Подавленная жаждой крови`](;RepressedMurderousIntend)."
     },
     {
       "id": 9018705,
@@ -13,7 +13,7 @@
     {
       "id": 142001,
       "name": "Дарованная миссия",
-      "desc": "Входит в битву с [WeighedMurderousIntendHard:`Раздавленной жаждой крови`]."
+      "desc": "Входит в битву с [WeighedMurderousIntendHard:`Раздавленной жаждой крови`](;WeighedMurderousIntend)."
     },
     {
       "id": 142101,

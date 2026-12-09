@@ -2187,6 +2187,22 @@
     {
       "id": "introduce_sentence_274",
       "content": "Этот меч, заточенный несдержанным(-и) {0}..."
+    },
+    {
+      "id": "introduce_word_275",
+      "content": "Желание"
+    },
+    {
+      "id": "introduce_sentence_275",
+      "content": "{0} всецело завладело(-а/-и) моим интересом."
+    },
+    {
+      "id": "introduce_word_276",
+      "content": "Нить"
+    },
+    {
+      "id": "introduce_sentence_276",
+      "content": "Ну что, есть {0}(-и/-ы), которую(-го/-ых) нужно спрясть?"
     }
   ]
 }

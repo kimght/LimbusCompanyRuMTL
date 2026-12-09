@@ -1,0 +1,4536 @@
+{
+  "dataList": [
+    {
+      "id": "limtochess_entrance_continue",
+      "content": "Продолжить"
+    },
+    {
+      "id": "limtochess_entrance_new_game",
+      "content": "Начать заново"
+    },
+    {
+      "id": "limtochess_entrance_pass",
+      "content": "Пропуск\nСхемакрафта"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_title",
+      "content": "Начать заново"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_desc",
+      "content": "Прервать текущий забег в Схемакрафте и начать новый?\nПри нажатии «Подтвердить» вы сначала получите награды в соответствии с текущим прогрессом в Схемакрафте, а затем начнётся новый забег."
+    },
+    {
+      "id": "limtochess_mode_name",
+      "content": "Схемакрафт"
+    },
+    {
+      "id": "limtochess_mode_title",
+      "content": "Схемакрафт Бета"
+    },
+    {
+      "id": "limtochess_entrance_enter",
+      "content": "Войти"
+    },
+    {
+      "id": "limtochess_entrance_auto_select_bonus",
+      "content": "Перетасовок случайной команды на этот забег: +{0}"
+    },
+    {
+      "id": "limtochess_entrance_locked",
+      "content": "Вход откроется после {0}."
+    },
+    {
+      "id": "limtochess_room_type_start",
+      "content": "Стартовая комната"
+    },
+    {
+      "id": "limtochess_room_type_empty",
+      "content": "Пустая комната"
+    },
+    {
+      "id": "limtochess_room_type_normal",
+      "content": "Обычное"
+    },
+    {
+      "id": "limtochess_room_type_elite",
+      "content": "Элитное"
+    },
+    {
+      "id": "limtochess_room_type_rest",
+      "content": "Передышка"
+    },
+    {
+      "id": "limtochess_room_type_temptation",
+      "content": "Искушение"
+    },
+    {
+      "id": "limtochess_room_type_event",
+      "content": "Событие"
+    },
+    {
+      "id": "limtochess_room_type_segment_boss",
+      "content": "Босс"
+    },
+    {
+      "id": "limtochess_room_type_final_boss",
+      "content": "Финальный босс"
+    },
+    {
+      "id": "limtochess_roominfo_title_room",
+      "content": "Схема {0}: {1} №{2}"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_none",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_recover",
+      "content": "Восстановление <color=#80c9ff>СД</color> +{0} (активируется при входе в комнату)"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_risk",
+      "content": "Риск потери <color=#80c9ff>СД</color> -{0} (активируется при входе в комнату)"
+    },
+    {
+      "id": "limtochess_roominfo_list_effect",
+      "content": "Эффекты"
+    },
+    {
+      "id": "limtochess_roominfo_list_penalty",
+      "content": "Штрафы"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_boss",
+      "content": "Схематизируйте то, с чем столкнётесь в конце этого забега в Схемакрафте."
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip",
+      "content": "Уйти без выбора, не получая ни эффектов, ни Препятствий"
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_offer",
+      "content": "При входе вы можете выбрать Идентичность или ЭГО для получения (можно отказаться от обоих)."
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_mp",
+      "content": "В зависимости от предложения: <color=#80c9ff>СД</color> {0} для всех Идентичностей команды"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_pick",
+      "content": "При входе выберите один из приведённых ниже эффектов Передышки"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_mp",
+      "content": "Восстановить <color=#80c9ff>СД</color>"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_reroll",
+      "content": "Перетасовки"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_syncup",
+      "content": "Связь +1 для 1 Идентичности в команде"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_freeroll_carry",
+      "content": "Бонусные броски (неиспользованные бонусные броски переносятся в следующую Схему)"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_pool",
+      "content": "При входе появляется одно из указанных ниже событий. Выберите один из вариантов, чтобы получить его эффект"
+    },
+    {
+      "id": "limtochess_roominfo_to_formation",
+      "content": "Выставить команду"
+    },
+    {
+      "id": "limtochess_roominfo_move",
+      "content": "Войти в Представление"
+    },
+    {
+      "id": "limtochess_roominfo_cannot_move",
+      "content": "Недосягаемо"
+    },
+    {
+      "id": "limtochess_battleprep_step_formation",
+      "content": "Команда"
+    },
+    {
+      "id": "limtochess_battleprep_step_defense",
+      "content": "Стратегия\nзащиты"
+    },
+    {
+      "id": "limtochess_battleprep_step_briefing",
+      "content": "Брифинг"
+    },
+    {
+      "id": "limtochess_battleprep_back",
+      "content": "Назад"
+    },
+    {
+      "id": "limtochess_packpreview_grade",
+      "content": "Уровень {0}"
+    },
+    {
+      "id": "limtochess_packpreview_label_random",
+      "content": "Случайно"
+    },
+    {
+      "id": "limtochess_pack_mix_identity",
+      "content": "Получить {1} из {0} Идентичностей"
+    },
+    {
+      "id": "limtochess_pack_mix_ego",
+      "content": "Получить {1} из {0} ЭГО"
+    },
+    {
+      "id": "limtochess_pack_keep_identity",
+      "content": "Идентичности: {0}"
+    },
+    {
+      "id": "limtochess_pack_keep_ego",
+      "content": "ЭГО: {0}"
+    },
+    {
+      "id": "limtochess_pack_keep_suffix",
+      "content": "Доступно"
+    },
+    {
+      "id": "limtochess_pack_mix_identity_none",
+      "content": "Нет Идентичностей"
+    },
+    {
+      "id": "limtochess_pack_mix_ego_none",
+      "content": "Нет ЭГО"
+    },
+    {
+      "id": "limtochess_pack_cost",
+      "content": "СТОИМ. {0}"
+    },
+    {
+      "id": "limtochess_packpreview_tier_line",
+      "content": "{0} / {1} Идентичностей"
+    },
+    {
+      "id": "limtochess_personality_name",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_level",
+      "content": "Ур. {0}"
+    },
+    {
+      "id": "limtochess_battleprep_start",
+      "content": "В бой!"
+    },
+    {
+      "id": "limtochess_defense_option_placeholder",
+      "content": "N"
+    },
+    {
+      "id": "limtochess_defense_option_queue",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_defense_type_guard",
+      "content": "Блок"
+    },
+    {
+      "id": "limtochess_defense_type_evade",
+      "content": "Уклонение"
+    },
+    {
+      "id": "limtochess_defense_type_counter",
+      "content": "Контратака"
+    },
+    {
+      "id": "limtochess_defense_preset_name_0",
+      "content": "Не защищаться"
+    },
+    {
+      "id": "limtochess_defense_preset_name_4",
+      "content": "Под атакой"
+    },
+    {
+      "id": "limtochess_defense_preset_name_6",
+      "content": "Смертельное предчувствие"
+    },
+    {
+      "id": "limtochess_defense_preset_name_7",
+      "content": "Под сильной атакой"
+    },
+    {
+      "id": "limtochess_defense_preset_name_11",
+      "content": "В очереди {0}+ навыков одного греха"
+    },
+    {
+      "id": "limtochess_defense_preset_name_12",
+      "content": "Уникальные условия"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_0",
+      "content": "Не использует Защитные навыки"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_4",
+      "content": "Когда противник собирается применить Атакующий навык против этого Грешника"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_6",
+      "content": "Когда этот Грешник может получить смертельный урон"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_7",
+      "content": "Когда противник собирается применить против этого Грешника свой 3-й или Усиленный 3-й навык"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_11",
+      "content": "Когда в очереди находится {0} или более навыков одного греха"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_12",
+      "content": "Когда выполнены особые условия самой Идентичности"
+    },
+    {
+      "id": "limtochess_defense_default",
+      "content": "По умолчанию"
+    },
+    {
+      "id": "limtochess_defense_all_default",
+      "content": "Сбросить всем"
+    },
+    {
+      "id": "limtochess_defense_all_selected",
+      "content": "Применить ко всем настройки выбранной Идентичности"
+    },
+    {
+      "id": "limtochess_defense_all_none",
+      "content": "Никто не защищается"
+    },
+    {
+      "id": "limtochess_briefing_average_level",
+      "content": "Сред. ур."
+    },
+    {
+      "id": "limtochess_briefing_enemy_status",
+      "content": "Сводка о противниках"
+    },
+    {
+      "id": "limtochess_briefing_speed",
+      "content": "Скорость"
+    },
+    {
+      "id": "limtochess_briefing_ally",
+      "content": "Грешники"
+    },
+    {
+      "id": "limtochess_briefing_enemy",
+      "content": "Противники"
+    },
+    {
+      "id": "limtochess_briefing_headcount",
+      "content": "Численность"
+    },
+    {
+      "id": "limtochess_briefing_threat_0",
+      "content": "Низкая"
+    },
+    {
+      "id": "limtochess_briefing_threat_1",
+      "content": "Умеренная"
+    },
+    {
+      "id": "limtochess_briefing_threat_2",
+      "content": "Высокая"
+    },
+    {
+      "id": "limtochess_briefing_threat_3",
+      "content": "Крайняя"
+    },
+    {
+      "id": "limtochess_briefing_script_0",
+      "content": "Обычное"
+    },
+    {
+      "id": "limtochess_briefing_script_1",
+      "content": "Элитное"
+    },
+    {
+      "id": "limtochess_briefing_script_2",
+      "content": "Босс"
+    },
+    {
+      "id": "limtochess_briefing_wave_tag",
+      "content": "Волна x{0}"
+    },
+    {
+      "id": "limtochess_briefing_enemy_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_briefing_refill",
+      "content": "Прибудет подкрепление противников: {0}."
+    },
+    {
+      "id": "limtochess_briefing_no_refill",
+      "content": "Дополнительные противники не появятся."
+    },
+    {
+      "id": "limtochess_briefing_speed_faster",
+      "content": "Грешники обычно действуют первыми."
+    },
+    {
+      "id": "limtochess_briefing_speed_slower",
+      "content": "Противники обычно действуют первыми."
+    },
+    {
+      "id": "limtochess_briefing_speed_similar",
+      "content": "Скорость Грешников и противников примерно равна."
+    },
+    {
+      "id": "limtochess_briefing_multi_action_tag",
+      "content": "Последовательные действия x{0}"
+    },
+    {
+      "id": "limtochess_briefing_multi_action_grow_tag",
+      "content": "Последовательные действия x{0}→x{1}"
+    },
+    {
+      "id": "limtochess_packselect_my_deck",
+      "content": "Обзор команды"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_packselect_reroll",
+      "content": "Перетасовки"
+    },
+    {
+      "id": "limtochess_packselect_deck_count",
+      "content": "{0} в команде"
+    },
+    {
+      "id": "limtochess_packselect_swap",
+      "content": "Перетасовать набор"
+    },
+    {
+      "id": "limtochess_packselect_swap_cost",
+      "content": "Перетасовать набор · Тратит {0} Перетасовок"
+    },
+    {
+      "id": "limtochess_packselect_swap_done",
+      "content": "Перетасовано"
+    },
+    {
+      "id": "limtochess_packselect_card_reroll",
+      "content": "Заменить"
+    },
+    {
+      "id": "limtochess_packselect_rest_title",
+      "content": "Наборы в этой комнате"
+    },
+    {
+      "id": "limtochess_packselect_rest_desc",
+      "content": "Перетасуйте, чтобы заменить текущий набор на один из наборов ниже"
+    },
+    {
+      "id": "limtochess_packselect_open_pack",
+      "content": "Открыть набор"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_mix",
+      "content": "Открыть набор · Идентичности: {0} · ЭГО: {1}"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_step",
+      "content": "{0} ({1}/{2})"
+    },
+    {
+      "id": "limtochess_packselect_odds_cost",
+      "content": "Стоимость идентичности"
+    },
+    {
+      "id": "limtochess_packselect_odds_ego",
+      "content": "Ранг ЭГО"
+    },
+    {
+      "id": "limtochess_packselect_odds_sync",
+      "content": "Карта Связи"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_cost",
+      "content": "СТОИМ. {0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_sync",
+      "content": "Связь {0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_odds_item",
+      "content": "{0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_pack_title",
+      "content": "Набор [ {0} ]"
+    },
+    {
+      "id": "limtochess_packselect_confirm",
+      "content": "Подтвердить"
+    },
+    {
+      "id": "limtochess_packselect_confirm_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_confirm_preview",
+      "content": "Выбрано:"
+    },
+    {
+      "id": "limtochess_packselect_toggle_recruit",
+      "content": "В команду"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace",
+      "content": "Замена"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment",
+      "content": "Крупица"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "Крупица +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "Унив. крупица +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_syncup",
+      "content": "Связь"
+    },
+    {
+      "id": "limtochess_packselect_desc_recruit",
+      "content": "Добавить в команду.\nНачинает со Связью {0}."
+    },
+    {
+      "id": "limtochess_packselect_desc_replace",
+      "content": "Заменяет текущую Идентичность: [{0}]."
+    },
+    {
+      "id": "limtochess_packselect_desc_ego_equip",
+      "content": "Экипировать в пустой слот ранга {0}."
+    },
+    {
+      "id": "limtochess_packselect_ego_tier",
+      "content": "Уровень связи {0}"
+    },
+    {
+      "id": "limtochess_packselect_sync_change",
+      "content": "Связь {0} → Связь {1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_recruit",
+      "content": "Нанять: {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_replace",
+      "content": "Заменить Идентичность {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_syncup",
+      "content": "{0}: Связь {1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment",
+      "content": "Получить Крупицы {0} ({1} из {2} необходимых для Связи)"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep",
+      "content": "Получить Крупицы {0}: {1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_generic",
+      "content": "{0}: Универсальная крупица +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "Крупицы {0} +{1} ({2} / {3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "Крупицы {0} +{1} → Связь до {2} ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "Крупицы {0} +{1} → Связь до {2}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "Крупицы {0} +{1} → Связь до {2} и Унив. крупица +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "Крупицы {0} +{1} (в запасе: {2})"
+    },
+    {
+      "id": "limtochess_packselect_summary_none",
+      "content": "Не выбрано ни Идентичности, ни ЭГО.\n※ Для Связи 1/2/3 требуется 2/3/3 Крупицы соответственно"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_equip",
+      "content": "{0} экипирует ЭГО"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace",
+      "content": "Заменить ЭГО ({0})"
+    },
+    {
+      "id": "limtochess_packselect_discard",
+      "content": ""
+    },
+    {
+      "id": "limtochess_packselect_full",
+      "content": "Можно выбрать до {0} карт. Нажмите на выбранную карту повторно, чтобы убрать её."
+    },
+    {
+      "id": "limtochess_packselect_full_identity",
+      "content": "Можно выбрать до {0} Идентичностей. Нажмите на выбранную карту повторно, чтобы убрать её."
+    },
+    {
+      "id": "limtochess_packselect_full_ego",
+      "content": "Можно выбрать до {0} карт ЭГО. Нажмите на выбранную карту повторно, чтобы убрать её."
+    },
+    {
+      "id": "limtochess_packselect_count_identity",
+      "content": "Идент. {0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_count_ego",
+      "content": "ЭГО {0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_need_identity",
+      "content": "Выберите ещё {0} карт(ы) Идентичностей для подтверждения."
+    },
+    {
+      "id": "limtochess_packselect_need_ego",
+      "content": "Выберите ещё {0} карт(ы) ЭГО для подтверждения."
+    },
+    {
+      "id": "limtochess_packselect_need_both",
+      "content": "Выберите ещё {0} карт(ы) Идентичностей и {1} карт(ы) ЭГО для подтверждения."
+    },
+    {
+      "id": "limtochess_roster_count",
+      "content": "Команда {0}/{1}"
+    },
+    {
+      "id": "limtochess_roster_replace_note",
+      "content": "Достигнут предел размера команды для этой Схемы ({0}). Уберите {1} участник(а/ов)."
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_title",
+      "content": "Остались незабранные награды."
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_desc",
+      "content": "{0}\nВсё равно продолжить?"
+    },
+    {
+      "id": "limtochess_confirm_overwrite_title",
+      "content": "Начать заново"
+    },
+    {
+      "id": "limtochess_packselect_reroll_bonus_title",
+      "content": "Бонусная перетасовка"
+    },
+    {
+      "id": "limtochess_packselect_reroll_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_elite_swap_title",
+      "content": "Замена Идентичности: {0}"
+    },
+    {
+      "id": "limtochess_elite_swap_head",
+      "content": "Заменяемая Идентичность"
+    },
+    {
+      "id": "limtochess_elite_personality_sync",
+      "content": "{0}: Связь {1}"
+    },
+    {
+      "id": "limtochess_elite_recruit_title",
+      "content": "Нанять: {0}"
+    },
+    {
+      "id": "limtochess_elite_replace_title",
+      "content": "Заменить: {0}"
+    },
+    {
+      "id": "limtochess_elite_keyword_head",
+      "content": "Повысить Связь Идентичности ({0})"
+    },
+    {
+      "id": "limtochess_elite_base_ego",
+      "content": "Базовое ЭГО Грешника"
+    },
+    {
+      "id": "limtochess_elite_growth_title",
+      "content": "Улучшение: Крупицы +{0}"
+    },
+    {
+      "id": "limtochess_elite_growth_head",
+      "content": "Выдать Крупицы 1 Грешнику в команде"
+    },
+    {
+      "id": "limtochess_elite_growth_desc",
+      "content": "Используется для повышения Связи Идентичностей."
+    },
+    {
+      "id": "limtochess_elite_skip_title",
+      "content": "Отказаться"
+    },
+    {
+      "id": "limtochess_elite_skip_head",
+      "content": "Оставить текущую команду"
+    },
+    {
+      "id": "limtochess_elite_sync",
+      "content": "Связь {0}"
+    },
+    {
+      "id": "limtochess_elite_fragments_label",
+      "content": "Крупиц в наличии: {0}"
+    },
+    {
+      "id": "limtochess_elite_back",
+      "content": "Назад"
+    },
+    {
+      "id": "limtochess_elite_confirm",
+      "content": "Подтвердить"
+    },
+    {
+      "id": "limtochess_confirm_pack_none",
+      "content": "Вы не выбрали ни одной карты Идентичности. Можно забрать до {0}."
+    },
+    {
+      "id": "limtochess_confirm_pack_left",
+      "content": "Вы можете забрать ещё {0} карт(ы) Идентичностей (выбрано {1}/{2})."
+    },
+    {
+      "id": "limtochess_confirm_pack_none_ego",
+      "content": "Вы не выбрали ни одной карты ЭГО. Можно забрать до {0}."
+    },
+    {
+      "id": "limtochess_confirm_pack_none_both",
+      "content": "Вы не выбрали ни одной карты. Можно забрать до {0} карт(ы) Идентичностей и {1} карт(ы) ЭГО."
+    },
+    {
+      "id": "limtochess_confirm_pack_left_ego",
+      "content": "Вы можете забрать ещё {0} карт(ы) ЭГО (выбрано {1}/{2})."
+    },
+    {
+      "id": "limtochess_confirm_pack_left_both",
+      "content": "Вы можете забрать ещё {0} карт(ы) Идентичностей и {1} карт(ы) ЭГО (выбрано {2}/{3})."
+    },
+    {
+      "id": "limtochess_confirm_reward_skip",
+      "content": "Продолжить, не забирая ни одной из {0} доступных наград."
+    },
+    {
+      "id": "limtochess_confirm_reward_rest_generic",
+      "content": "Вы всё ещё можете потратить {0} Универсальных крупиц на этой Передышке (до {1} раз).\nПолучение награды Передышки завершит её, и после этого вы не сможете их здесь потратить."
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_title",
+      "content": "Замена ЭГО"
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_desc",
+      "content": "В ячейке {1} ({0}) уже установлено «{2}» (Ур. {3}).\nЗаменить на «{4}» (Ур. {5})?\nОтмена удалит новое ЭГО."
+    },
+    {
+      "id": "limtochess_elite_disabled_swap",
+      "content": "Нет Идентичностей для замены."
+    },
+    {
+      "id": "limtochess_elite_disabled_keyword",
+      "content": "Нет доступных Идентичностей для выбора."
+    },
+    {
+      "id": "limtochess_elite_disabled_growth",
+      "content": "Нет Грешников, способных получить Крупицы."
+    },
+    {
+      "id": "limtochess_elite_head_swap",
+      "content": "Заменить Идентичность"
+    },
+    {
+      "id": "limtochess_elite_head_recruit",
+      "content": "Нанять Идентичность"
+    },
+    {
+      "id": "limtochess_elite_head_growth",
+      "content": "Улучшить"
+    },
+    {
+      "id": "limtochess_elite_growth_target",
+      "content": "Выдать {0} Крупиц(ы) 1 Грешнику в команде"
+    },
+    {
+      "id": "limtochess_elite_base_ego_equipped",
+      "content": "Экипировано базовое ЭГО Грешника"
+    },
+    {
+      "id": "limtochess_elite_roster_full_head",
+      "content": "Команда заполнена"
+    },
+    {
+      "id": "limtochess_elite_roster_full_desc",
+      "content": "Для найма необходимо убрать {0} Идентичность"
+    },
+    {
+      "id": "limtochess_elite_skip_desc",
+      "content": "Продолжить без получения\nЭлитной награды."
+    },
+    {
+      "id": "limtochess_start_title_direct",
+      "content": "Стартовая команда"
+    },
+    {
+      "id": "limtochess_start_title_auto",
+      "content": "Стартовая команда"
+    },
+    {
+      "id": "limtochess_start_toggle_direct",
+      "content": "Ручная сборка"
+    },
+    {
+      "id": "limtochess_start_toggle_auto",
+      "content": "Случайная команда"
+    },
+    {
+      "id": "limtochess_start_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_start_remaining_cost",
+      "content": "Остаток Стоимости"
+    },
+    {
+      "id": "limtochess_start_clear_all",
+      "content": "Снять все"
+    },
+    {
+      "id": "limtochess_start_empty_slot",
+      "content": "Свободный слот"
+    },
+    {
+      "id": "limtochess_start_empty",
+      "content": "Убрать"
+    },
+    {
+      "id": "limtochess_start_locked_band",
+      "content": "Нельзя выставить"
+    },
+    {
+      "id": "limtochess_start_locked_list",
+      "content": "※ Состав Случайной команды нельзя редактировать."
+    },
+    {
+      "id": "limtochess_start_block_budget",
+      "content": "Недостаточно Стоимости"
+    },
+    {
+      "id": "limtochess_start_block_topcost",
+      "content": "Лимит Стоимости {0}"
+    },
+    {
+      "id": "limtochess_start_block_full",
+      "content": "Команда полна"
+    },
+    {
+      "id": "limtochess_start_block_auto",
+      "content": "Выбрана Случайная команда"
+    },
+    {
+      "id": "limtochess_start_desc_auto",
+      "content": "※ Используйте Случайные команды для получения бонусного опыта Пропуска"
+    },
+    {
+      "id": "limtochess_start_desc_topcost",
+      "content": ""
+    },
+    {
+      "id": "limtochess_start_start",
+      "content": "Начать"
+    },
+    {
+      "id": "limtochess_start_saved_deck",
+      "content": "Случайные команды"
+    },
+    {
+      "id": "limtochess_start_reroll",
+      "content": "Перетасовать Случайную команду"
+    },
+    {
+      "id": "limtochess_start_rolls_left",
+      "content": "Осталось\nпопыток"
+    },
+    {
+      "id": "limtochess_start_rolls_bonus",
+      "content": "· Перетасовок случайной команды +{0} за прогресс в прошлом забеге"
+    },
+    {
+      "id": "limtochess_start_reroll_help",
+      "content": "(Тест) Перетасовывает случайную команду.\n\n· Ежедневно выдаётся <color=#5f77fa>{0} попыток</color>, они обновляются со сменой дня.\n· По окончании забега (победа, поражение или отказ) вы получаете <color=#f8c200>бонусные перетасовки</color> для следующего забега в зависимости от числа побеждённых боссов Схем. Бонус не суммируется с прошлым, а рассчитывается заново.\n{1}\n· Бонус тратится раньше ежедневных попыток и не сгорает при смене дня.\n· Суммарно можно использовать до {2} попыток.\n\nТекущий бонус: <color=#f8c200>{3}</color>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_tier",
+      "content": "    - Побеждено боссов Схемы ({0}) : <color=#f8c200>+{1}</color>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_single",
+      "content": "{0} раз(а)"
+    },
+    {
+      "id": "limtochess_start_reroll_help_range",
+      "content": "{0} ~ {1} раз(а)"
+    },
+    {
+      "id": "limtochess_start_reroll_help_open",
+      "content": "{0}+ раз(а)"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag_more",
+      "content": "..."
+    },
+    {
+      "id": "limtochess_confirm_underfilled_desc",
+      "content": "Выбраны не все доступные для выхода Идентичности. (Выставлено {0} / {1})"
+    },
+    {
+      "id": "limtochess_confirm_underfilled_proceed",
+      "content": "Всё равно продолжить?"
+    },
+    {
+      "id": "limtochess_map_roster_standby",
+      "content": "Резерв"
+    },
+    {
+      "id": "limtochess_map_extra_move_steps",
+      "content": "Бонусные броски"
+    },
+    {
+      "id": "limtochess_map_extra_roll_warning",
+      "content": "Лишние броски вызывают Деформацию Схемы"
+    },
+    {
+      "id": "limtochess_map_unreachable_room",
+      "content": "Сейчас невозможно добраться до этого Представления."
+    },
+    {
+      "id": "limtochess_map_legend_title",
+      "content": "Обозначения"
+    },
+    {
+      "id": "limtochess_map_legend_normal",
+      "content": "Обычное столкновение"
+    },
+    {
+      "id": "limtochess_map_legend_elite",
+      "content": "Элитное столкновение"
+    },
+    {
+      "id": "limtochess_map_legend_boss",
+      "content": "Битва с боссом"
+    },
+    {
+      "id": "limtochess_map_legend_rest",
+      "content": "Передышка"
+    },
+    {
+      "id": "limtochess_map_legend_temptation",
+      "content": "Искушение"
+    },
+    {
+      "id": "limtochess_map_section",
+      "content": "Схема {0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_title",
+      "content": "Деформация Схемы"
+    },
+    {
+      "id": "limtochess_roll_penalty_count",
+      "content": "Деформаций Схемы: {0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_next",
+      "content": "1 случайная Деформация (из {0})"
+    },
+    {
+      "id": "limtochess_roll_penalty_next_short",
+      "content": "+1"
+    },
+    {
+      "id": "limtochess_roll_penalty_level",
+      "content": "Уровень противников +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power",
+      "content": "Сила в столкновении +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power",
+      "content": "Итоговая сила +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage",
+      "content": "Наносимый урон +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp",
+      "content": "Макс. <color=#00ff9c>ОЗ</color> +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp",
+      "content": "Макс. <color=#00ff9c>ОЗ</color> босса +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_level_name",
+      "content": "Уровень противников"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power_name",
+      "content": "Сила в столкновении"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power_name",
+      "content": "Итоговая сила"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage_name",
+      "content": "Наносимый урон"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp_name",
+      "content": "Макс. <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp_name",
+      "content": "Макс. <color=#00ff9c>ОЗ</color> босса"
+    },
+    {
+      "id": "limtochess_map_setting_title",
+      "content": "Настройки"
+    },
+    {
+      "id": "limtochess_map_setting_leave",
+      "content": "Приостановить и выйти"
+    },
+    {
+      "id": "limtochess_map_setting_abandon",
+      "content": "Прервать забег"
+    },
+    {
+      "id": "limtochess_map_setting_close",
+      "content": "Закрыть"
+    },
+    {
+      "id": "limtochess_map_setting_wait",
+      "content": "Сейчас нельзя выйти. Повторите попытку через мгновение."
+    },
+    {
+      "id": "limtochess_confirm_leave_title",
+      "content": "Приостановить и выйти"
+    },
+    {
+      "id": "limtochess_confirm_leave_desc",
+      "content": "Приостановить текущий забег в Схемакрафте и вернуться в лобби?\nЧтобы возобновить забег, нажмите «Продолжить» в лобби."
+    },
+    {
+      "id": "limtochess_confirm_abandon_title",
+      "content": "Прервать забег"
+    },
+    {
+      "id": "limtochess_confirm_abandon_desc",
+      "content": "Прервать текущий забег в Схемакрафте?\nПри нажатии «Подтвердить» забег завершится, а вы получите награды согласно текущему прогрессу."
+    },
+    {
+      "id": "limtochess_report_title",
+      "content": "Отчёт о битве"
+    },
+    {
+      "id": "limtochess_report_tab_hp",
+      "content": "График <color=#00ff9c>ОЗ</color> Грешников / противников"
+    },
+    {
+      "id": "limtochess_report_ally",
+      "content": "Грешники"
+    },
+    {
+      "id": "limtochess_report_enemy",
+      "content": "Противники"
+    },
+    {
+      "id": "limtochess_report_legend_death",
+      "content": "Смерть"
+    },
+    {
+      "id": "limtochess_report_legend_ego",
+      "content": "Применение ЭГО"
+    },
+    {
+      "id": "limtochess_report_detail_ally_death",
+      "content": "Смерть соратника"
+    },
+    {
+      "id": "limtochess_report_detail_ego",
+      "content": "Применение ЭГО"
+    },
+    {
+      "id": "limtochess_report_retry_title",
+      "content": "Повторить битву"
+    },
+    {
+      "id": "limtochess_report_retry_desc",
+      "content": "Переиграть это столкновение прямо сейчас?\nНажмите «Отмена», чтобы вернуться на карту Схемы. Вы сможете войти в это столкновение позже."
+    },
+    {
+      "id": "limtochess_report_retry_button",
+      "content": "Повтор (Осталось: <color=#6F87FF>{2}</color>)"
+    },
+    {
+      "id": "limtochess_report_retry_button_unlimited",
+      "content": "Повтор <color=#6F87FF>{0}</color>"
+    },
+    {
+      "id": "limtochess_final_clear",
+      "content": "ЗАЧИЩЕНО"
+    },
+    {
+      "id": "limtochess_final_fail",
+      "content": "ПРОВАЛЕНО"
+    },
+    {
+      "id": "limtochess_report_defeat_title",
+      "content": "СХЕМА ПРОВАЛЕНА"
+    },
+    {
+      "id": "limtochess_report_defeat_title_alt",
+      "content": "СХЕМА ПРОВАЛЕНА"
+    },
+    {
+      "id": "limtochess_report_p0_line",
+      "content": "Общих ходов: {0} · Столкновений: {1} побед, {2} поражений · Одност. ат.: Грешники {3} / Противники {4} · <color=#80c9ff>СД</color> {5} → {6} · Убито {7} · Защ. акт. {8} / Усл. вып. {9} / Проп. очер. {10}"
+    },
+    {
+      "id": "limtochess_report_p0_death",
+      "content": "{0} ← {1}「{2}」"
+    },
+    {
+      "id": "limtochess_report_p0_death_more",
+      "content": "{0} и ещё {1}"
+    },
+    {
+      "id": "limtochess_report_p0_death_noskill",
+      "content": "{0} ← {1}"
+    },
+    {
+      "id": "limtochess_final_stage",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_final_time",
+      "content": "Общее время: {0}"
+    },
+    {
+      "id": "limtochess_final_count",
+      "content": "{0}<color=#a16a3b>/{1}</color>"
+    },
+    {
+      "id": "limtochess_final_complete",
+      "content": "Завершено"
+    },
+    {
+      "id": "limtochess_final_incomplete",
+      "content": "Не завершено"
+    },
+    {
+      "id": "limtochess_final_gift_enhance",
+      "content": "{0} +{1}"
+    },
+    {
+      "id": "limtochess_final_empty",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_final_completion",
+      "content": "Оценка завершённости"
+    },
+    {
+      "id": "limtochess_final_ego",
+      "content": "ЭГО"
+    },
+    {
+      "id": "limtochess_rest_mp_title",
+      "content": "<color=#80c9ff>СД</color> +{0}"
+    },
+    {
+      "id": "limtochess_rest_mp_desc",
+      "content": "Текущий средний: {0} → {1}"
+    },
+    {
+      "id": "limtochess_rest_reroll_title",
+      "content": "Перетасовки +{0}"
+    },
+    {
+      "id": "limtochess_rest_reroll_desc",
+      "content": "Используются для перетасовки Наборов / Идентичностей / ЭГО."
+    },
+    {
+      "id": "limtochess_rest_syncup_title",
+      "content": "Связь +{0} для 1 Идентичности"
+    },
+    {
+      "id": "limtochess_rest_syncup_desc",
+      "content": "Выберите 1 Идентичность из команды для повышения Связи. Не выше Связи {0}."
+    },
+    {
+      "id": "limtochess_rest_syncup_disabled",
+      "content": "Нет Идентичностей для повышения Связи."
+    },
+    {
+      "id": "limtochess_rest_syncup_unowned_cap",
+      "content": "Отсутствующие на аккаунте Идентичности ограничены Связью {0}."
+    },
+    {
+      "id": "limtochess_rest_freeroll_title",
+      "content": "Бонусные броски +{0}"
+    },
+    {
+      "id": "limtochess_rest_freeroll_carry",
+      "content": "Неиспользованные бонусные броски переносятся в следующую Схему."
+    },
+    {
+      "id": "limtochess_rest_generic_label",
+      "content": "Универсальная крупица"
+    },
+    {
+      "id": "limtochess_rest_generic_use",
+      "content": "Использовать Универсальные крупицы"
+    },
+    {
+      "id": "limtochess_rest_generic_desc",
+      "content": "Используйте Универсальные крупицы для повышения Связи Идентичностей со Связью {1} или ниже.\n※ Для Связи 1/2/3 требуется 4/6/6 Универсальных крупиц соответственно.\n※ Каждая имеющаяся Крупица этой Идентичности снижает требование Универсальных крупиц на 2."
+    },
+    {
+      "id": "limtochess_rest_generic_none",
+      "content": "Нет Идентичностей, доступных для повышения с помощью Универсальных крупиц. (Доступно только при Связи {0} или ниже)"
+    },
+    {
+      "id": "limtochess_rest_generic_confirm",
+      "content": "Использовать Универсальные крупицы?"
+    },
+    {
+      "id": "limtochess_rest_growth_title",
+      "content": "Передышка: Улучшение"
+    },
+    {
+      "id": "limtochess_rest_generic_title",
+      "content": "Использовать Универсальные крупицы"
+    },
+    {
+      "id": "limtochess_rest_empty",
+      "content": "Не экипировано"
+    },
+    {
+      "id": "limtochess_bossreward_empty_slot",
+      "content": "Не экипировано"
+    },
+    {
+      "id": "limtochess_rest_sync_change",
+      "content": "Связь {0} → Связь {1}"
+    },
+    {
+      "id": "limtochess_rest_sync_cap",
+      "content": "Предел Связи: {0}"
+    },
+    {
+      "id": "limtochess_rest_generic_need",
+      "content": "Требуется Универсальных крупиц: {0}"
+    },
+    {
+      "id": "limtochess_rest_not_target",
+      "content": "Не подходит"
+    },
+    {
+      "id": "limtochess_rest_select",
+      "content": "Выбрать"
+    },
+    {
+      "id": "limtochess_current_deck",
+      "content": "Обзор команды"
+    },
+    {
+      "id": "limtochess_current_deck_sync",
+      "content": "Связь {0}"
+    },
+    {
+      "id": "limtochess_giftstatus_title",
+      "content": "Состояние даров ЭГО"
+    },
+    {
+      "id": "limtochess_tempt_title_original",
+      "content": "Искушение"
+    },
+    {
+      "id": "limtochess_tempt_original_title",
+      "content": "Получить Идентичность (Связь {0}) + ЭГО"
+    },
+    {
+      "id": "limtochess_tempt_recruit",
+      "content": "Добавить {0} в команду"
+    },
+    {
+      "id": "limtochess_tempt_replace",
+      "content": "Заменить {0}"
+    },
+    {
+      "id": "limtochess_tempt_replace_before",
+      "content": "Текущая Идент.: {0} · Связь {1}"
+    },
+    {
+      "id": "limtochess_tempt_ego_equip",
+      "content": "Экипировать {0} ({1}, Ур. {2})"
+    },
+    {
+      "id": "limtochess_tempt_ego_no_slot",
+      "content": "ЭГО не будет получено, так как нет свободных ячеек ЭГО."
+    },
+    {
+      "id": "limtochess_tempt_ego_none",
+      "content": "Нет доступных ЭГО для получения."
+    },
+    {
+      "id": "limtochess_tempt_skip_title",
+      "content": "Отказаться"
+    },
+    {
+      "id": "limtochess_tempt_skip_desc",
+      "content": "Сохранить текущую команду."
+    },
+    {
+      "id": "limtochess_tempt_roll_cost",
+      "content": "Потерять {1} броск(а/ов) костей"
+    },
+    {
+      "id": "limtochess_tempt_roll_free",
+      "content": "Без потери бросков костей"
+    },
+    {
+      "id": "limtochess_tempt_roll_penalty",
+      "content": "Недостаточно бросков. Деформация Схемы +{0}"
+    },
+    {
+      "id": "limtochess_tempt_before_label",
+      "content": "Текущая Идентичность"
+    },
+    {
+      "id": "limtochess_tempt_before_sync",
+      "content": "Связь"
+    },
+    {
+      "id": "limtochess_battleprep_level_label",
+      "content": "Текущий ур. Идент."
+    },
+    {
+      "id": "limtochess_briefing_threat_title",
+      "content": "Уровень угрозы"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason",
+      "content": "Разница уровней: {0}"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason_script",
+      "content": "Разница уровней: {0} · {2}"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_1",
+      "content": "Элитное +1"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_2",
+      "content": "Босс +2"
+    },
+    {
+      "id": "limtochess_briefing_weak_label",
+      "content": "Уязвимость"
+    },
+    {
+      "id": "limtochess_briefing_weak_none",
+      "content": "Нет уязвимостей"
+    },
+    {
+      "id": "limtochess_briefing_egores_title",
+      "content": "Прирост ресурсов"
+    },
+    {
+      "id": "limtochess_briefing_egores_demand",
+      "content": "Треб. ресурсов"
+    },
+    {
+      "id": "limtochess_briefing_appear",
+      "content": "Противники\nв бою"
+    },
+    {
+      "id": "limtochess_briefing_reinforce",
+      "content": "Подкрепление противников: {0}"
+    },
+    {
+      "id": "limtochess_briefing_refill_card",
+      "content": "Резерв: {0}"
+    },
+    {
+      "id": "limtochess_packselect_screen_title",
+      "content": "Награда за бой: Выбор Набора"
+    },
+    {
+      "id": "limtochess_elite_screen_title",
+      "content": "Выберите Элитную награду"
+    },
+    {
+      "id": "limtochess_bossreward_screen_title",
+      "content": "Награды за зачистку Схемы"
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule",
+      "content": "Одна ячейка относится к ключевому слову отряда, остальные три — случайны."
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule_pair",
+      "content": "1 ячейка ключевого слова отряда · 1 ячейка пары к имеющемуся дару · 2 случайные"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_full",
+      "content": "В наличии {0} дар(ов)"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_none",
+      "content": "Нет доступных даров"
+    },
+    {
+      "id": "limtochess_bossreward_progress",
+      "content": "Сборка: {0}/{1} с 4-й Связью · ЭГО экипировано: {2}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_title",
+      "content": "Улучшение дара +1"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_desc",
+      "content": "При выборе улучшает 1 из имеющихся у вас даров ЭГО."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_title",
+      "content": "Улучшение дара +1 ({0} раз)"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_desc",
+      "content": "При выборе вы {0} раза выбираете и улучшаете имеющиеся дары ЭГО."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_disabled",
+      "content": "Нет даров ЭГО, доступных для улучшения."
+    },
+    {
+      "id": "limtochess_bossreward_reroll_title",
+      "content": "Перетасовки +{0}"
+    },
+    {
+      "id": "limtochess_bossreward_reroll_desc",
+      "content": "Получено Перетасовок: {0}."
+    },
+    {
+      "id": "limtochess_bossreward_sync_under_title",
+      "content": "Связь +{1} для 1 Идентичности со Связью {0} или ниже"
+    },
+    {
+      "id": "limtochess_bossreward_sync_plus_title",
+      "content": "Связь +{1} для 1 Идентичности со Связью {0} или ниже"
+    },
+    {
+      "id": "limtochess_bossreward_sync_desc",
+      "content": "Выберите 1 из {0} Идентичностей, соответствующих условиям."
+    },
+    {
+      "id": "limtochess_bossreward_sync_disabled",
+      "content": "Нет Идентичностей для повышения Связи."
+    },
+    {
+      "id": "limtochess_bossreward_generic_title",
+      "content": "Универсальная крупица +{0}"
+    },
+    {
+      "id": "limtochess_bossreward_generic_desc",
+      "content": "Получите +{0} Универсальных крупиц. Используются на Передышках для повышения Связи других Идентичностей."
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick",
+      "content": "Награды Схемы: Улучшение дара"
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick_count",
+      "content": "Награды Схемы: Улучшение дара ({0}/{1})"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_change",
+      "content": "Улучш. {0} → {1}"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_max",
+      "content": "Макс. улучш."
+    },
+    {
+      "id": "limtochess_bossreward_sync_pick",
+      "content": "Награды Схемы: Улучшение"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_none",
+      "content": "Нельзя улучшить"
+    },
+    {
+      "id": "limtochess_bossreward_pack_random",
+      "content": "+ 1 случайный Набор (Ур. {0})"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner",
+      "content": "+ Получить 1 Набор выбранного Грешника (Ур. {0})"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_pick",
+      "content": "Награды Схемы: Наборы Грешников"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_change",
+      "content": "Набор Грешника (Ур. {0})"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_not_joined",
+      "content": "Не в команде — наймите через карту Идентичности"
+    },
+    {
+      "id": "limtochess_gauge_cycle",
+      "content": "ХОД {0}"
+    },
+    {
+      "id": "limtochess_unitstatus_break",
+      "content": "ОГЛУШЕНИЕ"
+    },
+    {
+      "id": "limtochess_unitstatus_panic",
+      "content": "Паника"
+    },
+    {
+      "id": "limtochess_unitstatus_erode",
+      "content": "Коррозия"
+    },
+    {
+      "id": "limtochess_skillart_awaken",
+      "content": "Пробуждение"
+    },
+    {
+      "id": "limtochess_skillart_erosion",
+      "content": "Коррозия"
+    },
+    {
+      "id": "limtochess_unitstatus_lowmorale",
+      "content": "Тревога"
+    },
+    {
+      "id": "limtochess_egobar_auto_target",
+      "content": "Автовыбор цели"
+    },
+    {
+      "id": "limtochess_egobar_waiting",
+      "content": "Ожидание активации"
+    },
+    {
+      "id": "limtochess_egobar_waiting_target",
+      "content": "Ожидание активации → {0}"
+    },
+    {
+      "id": "limtochess_egobar_lethal",
+      "content": "При смерти"
+    },
+    {
+      "id": "limtochess_egobar_aimed",
+      "content": "Под прицелом: {0}"
+    },
+    {
+      "id": "limtochess_egobar_retreat",
+      "content": "Отступление"
+    },
+    {
+      "id": "limtochess_egobar_block_defect",
+      "content": "Неисправность"
+    },
+    {
+      "id": "limtochess_egobar_block_inactionable",
+      "content": "Обездвижен"
+    },
+    {
+      "id": "limtochess_egobar_block_resource",
+      "content": "Нет ресурсов"
+    },
+    {
+      "id": "limtochess_egobar_block_unusable",
+      "content": "Недоступно"
+    },
+    {
+      "id": "limtochess_egobar_onesided",
+      "content": "Одност.\nатака"
+    },
+    {
+      "id": "limtochess_egobar_resonance",
+      "content": "Резонанс"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack",
+      "content": "Не хватает ресурсов — нужно {0}"
+    },
+    {
+      "id": "limtochess_egobar_notice_no_overclock",
+      "content": "Перегрузка невозможна — нет навыка Коррозии"
+    },
+    {
+      "id": "limtochess_roominfo_pack_label",
+      "content": "Ур. {0} — {1}"
+    },
+    {
+      "id": "limtochess_battle_pause",
+      "content": "Пауза"
+    },
+    {
+      "id": "limtochess_battle_resume",
+      "content": "Продолжить"
+    },
+    {
+      "id": "limtochess_battle_speed",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_battle_resume_hint",
+      "content": "Нажмите кнопку [Пуск/Пауза] для продолжения"
+    },
+    {
+      "id": "limtochess_battle_resume_hint_key",
+      "content": "Нажмите кнопку [Пуск/Пауза] для продолжения"
+    },
+    {
+      "id": "limtochess_battle_tail_speed",
+      "content": "Ускорение финала x{0}"
+    },
+    {
+      "id": "limtochess_battle_toggle_damage",
+      "content": "Цифры урона"
+    },
+    {
+      "id": "limtochess_battle_toggle_hitfx",
+      "content": "Эффекты ударов"
+    },
+    {
+      "id": "limtochess_battle_toggle_ally_cards",
+      "content": "Карты Грешников"
+    },
+    {
+      "id": "limtochess_battle_toggle_enemy_cards",
+      "content": "Карты противников"
+    },
+    {
+      "id": "limtochess_battle_stage",
+      "content": "Схема {0}, этап {1}"
+    },
+    {
+      "id": "limtochess_battle_turn",
+      "content": "Общий ход {0}"
+    },
+    {
+      "id": "limtochess_report_seconds",
+      "content": "{0} сек."
+    },
+    {
+      "id": "limtochess_report_time",
+      "content": "Затраченное время"
+    },
+    {
+      "id": "limtochess_roominfo_enemy_avg_level",
+      "content": "Сред. ур. противников"
+    },
+    {
+      "id": "limtochess_gauge_skill_tier",
+      "content": "Навык {0}"
+    },
+    {
+      "id": "limtochess_gauge_clash",
+      "content": "Столкновение"
+    },
+    {
+      "id": "limtochess_gauge_onesided",
+      "content": "Одност.\nатака"
+    },
+    {
+      "id": "limtochess_battle_retry_used_up",
+      "content": "Это ваш последний повтор! Поражение завершит этот забег в Схемакрафте."
+    },
+    {
+      "id": "limtochess_battle_retry_count",
+      "content": "Использовано повторов: {0} (Осталось: {2})"
+    },
+    {
+      "id": "limtochess_battle_retry_count_unlimited",
+      "content": "Использовано повторов: {0} (Неограниченно)"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_title",
+      "content": "Повторить битву"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_desc",
+      "content": "Перезапуск потратит 1 жетон повтора. (Осталось: {2})\nПерезапустить?"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_title",
+      "content": "Сдаться в битве"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc",
+      "content": "Сдача потратит 1 жетон повтора. (Осталось: {2})\nВы вернётесь на карту Схемы и сможете войти в это столкновение заново. Сдаться?"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc_last",
+      "content": "Повторы исчерпаны.\nСдача завершит этот забег в Схемакрафте. Сдаться?"
+    },
+    {
+      "id": "limtochess_room_info_elite_fx",
+      "content": "Элитные эффекты"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler",
+      "content": "Задиры"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler_desc",
+      "content": "Все противники получают +{0} к Силе в столкновении"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork",
+      "content": "Работа ног"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork_desc",
+      "content": "Мин. и макс. Скорость всех противников +{0}"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon",
+      "content": "Орудия ремесла"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon_desc",
+      "content": "Все противники наносят на +{0}% больше урона"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike",
+      "content": "Первый удар"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike_desc",
+      "content": "Противники на поле боя наносят на +{1}% больше урона в течение {0} ходов"
+    },
+    {
+      "id": "limtochess_elite_fx_tough",
+      "content": "Закалённые"
+    },
+    {
+      "id": "limtochess_elite_fx_tough_desc",
+      "content": "Макс. <color=#00ff9c>ОЗ</color> всех противников +{0}%"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle",
+      "content": "Отчаянный рывок"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle_desc",
+      "content": "Начало хода: противники с 50% <color=#00ff9c>ОЗ</color> или менее получают {0} [AttackDmgUp:`Повышения урона`] и {1} [Agility:`Спешки`]"
+    },
+    {
+      "id": "limtochess_elite_fx_boss",
+      "content": "Главарь"
+    },
+    {
+      "id": "limtochess_elite_fx_boss_desc",
+      "content": "Начало боя: 1 противник с наибольшим макс. <color=#00ff9c>ОЗ</color> получает +{0}% к макс. <color=#00ff9c>ОЗ</color> и наносит на +{1}% больше урона"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl",
+      "content": "Бойцы Подворотен"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl_desc",
+      "content": "Противники наносят +{0}% урона и получают +{1}% урона"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty",
+      "content": "Верность"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty_desc",
+      "content": "При гибели противника все остальные противники получают {0} Уровня атаки на следующий ход"
+    },
+    {
+      "id": "limtochess_elite_fx_interest",
+      "content": "С процентами"
+    },
+    {
+      "id": "limtochess_elite_fx_interest_desc",
+      "content": "Все противники получают +{0} Уровня атаки; увеличивается на +{1} с каждым ходом (макс. +{2})"
+    },
+    {
+      "id": "limtochess_elite_fx_companion",
+      "content": "Заберу с собой"
+    },
+    {
+      "id": "limtochess_elite_fx_companion_desc",
+      "content": "Противники получают +{0}% урона от навыков и отражают {1}% итогового полученного урона обратно в атакующего Грешника"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate",
+      "content": "Подавление"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate_desc",
+      "content": "Потеря x{0} <color=#80c9ff>СД</color> при поражении Грешника в столкновении или гибели другого Грешника"
+    },
+    {
+      "id": "limtochess_elite_fx_backer",
+      "content": "Прикроем спину"
+    },
+    {
+      "id": "limtochess_elite_fx_backer_desc",
+      "content": "При выходе резервного противника на поле боя все противники с <color=#80c9ff>СД</color> восстанавливают +{0} <color=#80c9ff>СД</color>, а затем получают {1} [Agility:`Спешки`] и {2} [PlusCoinValueUp:`Усиления положительных монет`] на следующий ход"
+    },
+    {
+      "id": "limtochess_event_deck_title",
+      "content": "Событие выбора {0}"
+    },
+    {
+      "id": "limtochess_event_deck_text",
+      "content": "Время отточить команду. Все противники получают «Последствия» до конца забега."
+    },
+    {
+      "id": "limtochess_event_boss_title",
+      "content": "Выбор босса {0}"
+    },
+    {
+      "id": "limtochess_event_boss_text",
+      "content": "Выберите финального босса этого забега. Последствий нет."
+    },
+    {
+      "id": "limtochess_event_effect_none",
+      "content": "Без эффекта"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_segment",
+      "content": "Перетасовок для этой Схемы +{0}"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_carry",
+      "content": "Перетасовок +{0} (переносится в следующую Схему)"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick",
+      "content": "Связь +1 для {0} выбранных Идентичностей"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick_set",
+      "content": "Повысить Связь {0} выбранных Идентичностей до Связи {1}"
+    },
+    {
+      "id": "limtochess_event_effect_sync_random",
+      "content": "Связь +1 для {0} случайных Идентичностей"
+    },
+    {
+      "id": "limtochess_event_effect_recruit_pick",
+      "content": "Нанять 1 Грешника не из команды\nНанимается со Связью {1}"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random",
+      "content": "Получить случайный Набор"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword",
+      "content": "Выбрать и получить Набор ключевого слова"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random_grade",
+      "content": "Получить случайный Набор {0}-го уровня"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword_grade",
+      "content": "Выбрать и получить Набор ключевого слова {0}-го уровня"
+    },
+    {
+      "id": "limtochess_event_effect_ego_pick",
+      "content": "Экипировать 1 ЭГО для Грешника в команде"
+    },
+    {
+      "id": "limtochess_event_effect_ego_keyword",
+      "content": "Экипировать 1 ЭГО выбранного ключевого слова"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_to_generic",
+      "content": "Получить 1 Универсальную крупицу за каждые {0} оставшихся Перетасовок"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_random",
+      "content": "Заменить Идентичности {0} случайных Грешников на Идентичности той же фракции"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_pick",
+      "content": "Заменить Идентичность 1 Грешника на Идентичность той же фракции"
+    },
+    {
+      "id": "limtochess_event_effect_cost_up_tail",
+      "content": "\n{0}% шанс повысить Стоимость на +1"
+    },
+    {
+      "id": "limtochess_event_effect_swap_pick",
+      "content": "Заменить 1 Грешника в команде на другую Идентичность\nУровень связи сохраняется"
+    },
+    {
+      "id": "limtochess_event_effect_swap_all_cost_up",
+      "content": "Заменить всю команду на других случайных Идентичностей\nУровень связи сохраняется; {0}% шанс повысить Стоимость на +1"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_random",
+      "content": "Заменить 1 случайного Грешника в команде на случайную Идентичность\nУровень связи случаен"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_cost_up",
+      "content": "Заменить 1 случайного Грешника в команде на случайную Идентичность\nУровень связи сохраняется; {0}% шанс повысить Стоимость на +1"
+    },
+    {
+      "id": "limtochess_event_effect_pack_grade_open",
+      "content": "Потратить Перетасовок: {0} · Получить случайный Набор {1}-го уровня"
+    },
+    {
+      "id": "limtochess_event_effect_pack_sync_tail",
+      "content": "\nУровень связи Идентичности: {0}"
+    },
+    {
+      "id": "limtochess_event_reroll_left",
+      "content": "Осталось Перетасовок: {0}"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick",
+      "content": "Выбрать и заменить 1 Грешника на Идентичность Стоимостью на 1 выше\nУровень связи сохраняется"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick_multi",
+      "content": "Выбрать и заменить {0} Грешник(а/ов) на Идентичности Стоимостью на 1 выше\nУровень связи сохраняется"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_pick",
+      "content": "Выбрать и заменить 1 Грешника на случайную Идентичность\nУровень связи сохраняется; Стоимость {0}"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss",
+      "content": "Финальный босс → {0}"
+    },
+    {
+      "id": "limtochess_event_effect_segment_boss",
+      "content": "Босс Схемы {0} → {1}"
+    },
+    {
+      "id": "limtochess_event_effect_segment_pool",
+      "content": "Добавлена Схема {0}"
+    },
+    {
+      "id": "limtochess_event_effect_stage_unlock",
+      "content": "Без смены босса · Может появиться вариант босса: {0}"
+    },
+    {
+      "id": "limtochess_event_effect_decline",
+      "content": "Без смены босса"
+    },
+    {
+      "id": "limtochess_event_locked",
+      "content": "Закрыто: одолейте «{0}»"
+    },
+    {
+      "id": "limtochess_event_hardship_hp",
+      "content": "<color=#00ff9c>ОЗ</color> всех противников +{0}%"
+    },
+    {
+      "id": "limtochess_event_hardship_dmg",
+      "content": "Урон всех противников +{0}%"
+    },
+    {
+      "id": "limtochess_event_hardship_none",
+      "content": "Без Препятствий"
+    },
+    {
+      "id": "limtochess_event_pick_cost_up_sinner",
+      "content": "Выберите Грешника для замены на Идентичность Стоимостью на 1 выше."
+    },
+    {
+      "id": "limtochess_event_pick_swap_one_sinner",
+      "content": "Выберите Грешника для замены на случайную Идентичность."
+    },
+    {
+      "id": "limtochess_event_pick_sinner",
+      "content": "Выберите Идентичность для повышения Связи."
+    },
+    {
+      "id": "limtochess_event_pick_personality",
+      "content": "Выберите Идентичность для найма."
+    },
+    {
+      "id": "limtochess_event_pick_ego",
+      "content": "Выберите ЭГО для экипировки."
+    },
+    {
+      "id": "limtochess_event_pick_keyword",
+      "content": "Выберите ключевое слово Набора."
+    },
+    {
+      "id": "limtochess_event_boss_name_jun",
+      "content": "Капитан клана Курокумо Дзюн"
+    },
+    {
+      "id": "limtochess_event_boss_name_ricardo",
+      "content": "Рикардо"
+    },
+    {
+      "id": "limtochess_event_boss_name_cleaners",
+      "content": "Чистильщики Города"
+    },
+    {
+      "id": "limtochess_event_boss_name_alley",
+      "content": "Сторожевой пёс переулка и Четвероногий"
+    },
+    {
+      "id": "limtochess_event_boss_name_blackcloud",
+      "content": "Клан Курокумо"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "Директор бренда «Ле Руж»"
+    },
+    {
+      "id": "limtochess_event_skip_text",
+      "content": "Случайный штраф x1 (из: потеря Крупиц / <color=#80c9ff>СД</color> / <color=#00ff9c>ОЗ</color> / Уровня атаки / Силы в столкновении)"
+    },
+    {
+      "id": "limtochess_event_skip_short",
+      "content": "Отказаться"
+    },
+    {
+      "id": "limtochess_event_skip_text_reserve_roll",
+      "content": "Случайный штраф x1 (из: потеря Крупиц / <color=#80c9ff>СД</color> / <color=#00ff9c>ОЗ</color> / Уровня атаки / Силы в столкновении)"
+    },
+    {
+      "id": "limtochess_event_skip_short_reserve_roll",
+      "content": "Отказаться и Бонусный бросок +{0}"
+    },
+    {
+      "id": "limtochess_event_penalty_none",
+      "content": "Без штрафов"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalall",
+      "content": "Все Грешники в команде: <color=#80c9ff>СД</color> -{0}"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalrandom",
+      "content": "{0} случайных Грешников: <color=#80c9ff>СД</color> -{1}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentsinner",
+      "content": "Крупицы Связи {0} снижены до 0"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentgeneric",
+      "content": "Потеряно Универсальных крупиц: {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_random",
+      "content": "1 случайный"
+    },
+    {
+      "id": "limtochess_event_penalty_hpall",
+      "content": "Начало боя: все выставленные Идентичности теряют {0}% <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "limtochess_event_penalty_hprandom",
+      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1}% <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownall",
+      "content": "Начало боя: все выставленные Идентичности теряют {0} Уровней атаки"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownrandom",
+      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1} Уровней атаки"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownall",
+      "content": "Начало боя: все выставленные Идентичности теряют {0} Силы в столкновении"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownrandom",
+      "content": "Начало боя: {0} случайных выставленных Идентичностей теряют {1} Силы в столкновении"
+    },
+    {
+      "id": "limtochess_event_penalty_pending",
+      "content": "Штраф(ов) в следующем столкновении: {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_nextbattle",
+      "content": "Следующий 1 бой — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_immediate",
+      "content": "Немедленно — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_now",
+      "content": "(Сейчас: {0})"
+    },
+    {
+      "id": "limtochess_event_penalty_label",
+      "content": "Штрафы"
+    },
+    {
+      "id": "limtochess_hud_hardship",
+      "content": "Препятствие: {0}"
+    },
+    {
+      "id": "limtochess_hud_segment_penalty",
+      "content": "Деформация Схемы: {0}"
+    },
+    {
+      "id": "limtochess_hud_none",
+      "content": "Нет"
+    },
+    {
+      "id": "limtochess_hud_hardship_hp",
+      "content": "<color=#00ff9c>ОЗ</color> противников {0}%"
+    },
+    {
+      "id": "limtochess_hud_hardship_dmg",
+      "content": "Урон противников {0}%"
+    },
+    {
+      "id": "limtochess_hud_hardship_atk",
+      "content": "Уровень атаки {0}"
+    },
+    {
+      "id": "limtochess_hud_hardship_def",
+      "content": "Уровень защиты {0}"
+    },
+    {
+      "id": "limtochess_hud_hardship_order",
+      "content": "Выбранное Препятствие: {0}"
+    },
+    {
+      "id": "limtochess_hud_penalty_order",
+      "content": "Порядок: {0}"
+    },
+    {
+      "id": "limtochess_hud_penalty_target_all",
+      "content": "Деформация Схемы действует на все столкновения в этой Схеме."
+    },
+    {
+      "id": "limtochess_hud_penalty_target_boss",
+      "content": "Деформация Схемы действует на Битву с боссом в этой Схеме."
+    },
+    {
+      "id": "limtochess_event_pick_swap",
+      "content": "Выберите Идентичность для замены. (Уровень связи сохраняется)"
+    },
+    {
+      "id": "limtochess_synergy_line",
+      "content": "Синергия: {0}"
+    },
+    {
+      "id": "limtochess_synergy_item",
+      "content": "{0} ({1} в отряде)"
+    },
+    {
+      "id": "limtochess_synergy_item_strength",
+      "content": "{0} {1} ({2} в отряде)"
+    },
+    {
+      "id": "limtochess_synergy_more",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_synergy_tag",
+      "content": "{0}: {1}"
+    },
+    {
+      "id": "limtochess_synergy_strength_1",
+      "content": "Слабая"
+    },
+    {
+      "id": "limtochess_synergy_strength_2",
+      "content": "Средняя"
+    },
+    {
+      "id": "limtochess_synergy_strength_3",
+      "content": "Сильная"
+    },
+    {
+      "id": "limtochess_synergy_set_full_stop_office",
+      "content": "Офис «Точки»"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_hongyuan_lord",
+      "content": "Хэйшоу + <b>「Владыка Хунъюаня」</b> Хон Лу"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_horse_family_ga",
+      "content": "<b>「Стая Хэйшоу — Адепт ветви «У»」</b> И Сан + <b>「Кандидатка на пост Главы Семьи」</b> Измаил"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage",
+      "content": "Родословная Клинка"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage_chakyeong_hwido",
+      "content": "Родословная Клинка + <color=#014fd6>「Окутанный тенью опеватель меча」</color> (ЭГО)"
+    },
+    {
+      "id": "limtochess_synergy_set_black_cloud",
+      "content": "Клан «Курокумо»"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_office",
+      "content": "Офис «Клина»"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_dawn_office",
+      "content": "Офис «Клина» + Офис «Рассвета»"
+    },
+    {
+      "id": "limtochess_synergy_set_dawn_office",
+      "content": "Офис «Рассвета»"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house",
+      "content": "Дом Пауков"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_thumb",
+      "content": "Дом Пауков: Большой Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_middle",
+      "content": "Дом Пауков: Средний Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_ring",
+      "content": "Дом Пауков: Безымянный Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger",
+      "content": "Безымянный Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger_fauvism",
+      "content": "Фовисты Безымянного Пальца"
+    },
+    {
+      "id": "limtochess_synergy_set_index_finger",
+      "content": "Указательный Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_thumb_finger",
+      "content": "Большой Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger",
+      "content": "Средний Палец"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger_spider_house",
+      "content": "Средний Палец и Дом Пауков"
+    },
+    {
+      "id": "limtochess_synergy_set_le_rouge",
+      "content": "«Ле Руж»"
+    },
+    {
+      "id": "limtochess_synergy_set_le_noir",
+      "content": "«Ле Нуар»"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land",
+      "content": "Ла-Манчаленд"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land_mircalla",
+      "content": "Ла-Манчаленд + <color=#fe6f01>「Жаждущая - Миркалла」</color> (ЭГО)"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_ego",
+      "content": "ЭГО Корп. N"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_fanatic",
+      "content": "Фанатики Корп. N"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_solemn_lament",
+      "content": "<color=#1cc7f1>「Торжественный траур」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hyungtan",
+      "content": "<color=#014fd6>「Роковая пуля」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_gyeongmyeol_gyeongoe",
+      "content": "<color=#fe6f01>「Презрение, Трепет」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hongyeomsal",
+      "content": "<color=#fe0101>「Вспышка алых лепестков」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_aedd",
+      "content": "<color=#1cc7f1>「РАНД」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_matan",
+      "content": "<color=#014fd6>「Магическая пуля」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_love_and_hate",
+      "content": "<color=#9808de>「Во имя Любви и Ненависти」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_ohyeol_eupru",
+      "content": "<color=#a5fe06>「Слёзы осквернённой крови」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_samcheon_daesegye",
+      "content": "<color=#fe0101>「Великий трихилиокосм」</color>"
+    },
+    {
+      "id": "limtochess_synergy_set_wuthering_heights",
+      "content": "Грозовой Перевал"
+    },
+    {
+      "id": "limtochess_synergy_set_t_corp",
+      "content": "Корп. T"
+    },
+    {
+      "id": "limtochess_synergy_set_dieci",
+      "content": "Ассоциация «Дьечи»"
+    },
+    {
+      "id": "limtochess_synergy_set_pequod",
+      "content": "Экипаж «Пекода»"
+    },
+    {
+      "id": "limtochess_synergy_set_seven",
+      "content": "Ассоциация «Севен»"
+    },
+    {
+      "id": "limtochess_synergy_set_cinq",
+      "content": "Ассоциация «Сэнк»"
+    },
+    {
+      "id": "limtochess_synergy_set_zwei",
+      "content": "Ассоциация «Цвай»"
+    },
+    {
+      "id": "limtochess_synergy_set_liu",
+      "content": "Ассоциация «Лю»"
+    },
+    {
+      "id": "limtochess_synergy_set_w_corp",
+      "content": "Корп. W"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_equipment",
+      "content": "Снаряжение ЭГО"
+    },
+    {
+      "id": "limtochess_synergy_set_fixer",
+      "content": "Корректировщики"
+    },
+    {
+      "id": "limtochess_synergy_set_backstreet_cook",
+      "content": "Р.Б."
+    },
+    {
+      "id": "limtochess_sync_change",
+      "content": "Связь {0} → Связь {1}"
+    },
+    {
+      "id": "limtochess_event_cost_up_sinner",
+      "content": "{0} · {1} · (Стоим. {2}) → {3}"
+    },
+    {
+      "id": "limtochess_event_swap_one_sinner",
+      "content": "{0} · {1} · (Стоим. {2})"
+    },
+    {
+      "id": "limtochess_sync_target",
+      "content": "- {0}: Связь Идентичности {1} с {2} до {3}"
+    },
+    {
+      "id": "limtochess_sync_level",
+      "content": "Связь {0}"
+    },
+    {
+      "id": "limtochess_sync_of_cap",
+      "content": "Связь {0}/{1}"
+    },
+    {
+      "id": "limtochess_sync_keep",
+      "content": " · Остаётся Связь {0}"
+    },
+    {
+      "id": "limtochess_sync_card_name",
+      "content": "{0}: Связь {1}"
+    },
+    {
+      "id": "limtochess_sync_after_replace",
+      "content": "Связь {0} после замены"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned",
+      "content": " (Нет на аккаунте. Предел Связи: 3)"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_sub",
+      "content": " · Нет на аккаунте. Предел Связи: 3"
+    },
+    {
+      "id": "limtochess_sync_generic_cost",
+      "content": " · Унив. {0}"
+    },
+    {
+      "id": "limtochess_pack_outcome_fill",
+      "content": "Не в отряде → Найм со Связью {0}"
+    },
+    {
+      "id": "limtochess_pack_outcome_replace",
+      "content": "Замена: Связь {0} → Связь {1}"
+    },
+    {
+      "id": "limtochess_pack_outcome_syncup",
+      "content": "Та же Идентичность: Связь {0} → Связь {1}"
+    },
+    {
+      "id": "limtochess_pack_outcome_fragment_up",
+      "content": "Крупицы +{0} ({1}/{2}) → Связь {3} → Связь {4}"
+    },
+    {
+      "id": "limtochess_reward_fragment_up",
+      "content": "Крупицы +{0} → Связь {1} → Связь {2}"
+    },
+    {
+      "id": "limtochess_cost_label",
+      "content": "Стоим. {0}"
+    },
+    {
+      "id": "limtochess_affiliation_tail",
+      "content": " · Фракция: {0}"
+    },
+    {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "Корп. L"
+    },
+    {
+      "id": "limtochess_start_topcost_block_hint",
+      "content": " · Не более {1} Идентичностей Стоимостью {0}"
+    },
+    {
+      "id": "limtochess_start_topcost_hint",
+      "content": " · При ручной сборке: не более {1} Идентичностей Стоимостью {0} (для случайной команды ограничений нет)"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_tail",
+      "content": " · Нет на аккаунте (предел Связи: {0})"
+    },
+    {
+      "id": "limtochess_pack_hover_replace",
+      "content": "Сейчас: {0}, Связь {1}\n→ С этой картой: Связь {2}"
+    },
+    {
+      "id": "limtochess_pack_hover_syncup",
+      "content": "Сейчас та же Идентичность: Связь {0}\n→ Связь {1}"
+    },
+    {
+      "id": "limtochess_reward_no_target_sync",
+      "content": "Нет подходящих Грешников (※ Либо все Грешника уже достигли Связи {0}+, либо их нет в команде)"
+    },
+    {
+      "id": "limtochess_reward_face_sync_plus",
+      "content": "Связь +{0}"
+    },
+    {
+      "id": "limtochess_reward_why_capped",
+      "content": "Связь +{0} · Макс."
+    },
+    {
+      "id": "limtochess_reward_why_generic_cost",
+      "content": "Связь {0} · Нужно Унив. крупиц: {1}"
+    },
+    {
+      "id": "limtochess_reward_why_generic_max",
+      "content": "Связь {0} · Универсальной крупицей можно улучшить до Связи {1}"
+    },
+    {
+      "id": "limtochess_reward_why_not_target",
+      "content": "Связь {0} · Не подходит"
+    },
+    {
+      "id": "limtochess_reward_title_sync_up_small",
+      "content": "Повысить Связь 1 Идентичности в команде (до Связи {0})"
+    },
+    {
+      "id": "limtochess_reward_face_sync_personality",
+      "content": "Повысить Связь ({0})"
+    },
+    {
+      "id": "limtochess_reward_title_sync_under",
+      "content": "1 Идентичность ниже Связи {0}"
+    },
+    {
+      "id": "limtochess_reward_label_sync_up_small",
+      "content": "Связь +{0} для 1 Идентичности в команде (до Связи {1})"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_short",
+      "content": "Нет на аккаунте (предел Связи: {0})"
+    },
+    {
+      "id": "limtochess_generic_rule_tail",
+      "content": "+1 до Связи {0}"
+    },
+    {
+      "id": "limtochess_completion_sync4",
+      "content": "Связь 4: {0}/{1} (условие этапа 1: {2})"
+    },
+    {
+      "id": "limtochess_completion_stage2",
+      "content": "Этап 2: Все Идентичности с 4-й Связью + {0} ЭГО 4-го ур. связи на каждую ({1}/{2})"
+    },
+    {
+      "id": "limtochess_completion_record",
+      "content": "Рекорд достигнут: {1} Идентичностей с 4-й Связью ({0})"
+    },
+    {
+      "id": "limtochess_roominfo_name_battle",
+      "content": "{0} столкновение"
+    },
+    {
+      "id": "limtochess_roominfo_name_room",
+      "content": "{0}"
+    },
+    {
+      "id": "limtochess_roominfo_name_hidden",
+      "content": "Комната во мраке"
+    },
+    {
+      "id": "limtochess_roominfo_name_visited",
+      "content": "{0} · Уже посещено"
+    },
+    {
+      "id": "limtochess_roominfo_name_current",
+      "content": "{0} · Текущее место"
+    },
+    {
+      "id": "limtochess_roominfo_pack_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_packtip_cost_low",
+      "content": "СТОИМ. 0~1"
+    },
+    {
+      "id": "limtochess_packtip_chance_line",
+      "content": "{0}  {1}"
+    },
+    {
+      "id": "limtochess_packtip_percent",
+      "content": "{0}%"
+    },
+    {
+      "id": "limtochess_packtip_percent_under_min",
+      "content": "<0.01%"
+    },
+    {
+      "id": "limtochess_part_focus_header",
+      "content": "ВНИМАНИЕ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole",
+      "content": "Приоритет на Часть <b>「Телефонные столбы」</b>"
+    },
+    {
+      "id": "limtochess_entrance_pass_locked_title",
+      "content": "Закрыто"
+    },
+    {
+      "id": "limtochess_final_title_cleared",
+      "content": "СХЕМА ЗАЧИЩЕНА"
+    },
+    {
+      "id": "limtochess_final_title_defeated",
+      "content": "СХЕМА ПРОВАЛЕНА"
+    },
+    {
+      "id": "limtochess_final_title_abandoned",
+      "content": "Забег прерван"
+    },
+    {
+      "id": "limtochess_final_mode_auto",
+      "content": "Случайная команда"
+    },
+    {
+      "id": "limtochess_final_mode_manual",
+      "content": "Ручная сборка"
+    },
+    {
+      "id": "limtochess_final_summary_line",
+      "content": "{0} · Прогресс Схем {1}/{2} · Идентичностей в команде: {3} · Уровень Идентичностей {4}"
+    },
+    {
+      "id": "limtochess_final_auto_bonus",
+      "content": "※ Бонус Случайной команды: Опыт Пропуска Схемакрафта +40%"
+    },
+    {
+      "id": "limtochess_final_measure_line",
+      "content": "Общее время: {0} · Всего перетасовок: x{1}"
+    },
+    {
+      "id": "limtochess_duration_hours",
+      "content": "{0} ч. {1} мин."
+    },
+    {
+      "id": "limtochess_duration_minutes",
+      "content": "{0} мин. {1} сек."
+    },
+    {
+      "id": "limtochess_final_defeat_where",
+      "content": "Этап поражения — {0}"
+    },
+    {
+      "id": "limtochess_final_completion_none",
+      "content": "Итоговая команда"
+    },
+    {
+      "id": "limtochess_final_not_in_roster",
+      "content": "Убрано из команды"
+    },
+    {
+      "id": "limtochess_final_damage_head",
+      "content": "Сводка урона: сумма за [ {0} обычн., {1} элитн., {2} босс-столкновений ]"
+    },
+    {
+      "id": "limtochess_final_damage_row",
+      "content": "Нанесено {0} ({1}%) · Получено {2} · Убийств {3} · Выходов {4}"
+    },
+    {
+      "id": "limtochess_final_damage_row_deaths",
+      "content": " · Погиб {0}"
+    },
+    {
+      "id": "limtochess_final_damage_total",
+      "content": "Итого — Нанесено {0} · Получено {1} · Убийств {2}"
+    },
+    {
+      "id": "limtochess_final_battle_log_head",
+      "content": "Статистика боёв"
+    },
+    {
+      "id": "limtochess_final_battle_log_line",
+      "content": "{0} — {1} (прошло ходов: {2}) · Время: {3} · Потеряно Грешников: {4}"
+    },
+    {
+      "id": "limtochess_battle_result_win",
+      "content": "Победа"
+    },
+    {
+      "id": "limtochess_room_title",
+      "content": "Схема {0} — {1}"
+    },
+    {
+      "id": "limtochess_room_label_final_boss",
+      "content": "Битва с Финальным боссом"
+    },
+    {
+      "id": "limtochess_report_subline",
+      "content": "{0} · Ходов: {1}"
+    },
+    {
+      "id": "limtochess_report_round",
+      "content": "Ходов: {0}"
+    },
+    {
+      "id": "limtochess_report_retry_left",
+      "content": "Повторить битву (Осталось: {0})"
+    },
+    {
+      "id": "limtochess_report_continue",
+      "content": "Продолжить"
+    },
+    {
+      "id": "limtochess_event_hardship_stacked",
+      "content": "Получены Препятствия ({0}) — {1}"
+    },
+    {
+      "id": "limtochess_event_boss_current",
+      "content": "Текущий Финальный босс: {0}"
+    },
+    {
+      "id": "limtochess_event_pick_guide",
+      "content": "Добавленные Препятствия суммируются и действуют на противников во всех последующих битвах."
+    },
+    {
+      "id": "limtochess_event_card_selected",
+      "content": "Выбрано"
+    },
+    {
+      "id": "limtochess_event_card_select",
+      "content": "Выбрать"
+    },
+    {
+      "id": "limtochess_event_choice_confirm",
+      "content": "Подтвердить"
+    },
+    {
+      "id": "limtochess_event_keyword_picked",
+      "content": "Выбранное ключевое слово: {0}"
+    },
+    {
+      "id": "limtochess_event_roster_note",
+      "content": "Команда: {0}/{1} — Наём заменит 1 Идентичность в команде"
+    },
+    {
+      "id": "limtochess_event_none",
+      "content": "Нет доступных событий."
+    },
+    {
+      "id": "limtochess_event_back_to_map",
+      "content": "Вернуться на карту Схемы"
+    },
+    {
+      "id": "limtochess_event_empty_slot",
+      "content": "Пустой слот команды"
+    },
+    {
+      "id": "limtochess_event_unknown_personality",
+      "content": "Неизвестная Идентичность"
+    },
+    {
+      "id": "limtochess_event_unknown_ego",
+      "content": "Неизвестное ЭГО"
+    },
+    {
+      "id": "limtochess_notice_battle_quit",
+      "content": "Бой отменён.\nВозвращение к состоянию перед началом боя."
+    },
+    {
+      "id": "limtochess_notice_server_wait",
+      "content": "Загрузка данных с сервера.\nПожалуйста, повторите попытку чуть позже."
+    },
+    {
+      "id": "limtochess_notice_deck_unavailable",
+      "content": "Эта команда сейчас недоступна."
+    },
+    {
+      "id": "limtochess_notice_rolls_used_up",
+      "content": "Попытки перетасовки команды закончились."
+    },
+    {
+      "id": "limtochess_notice_auto_rolls_used_up",
+      "content": "Попытки перетасовки случайной команды закончились."
+    },
+    {
+      "id": "limtochess_notice_pick_one",
+      "content": "Выберите хотя бы 1 Идентичность."
+    },
+    {
+      "id": "limtochess_notice_roll_first",
+      "content": "Пожалуйста, сперва выполните перетасовку."
+    },
+    {
+      "id": "limtochess_notice_cost_over",
+      "content": "Недостаточно Стоимости."
+    },
+    {
+      "id": "limtochess_notice_max_picks",
+      "content": "Вы можете добавить в команду до {0} Идентичностей."
+    },
+    {
+      "id": "limtochess_notice_run_in_progress",
+      "content": "Забег уже идёт. Нажмите «Продолжить», чтобы вернуться к нему."
+    },
+    {
+      "id": "limtochess_notice_already_picked",
+      "content": "Уже выбрано."
+    },
+    {
+      "id": "limtochess_notice_no_target",
+      "content": "Нет подходящих целей."
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_desc",
+      "content": "Заменить ЭГО ({0})?"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "Замена Идентичности"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "Заменить Идентичность {0}?"
+    },
+    {
+      "id": "limtochess_notice_reroll_charged",
+      "content": "Начислено Перетасовок: {0}."
+    },
+    {
+      "id": "limtochess_notice_reroll_short",
+      "content": "Закончились Перетасовки."
+    },
+    {
+      "id": "limtochess_notice_identity_joined",
+      "content": "Идентичность нанята."
+    },
+    {
+      "id": "limtochess_notice_identity_replaced",
+      "content": "Идентичность заменена."
+    },
+    {
+      "id": "limtochess_notice_sync_up",
+      "content": "Связь {0} повышена: Связь {1} → {2}"
+    },
+    {
+      "id": "limtochess_notice_level_catch_up",
+      "content": "Уровень Идентичностей повышен: {0} → {1}"
+    },
+    {
+      "id": "limtochess_formation_cost",
+      "content": "Стоим. {0}"
+    },
+    {
+      "id": "limtochess_notice_server_error",
+      "content": "Произошла ошибка сервера.\nПожалуйста, повторите попытку чуть позже."
+    },
+    {
+      "id": "limtochess_notice_battle_enter_failed",
+      "content": "Не удалось войти в бой. Пожалуйста, повторите попытку чуть позже."
+    },
+    {
+      "id": "limtochess_roster_replace_title",
+      "content": "Лимит команды превышен — выберите {0} Идентичностей для удаления"
+    },
+    {
+      "id": "limtochess_roster_replace_desc",
+      "content": "В этой Схеме допускается до {0} Идентичностей. Наём увеличит состав до {1}.\nУдалённые Идентичности теряют экипированные ЭГО. Часть их Крупиц сохраняется в зависимости от Уровня связи и вернётся, если вы наймёте их снова."
+    },
+    {
+      "id": "limtochess_roster_replace_confirm",
+      "content": "Убрать и забрать"
+    },
+    {
+      "id": "limtochess_roster_replace_count",
+      "content": "Выбрано {0}/{1}"
+    },
+    {
+      "id": "limtochess_roster_replace_head",
+      "content": "Превышен лимит команды"
+    },
+    {
+      "id": "limtochess_roster_replace_sub",
+      "content": "Выберите {0} Идентичность(ей) для удаления"
+    },
+    {
+      "id": "limtochess_roster_replace_card_power",
+      "content": "Сила сборки {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_card_refund",
+      "content": "Сохранится Крупиц: {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_exclude",
+      "content": "Убрать"
+    },
+    {
+      "id": "limtochess_roster_replace_cancel",
+      "content": "Отмена"
+    },
+    {
+      "id": "limtochess_roster_replace_limit",
+      "content": "Можно заменить до {0} Идентичностей. Нажмите на выбранного Грешника, чтобы отменить выбор перед сменой"
+    },
+    {
+      "id": "limtochess_formation_all_join",
+      "content": "Все Идентичности должны участвовать."
+    },
+    {
+      "id": "limtochess_weekly_reset_end_title",
+      "content": "Забег завершён"
+    },
+    {
+      "id": "limtochess_weekly_reset_end_desc",
+      "content": "Еженедельный сброс завершил ваш текущий забег в Схемакрафте."
+    },
+    {
+      "id": "limtochess_final_claim_reward",
+      "content": "Забрать награды"
+    },
+    {
+      "id": "limtochess_final_exit",
+      "content": "Выход"
+    },
+    {
+      "id": "limtochess_report_duel_win",
+      "content": "Победы в столкновениях"
+    },
+    {
+      "id": "limtochess_report_mp_avg",
+      "content": "Средний <color=#80c9ff>СД</color> (Грешники)"
+    },
+    {
+      "id": "limtochess_report_table_title",
+      "content": "Статистика боя"
+    },
+    {
+      "id": "limtochess_report_dealt",
+      "content": "Нанесено"
+    },
+    {
+      "id": "limtochess_report_taken",
+      "content": "Получено"
+    },
+    {
+      "id": "limtochess_report_ego_damage",
+      "content": "Урон ЭГО"
+    },
+    {
+      "id": "limtochess_report_kill",
+      "content": "Убийства"
+    },
+    {
+      "id": "limtochess_report_duel",
+      "content": "Выиграно столкн."
+    },
+    {
+      "id": "limtochess_report_dealt_count",
+      "content": "Нанесено (Удары)"
+    },
+    {
+      "id": "limtochess_report_taken_count",
+      "content": "Получено (Удары)"
+    },
+    {
+      "id": "limtochess_report_damage_count",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_report_duel_rate",
+      "content": "Побед в столкн. (%)"
+    },
+    {
+      "id": "limtochess_report_one_sided",
+      "content": "Доля\nодност. ат."
+    },
+    {
+      "id": "limtochess_report_weak_resist",
+      "content": "<color=#FF6B5E>Слаб.</color>/<color=#6FB2FF>Сопр.</color>\nиспользовано"
+    },
+    {
+      "id": "limtochess_report_dot",
+      "content": "Период. урон"
+    },
+    {
+      "id": "limtochess_report_tab_attack",
+      "content": "Нанесённый"
+    },
+    {
+      "id": "limtochess_report_tab_hit",
+      "content": "Полученный"
+    },
+    {
+      "id": "limtochess_report_total_ally",
+      "content": "Итого Грешники"
+    },
+    {
+      "id": "limtochess_report_total_enemy",
+      "content": "Итого противники"
+    },
+    {
+      "id": "limtochess_sweeper_banner_start_time",
+      "content": "03:13 ночи"
+    },
+    {
+      "id": "limtochess_sweeper_banner_elapsed",
+      "content": "Прошло {0} мин."
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_start",
+      "content": "Начинается Ночь в Подворотнях."
+    },
+    {
+      "id": "limtochess_sweeper_banner_rush",
+      "content": "Приближается ещё больше Чистильщиков."
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_end",
+      "content": "Ночь в Подворотнях подходит к концу."
+    },
+    {
+      "id": "limtochess_battle_hardship_label",
+      "content": "Препятствие"
+    },
+    {
+      "id": "limtochess_final_result_title",
+      "content": "Итоги финальной битвы"
+    },
+    {
+      "id": "limtochess_final_pass_exp",
+      "content": "Опыт Пропуска Схемакрафта +{0}"
+    },
+    {
+      "id": "limtochess_final_segment_progress",
+      "content": "Прогресс\nСхем"
+    },
+    {
+      "id": "limtochess_final_battle_progress",
+      "content": "Пройдено\nбоёв"
+    },
+    {
+      "id": "limtochess_final_participants",
+      "content": "Участвовавшие\nИдентичности"
+    },
+    {
+      "id": "limtochess_final_identity_level",
+      "content": "Ур. Идент."
+    },
+    {
+      "id": "limtochess_final_level_value",
+      "content": "УР. {0}"
+    },
+    {
+      "id": "limtochess_final_damage_title",
+      "content": "Статистика урона"
+    },
+    {
+      "id": "limtochess_final_battle_detail_bracket",
+      "content": "[ Обычных: {0}, Элитных: {1}, Боссов: {2} ]"
+    },
+    {
+      "id": "limtochess_final_clash_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_final_reward_title",
+      "content": "Полученные награды"
+    },
+    {
+      "id": "limtochess_final_pack_picked",
+      "content": "Выбрано"
+    },
+    {
+      "id": "limtochess_final_reroll_used",
+      "content": "Перетасовок использовано"
+    },
+    {
+      "id": "limtochess_final_generic_shards",
+      "content": "Универсальные крупицы"
+    },
+    {
+      "id": "limtochess_final_acquired_identity",
+      "content": "Нанятые Идентичности"
+    },
+    {
+      "id": "limtochess_final_acquired_ego",
+      "content": "Полученные ЭГО"
+    },
+    {
+      "id": "limtochess_final_history_title",
+      "content": "История"
+    },
+    {
+      "id": "limtochess_final_history_change",
+      "content": "{0} → {1}"
+    },
+    {
+      "id": "limtochess_final_history_ego",
+      "content": "[{0}] {1}"
+    },
+    {
+      "id": "limtochess_battle_buildpower_label",
+      "content": "Сила сборки"
+    },
+    {
+      "id": "limtochess_battle_distortion_row",
+      "content": "Деформация Схемы"
+    },
+    {
+      "id": "limtochess_roominfo_line",
+      "content": "• {0}"
+    },
+    {
+      "id": "limtochess_roominfo_effect_hardship",
+      "content": "{0} ИЛИ {1}"
+    },
+    {
+      "id": "limtochess_roominfo_section_packs",
+      "content": "Доступные Наборы"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_segment",
+      "content": "Перетасовки"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_pick",
+      "content": "Выбрать Идентичность для Связи"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_random",
+      "content": "Связь случайной Идентичности"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_recruit_pick",
+      "content": "Нанять Идентичность"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_random",
+      "content": "Получить случайный Набор"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_keyword",
+      "content": "Получить Набор ключевого слова"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_pick",
+      "content": "Экипировать ЭГО"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_keyword",
+      "content": "Экипировать ЭГО ключевого слова"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_to_generic",
+      "content": "Конвертировать в Унив. крупицы"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_random",
+      "content": "Случайная замена внутри фракции"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_pick",
+      "content": "Выбор замены внутри фракции"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_pick",
+      "content": "Нанять и заменить Идентичность"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_all",
+      "content": "Сменить всю команду"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one",
+      "content": "Сменить 1 Идентичность"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_grade_open",
+      "content": "Открыть Набор ранга"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_cost_up_pick",
+      "content": "Замена на +1 Стоимости"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one_pick",
+      "content": "Сменить 1 выбранную Идентичность"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_final_boss",
+      "content": "Сменить Финального босса"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_stage_unlock",
+      "content": "Открыть вариант босса"
+    },
+    {
+      "id": "limtochess_packtip_deck_match",
+      "content": "В команде ({0}): {1}"
+    },
+    {
+      "id": "limtochess_packtip_guarantee_head",
+      "content": "{0}: гарантировано карт {1}"
+    },
+    {
+      "id": "limtochess_packtip_chance_head",
+      "content": "Вероятности"
+    },
+    {
+      "id": "limtochess_packtip_identity",
+      "content": "Идентичность"
+    },
+    {
+      "id": "limtochess_packtip_ego",
+      "content": "ЭГО"
+    },
+    {
+      "id": "limtochess_packtip_keep",
+      "content": "Дост."
+    },
+    {
+      "id": "limtochess_gauge_cycle_state_extended",
+      "content": "Общий ход продлён"
+    },
+    {
+      "id": "limtochess_option_retry_left",
+      "content": "Повторы: {0}"
+    },
+    {
+      "id": "limtochess_roominfo_list_merit",
+      "content": "Награды за победу"
+    },
+    {
+      "id": "limtochess_roominfo_merit_pack",
+      "content": "Открыть 1 из {0} Наборов"
+    },
+    {
+      "id": "limtochess_roominfo_merit_reroll",
+      "content": "Перетасовки +{0}"
+    },
+    {
+      "id": "limtochess_roominfo_merit_elite",
+      "content": "Выберите 1 Элитную награду (замена/наём Идентичности или ЭГО, либо Связь)"
+    },
+    {
+      "id": "limtochess_roominfo_merit_level",
+      "content": "Уровень Идентичностей +{0}"
+    },
+    {
+      "id": "limtochess_ego_choice_title",
+      "content": "Выберите ЭГО ({1}) для {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_desc",
+      "content": "В ячейку {1} ({0}) можно экипировать только 1 ЭГО. Выберите ЭГО для экипировки."
+    },
+    {
+      "id": "limtochess_ego_choice_warning",
+      "content": "Невыбранные ЭГО будут утеряны."
+    },
+    {
+      "id": "limtochess_ego_choice_current",
+      "content": "Текущее ЭГО · Ур. {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_new",
+      "content": "Новое ЭГО · Ур. {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_confirm",
+      "content": "Экипировать"
+    },
+    {
+      "id": "limtochess_ego_choice_back",
+      "content": "Назад"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_keep",
+      "content": "Сохранить ЭГО ({0})"
+    },
+    {
+      "id": "limtochess_packselect_ego_same_grade",
+      "content": "Вы выбрали {2} ЭГО ранга {1} для {0}. После подтверждения будет экипирована только одна копия."
+    },
+    {
+      "id": "limtochess_band_ready_buff_turn",
+      "content": "С {0}-го ХОДА"
+    },
+    {
+      "id": "limtochess_roominfo_choice_1",
+      "content": "Событие выбора 1"
+    },
+    {
+      "id": "limtochess_roominfo_choice_2",
+      "content": "Событие выбора 2"
+    },
+    {
+      "id": "limtochess_roominfo_choice_3",
+      "content": "Событие выбора 3"
+    },
+    {
+      "id": "limtochess_roominfo_choice_4",
+      "content": "Событие выбора 4"
+    },
+    {
+      "id": "limtochess_roominfo_choice_5",
+      "content": "Событие выбора 5"
+    },
+    {
+      "id": "limtochess_roominfo_choice_6",
+      "content": "Событие выбора 6"
+    },
+    {
+      "id": "limtochess_roominfo_choice_7",
+      "content": "Событие выбора 7"
+    },
+    {
+      "id": "limtochess_roominfo_choice_8",
+      "content": "Событие выбора 8"
+    },
+    {
+      "id": "limtochess_roominfo_choice_option",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_briefing_skill",
+      "content": "Навыки"
+    },
+    {
+      "id": "limtochess_ink_lobby_run_title",
+      "content": "Идёт забег в Схемакрафте"
+    },
+    {
+      "id": "limtochess_ink_lobby_ticker",
+      "content": "※ В БЕТА-ТЕСТЕ: игровые системы и визуальное оформление режима Схемакрафт могут изменяться в течение бета-периода."
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource",
+      "content": "Стартовые ЭГО Ресурсы"
+    },
+    {
+      "id": "limtochess_ink_start_primary",
+      "content": "Начать\nкрафт"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_info",
+      "content": "· Можно хранить до {1} Перетасовок случайной команды.\n· Каждый день восстанавливается {0} Перетасовок случайной команды.\n· По завершении забега в Схемакрафте вы получаете до {1} Перетасовок случайной команды в зависимости от прогресса."
+    },
+    {
+      "id": "limtochess_ink_map_formation",
+      "content": "Команда"
+    },
+    {
+      "id": "limtochess_ink_start_deck_empty",
+      "content": "· Команды, созданные перетасовкой, сохраняются в нижней части экрана. Выберите отряд, с которым хотите войти."
+    },
+    {
+      "id": "limtochess_ink_event_pick_skip",
+      "content": "Отказаться"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_reward",
+      "content": "Награда"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission_progress",
+      "content": "Достижения {0}%"
+    },
+    {
+      "id": "limtochess_ink_pass_max",
+      "content": "Макс. уровень"
+    },
+    {
+      "id": "limtochess_ink_pass_featured",
+      "content": "Награда {0}-го ур."
+    },
+    {
+      "id": "limtochess_ink_pass_featured_receivable",
+      "content": "Доступно к получению"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_need",
+      "content": "Требуется ещё {0} опыта Пропуска"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_received",
+      "content": "Награда уже получена"
+    },
+    {
+      "id": "limtochess_ink_pass_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_ink_pass_coming",
+      "content": "Скоро появится"
+    },
+    {
+      "id": "limtochess_ink_result_mvp_tag",
+      "content": "MVP"
+    },
+    {
+      "id": "limtochess_ink_prep_ego_owned_demand",
+      "content": "В наличии / Требуется"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_item",
+      "content": "{0} x {1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_empty",
+      "content": "Нет доступных достижений"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_progress",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_receivable",
+      "content": "Забрать"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_received",
+      "content": "Получено"
+    },
+    {
+      "id": "limtochess_battleprep_sortie_label",
+      "content": "Доступно мест в бою"
+    },
+    {
+      "id": "limtochess_ink_pass_exp",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_beta_notice",
+      "content": "· За игру в Схемакрафт можно зарабатывать до 1 000 опыта Пропуска в неделю.\n· Достигнув текущего ограничения уровня, вы перестанете получать опыт за забеги в Схемакрафте.\n· Весь избыточный опыт от достижений, добавленных в будущем, будет применён автоматически при повышении максимального уровня Пропуска."
+    },
+    {
+      "id": "limtochess_ink_start_drawer_open",
+      "content": "Выбрать Идентичность для выхода"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle",
+      "content": "ХОД {0}"
+    },
+    {
+      "id": "limtochess_ink_band_ready_buff_turn",
+      "content": "Эффект действует\nс {0}-го ХОДА"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_click",
+      "content": "Выберите противника-цель"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_cancel",
+      "content": "(ПКМ для отмены)"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_fire",
+      "content": "Наведите на противника для активации"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_reserve",
+      "content": "Наведите на противника для постановки в очередь"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_cancel",
+      "content": "(Отпустите на пустом месте для отмены)"
+    },
+    {
+      "id": "limtochess_ego_badge_duel",
+      "content": "Столкн."
+    },
+    {
+      "id": "limtochess_ego_badge_oneside",
+      "content": "Одност."
+    },
+    {
+      "id": "limtochess_ego_badge_impossible",
+      "content": "Недоступно"
+    },
+    {
+      "id": "limtochess_ego_badge_target",
+      "content": "Цель ЭГО"
+    },
+    {
+      "id": "limtochess_ego_badge_resonance",
+      "content": "Резонанс {0}: {1}"
+    },
+    {
+      "id": "limtochess_ego_badge_absolute",
+      "content": "Абсол. {0}"
+    },
+    {
+      "id": "limtochess_egoaim_guide",
+      "content": "Перетащите на противника"
+    },
+    {
+      "id": "limtochess_egoaim_resonance",
+      "content": "Резонанс: {0}"
+    },
+    {
+      "id": "limtochess_egoaim_absolute",
+      "content": "А-резонанс: {0}"
+    },
+    {
+      "id": "limtochess_egoaim_target",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_packpreview_detail",
+      "content": "Подробнее"
+    },
+    {
+      "id": "limtochess_ink_start_exp_up",
+      "content": "Опыт Пропуска Схемакрафта +40%"
+    },
+    {
+      "id": "limtochess_cost_tag",
+      "content": "СТОИМ."
+    },
+    {
+      "id": "limtochess_elite_replace_target_label",
+      "content": "Прибывающая Идентичность"
+    },
+    {
+      "id": "limtochess_result_dmg_label",
+      "content": "УРОН"
+    },
+    {
+      "id": "limtochess_buildpower_help",
+      "content": "Сила сборки показывает, насколько хорошо развита ваша текущая команда.\n\nБолее высокая Стоимость Идентичностей, Уровень связи и общий уровень повышают Силу сборки. Наличие Идентичностей с общим ключевым словом или фракцией, а также экипированные ЭГО высокого ранга также увеличивают её. Выставленные на поле боя Идентичности вносят больший вклад, чем Резервные.\n\n※ Сила сборки — лишь ориентир силы вашей команды и не оказывает прямого влияния на бой."
+    },
+    {
+      "id": "limtochess_event_block_no_boss_set",
+      "content": "Босс не задан"
+    },
+    {
+      "id": "limtochess_event_block_same_boss",
+      "content": "Совпадает с текущим Финальным боссом"
+    },
+    {
+      "id": "limtochess_event_block_cleared_boss",
+      "content": "Босс уже побеждён"
+    },
+    {
+      "id": "limtochess_event_block_no_target",
+      "content": "Нет цели"
+    },
+    {
+      "id": "limtochess_event_block_not_enough_reroll",
+      "content": "Недостаточно Перетасовок"
+    },
+    {
+      "id": "limtochess_event_block_skip_off",
+      "content": "Пропуск отключён"
+    },
+    {
+      "id": "limtochess_packselect_roster_cap_short",
+      "content": "Лимит команды: {0}. Недостаточно Грешников для замены. Выберите меньше карт."
+    },
+    {
+      "id": "limtochess_ink_start_auto_cost_info",
+      "content": "· Выбор Случайной команды подбирает Идентичности случайным образом в пределах Стоимости {0}."
+    },
+    {
+      "id": "limtochess_notice_roster_cap_up",
+      "content": "Макс. размер команды увеличен с {0} до {1}"
+    },
+    {
+      "id": "limtochess_level_bonus",
+      "content": "Ур. {0}+{1}"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle_extended",
+      "content": "ХОД {0} — Продлён"
+    },
+    {
+      "id": "limtochess_battle_effect_level",
+      "content": "Ур. противников {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_power_now",
+      "content": "Сила сборки"
+    },
+    {
+      "id": "limtochess_buildpower_recommended_label",
+      "content": "Рек. сила сборки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10910",
+      "content": "Использовать Защитный навык при 15+ [DevyatDimensionalSack:`Курьерской сумки - Родион`](#6fb78f), если доступно Отступление"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11011",
+      "content": "Использовать Защитный навык при 15+ [DevyatDimensionalSackSinclair:`Курьерской сумки - Родион`](#6fb78f), если доступно Отступление"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10812",
+      "content": "Использовать Защитный навык при 3+ [StartXichun:`Начинания`], если доступно Отступление"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10613",
+      "content": "Использовать Защитный навык, если в Резерве есть доступный или возвращающийся Грешник и Хэйшоу может отступить"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10710",
+      "content": "Использовать Защитный навык при подготовке [NightPathfinding:`Дуллахана`], либо когда этот Грешник выбран целью атаки при активном [NightPathfinding:`Дуллахане`] и 15+ <color=#80c9ff>СД</color> (доступна усиленная Контратака)"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10415",
+      "content": "Использовать Защитный навык, когда против Грешника «Дома Пауков» на поле можно подготовить навык <color=#fe0101>「Сразить небеса - Тяньша [天殺]」</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10416",
+      "content": "Использовать Защитный навык при переключении между [NoirSuitAlly:`Габардиновым пальто Ле Нуар`](;NoirSuit) и [RealisationAlly:`Бодрствующим доспехом`](;Realisation), либо будучи целью атаки, если доступен усиленный третий навык"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10216",
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 30+ [StigmaWorkshopCelloCaseOne:`Гроба огненной бабочки`] и нет [CaseOverheating:`Перегретого гроба`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11216",
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 30+ [StigmaWorkshopHandStep1:`Луча восхода`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10110",
+      "content": "Использовать Защитный навык, когда сумма «[BulletLament:`Живущих и Почивших`] составляет 25% или меньше от максимума, а <color=#80c9ff>СД</color> после [ReloadLament:`Перезарядки`] будет выше -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10115",
+      "content": "Использовать Защитный навык, когда можно подготовить [UnlockBuffAlly_2:`Разблокировку — II`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10213",
+      "content": "Использовать Защитный навык, когда можно подготовить [SnipingArrowMode:`Готовность выстрелить`] или переключить навык на <color=#fe6f01>「Мерцание лука」</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10309",
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRental_Re:`Одолженное время`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10314",
+      "content": "Использовать Защитный навык, когда [UnlockBuff_Base:`Разблокировка`] может перейти на следующую стадию"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10315",
+      "content": "Использовать Защитный навык при 100+ [NoirShieldUpDonQuixote:`Благословения обсидианового бога`], если доступен усиленный третий навык"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10412",
+      "content": "Использовать Защитный навык, когда можно активировать [ContemptPersonality:`Презрение взора`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10514",
+      "content": "Использовать Защитный навык, когда сумма [MeursaultSporeBulletLong:`Споровых патронов 【Основные】`] и [MeursaultSporeBulletShort:`Споровых патронов 【Картечь】`] составляет 25% или меньше от максимума, а <color=#80c9ff>СД</color> после [MeursaultSporeBulletReloading:`Перезарядки 【Прорастание】`] будет выше -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10611",
+      "content": "Использовать Защитный навык, когда кончились [Bullet:`Патроны`], если доступна [FullReload:`Перезарядка`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10713",
+      "content": "Использовать Защитный навык при счётчике [Charge:`Заряда`] менее 15, если можно подготовить [WOverCharge:`Перегрузку`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10813",
+      "content": "Использовать Защитный навык для смены текущей [@Tuple(HanafudaOne,HanafudaTwo,HanafudaThree):`Масти`](#9f6a3a), когда в очереди стоит не менее двух копий 1-го навыка"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10816",
+      "content": "Использовать Защитный навык для входа в состояние [RougeIshmaelCocoon:`Примерочной`] при менее чем 10% <color=#00ff9c>ОЗ</color>, либо для восстановления <color=#00ff9c>ОЗ</color>, если они не максимальны"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10902",
+      "content": "Использовать Защитный навык будучи целью атаки, если имеющиеся 5+ силы [Breath:`Дыхания`] активируют усиленную контратаку <color=#fe6f01>「Правила подворотен」</color> через пассивное умение <b>「Клинок тёмного облака」</b>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10909",
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRentalTwoPersonality:`Одолженное время`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10913",
+      "content": "Использовать Защитный навык при менее 3 чем [SwordCutwithTear:`Терзаниях слезами`], если после его использования <color=#80c9ff>СД</color> останется выше -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10915",
+      "content": "Использовать Защитный навык, если нет [TestWaitDocentRodion:`Рефлексии`], а у атакующего 3+ типа негативных эффектов, что позволит активировать альтернативный Защитный навык <color=#fe6f01>「Критика」</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10916",
+      "content": "Использовать Защитный навык при менее чем 5 [AccelBullet:`Скоростных патронах`], если их можно получить"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11113",
+      "content": "Использовать Защитный навык, когда можно активировать [TimeRental_Re:`Одолженное время`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11213",
+      "content": "Использовать Защитный навык, если у противника 40% <color=#00ff9c>ОЗ</color> или менее и можно подготовить альтернативный первый навык <color=#fed133>「Милость」</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10111",
+      "content": "Использовать Защитный навык вместо 1-го навыка при менее чем 3 [GlowingLantern:`Феи-приманки`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10113",
+      "content": "Использовать Защитный навык при менее чем 2 [BoseProjektil:`Разорванных воспоминаниях`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10114",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [LegStrengthHorseYisang:`Стремительности 【У】`] и она не получается на следующий ход"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10207",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Vibration:`Тремора`] меньше 6"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10210",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10211",
+      "content": "Использовать Защитный навык будучи целью атаки, если имеется 10+ [Combustion:`Огня`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10212",
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10312",
+      "content": "Использовать Защитный навык будучи целью атаки, если счётчик своей [ThePowerOfLoveAndHate:`Любви и ненависти`] меньше 4"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10313",
+      "content": "Использовать Защитный навык при отсутствии [GrownHorns:`Проявляющихся рогов`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10411",
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10413",
+      "content": "Использовать Защитный навык вместо 1-го навыка, при отсутствии [ProtectStanceRyoshu:`Стойки защитника`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10503",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10506",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10612",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 10"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10709",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10714",
+      "content": "Использовать Защитный навык при отсутствии [ChickenStance:`Кровавого пламени`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10810",
+      "content": "Использовать Защитный навык вместо 1-го навыка при отсутствии [DefensiveStance:`Защитной стойки`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10905",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10912",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [SnakeStance:`Змеиной руки`] и она не получается на следующий ход"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10914",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11010",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Vibration:`Тремора`] меньше 3"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11014",
+      "content": "Использовать Защитный навык при отсутствии [ChickenStance:`Кровавого пламени`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11015",
+      "content": "Использовать Защитный навык вместо 1-го навыка при силе [Breath:`Дыхания`] меньше 25; при 25+ силы [Breath:`Дыхания`] использовать Защитный навык будучи целью атаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11110",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если счётчик своего [Charge:`Заряда`] меньше 15"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11112",
+      "content": "Использовать Защитный навык при отсутствии [LegStrength:`Стремительности 【Мао】`] и наличии Атакующего навыка противника для Контратаки"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11211",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если [FirePunchFuel:`Топливо 12-го Района`] меньше 50"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11212",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [SnakeStance:`Змеиной руки`] и она не получается на следующий ход"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11215",
+      "content": "Использовать Защитный навык вместо 1-го навыка при отсутствии [HighVoltageExoshell:`Высоковольтного экзоскелета`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10105",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыка"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11105",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди остались только 2 или более 1-х навыка"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10108",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить [Discard:`Сброс`] для поддержания или получения [KnowledgeExplored:`Откровений`](#f8c200)"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10608",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если в очереди нет 3-го навыка и можно выполнить [Discard:`Сброс`] для поддержания или получения [KnowledgeExplored:`Откровений`](#f8c200)"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10510",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если можно поддержать или получить [KnowledgeExplored:`Откровения`](#f8c200), не расходуя 3-й навык из очереди"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10907",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если можно поддержать или получить [KnowledgeExplored:`Откровения`](#f8c200), не расходуя 3-й навык из очереди"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10116",
+      "content": "Использовать Защитный навык вместо 1-го навыка при счётчике [Charge:`Заряда`] меньше 7, если <color=#00ff9c>ОЗ</color> после его использования будут больше 60%; использовать Защитный навык при счётчике [Charge:`Заряда`] выше 15 и <color=#00ff9c>ОЗ</color> ниже 85%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10310",
+      "content": "Использовать Защитный навык вместо 1-го навыка при 10+ [BloodDinner:`Кровавого пиршества`], менее чем 10 [BloodArmorMeursault:`Брони из застывшей крови`] и 60%+ <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10414",
+      "content": "Оказавшись целью атаки использовать Защитный навык при 80%+ <color=#00ff9c>ОЗ</color>, менее чем 10 [AlriuneEGOWe:`Лепестках`] и отсутствии [Vulnerable:`Уязвимости`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10513",
+      "content": "Оказавшись целью атаки использовать Защитный навык при менее чем 3 [BloodArmor:`Кровавой брони`], если <color=#00ff9c>ОЗ</color> Грешника с наименьшими текущими <color=#00ff9c>ОЗ</color> (Возможно себя) будут выше 60% после поглощения [Laceration:`Кровотечения`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10605",
+      "content": "Оказавшись целью атаки использовать Защитный навык при менее чем 50% <color=#00ff9c>ОЗ</color> или менее чем 2 [KCorpSerum:`Ампулах Корп. K`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10702",
+      "content": "Оказавшись целью атаки использовать Защитный навык при счётчике [Breath:`Дыхания`] 3+, если свои <color=#00ff9c>ОЗ</color> будут выше 60% после расхода 5 <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10705",
+      "content": "Оказавшись целью атаки использовать Защитный навык при <color=#80c9ff>СД</color> от -20 до 0, более чем 60% <color=#00ff9c>ОЗ</color> и менее чем 5 [Sinking:`Утопания`] на себе"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11005",
+      "content": "Использовать Защитный навык при -30 <color=#80c9ff>СД</color> или ниже"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11006",
+      "content": "Оказавшись целью атаки использовать Защитный навык при наличии 4 [Talisman:`Оберегов`] и доступного после этого 3-го навыка для их передачи противнику"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11016",
+      "content": "Использовать Защитный навык вместо 1-го навыка, если нет [BuffetSinclair:`Неудержимого неистовствоа`], счётчик [ChargeRougeAlly:`Пульсации`](;ChargeRouge) меньше 15, а свои <color=#00ff9c>ОЗ</color> после его использования будут выше 60%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11107",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если количество [FreischutzShotCount:`Магических пуль`] меньше 6, а <color=#80c9ff>СД</color> после использования останется выше 20"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11210",
+      "content": "Использовать Защитный навык при менее чем 40% <color=#00ff9c>ОЗ</color> и наличии [BloodDinner:`Кровавого пиршества`]; в любом другом случае использовать Защитный навык вместо 1-го при менее чем 3 [WornHeartGreg:`Болезненного сердца`] и более чем 60% <color=#00ff9c>ОЗ</color> после получения [Laceration:`Кровотечения`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11214",
+      "content": "Использовать Защитный навык вместо 1-го при менее чем 8 [LanternGregBigBird:`Лампах`](;LanternHohenheimBigBird) и более чем 60% остающихся <color=#00ff9c>ОЗ</color> после потери <color=#00ff9c>ОЗ</color> от него"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10215",
+      "content": "Использовать Защитный навык в состоянии [SilverOpportunity:`Самоосвобождения - состояние потока`], если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10614",
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10615",
+      "content": "Оказавшись целью атаки использовать Защитный навык при силе [Breath:`Дыхания`] меньше 5, если ни на одном противнике нет [TiedRopeHonglu:`Опутывания 【Хон Лу】`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10711",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если <b>「Представитель Офиса «Точки»」</b> Хон Лу находится на поле боя и у <b>「Корректировщика Офиса «Точки»」</b> Хитклифа нет [LogicAtelierAM:`Концентрации 【Снайпер】`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10808",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если <color=#80c9ff>СД</color> одного из Грешников рядом с собой на приборной панели равна 35 или меньше"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10811",
+      "content": "Использовать Защитный навык, если нет [Endurance:`Повышения силы защиты`] и <color=#00ff9c>ОЗ</color> одного из 2 самых быстрых Грешников Клана «Курокумо» менее 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10815",
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10911",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если на другом Грешнике 3+ [Laceration:`Кровотечения`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10917",
+      "content": "Использовать Защитный навык, если текущие <color=#00ff9c>ОЗ</color> этого Грешника или одного из 2 Грешников с наименьшим процентом ниже 70% и не имеется <color=#366ffb>OЗ Щита</color>"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10410",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если он даст меньше 7 [RedEyeFirst:`Красных глаз`] или [PenanceFirst:`Раскаяния`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11116",
+      "content": "Использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10316",
+      "content": "Использовать Защитный навык, если на атакующем противнике 4+ [WedgeMarkGreen:`Клина - Синклер`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11017",
+      "content": "Использовать Защитный навык, если на атакующем противнике 4+ [WedgeMarkYellow:`Клина - Дон Кихот`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10617",
+      "content": "Если есть [TimeToListenHonglu:`Время для слушания`], использовать Защитный навык будучи целью атаки; в любом другом случае использовать Защитный навык, если нет [SupportProtect:`Вспомогательной защиты`] и имеется Грешник, чьи <color=#00ff9c>ОЗ</color> ниже 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10717",
+      "content": "Оказавшись целью атаки использовать Защитный навык, если свои <color=#00ff9c>ОЗ</color> выше 50%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10117",
+      "content": "Использовать Защитный навык, если на атакующем противнике есть [RuleDontC:`Правило: Запрещено нацеливаться на защищающихся`]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11217",
+      "content": "Использовать Защитный навык, если ни у одного Грешника нет [RougeGregLink:`Привязи из нити`]"
+    },
+    {
+      "id": "limtochess_defense_identity_retreat_support",
+      "content": "Когда Отступление доступно через пассивный навык поддержки Измаил"
+    },
+    {
+      "id": "limtochess_defense_identity_fallback",
+      "content": "Когда выполнены особые условия самой Идентичности"
+    },
+    {
+      "id": "limtochess_event_choice_tag_gain",
+      "content": "Получить"
+    },
+    {
+      "id": "limtochess_event_choice_tag_cost",
+      "content": "Последствие"
+    },
+    {
+      "id": "limtochess_buildpower_band_low",
+      "content": "Рискованно"
+    },
+    {
+      "id": "limtochess_buildpower_band_fit",
+      "content": "По силам"
+    },
+    {
+      "id": "limtochess_buildpower_band_high",
+      "content": "Легко"
+    },
+    {
+      "id": "limtochess_buildpower_penalty_hint",
+      "content": "Подробности штрафа"
+    },
+    {
+      "id": "limtochess_buildpower_range",
+      "content": "{0}~{1}"
+    },
+    {
+      "id": "limtochess_packselect_cap_title",
+      "content": "Команда заполнена"
+    },
+    {
+      "id": "limtochess_packselect_cap_desc",
+      "content": "Для найма нужно убрать 1 Идентичность из команды"
+    },
+    {
+      "id": "limtochess_egoreplace_sync_label",
+      "content": "Ур. связи"
+    },
+    {
+      "id": "limtochess_report_to_formation_retry",
+      "content": "Сменить команду и повторить"
+    },
+    {
+      "id": "limtochess_rest_generic_short",
+      "content": "Недостаточно Универсальных крупиц."
+    },
+    {
+      "id": "limtochess_lobby_run_level",
+      "content": "Уровень Идентичностей {0}"
+    },
+    {
+      "id": "limtochess_packselect_boss_reward",
+      "content": "Награда за победу над боссом"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_identity",
+      "content": "Перетасовать"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_ego",
+      "content": "Перетасовать"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_used",
+      "content": "Перетасовано"
+    },
+    {
+      "id": "limtochess_packselect_sync_keep",
+      "content": "Оставить Связь {0}"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip_head",
+      "content": "Если выбор не сделан"
+    },
+    {
+      "id": "limtochess_packselect_title_event_reward",
+      "content": "Награда за событие"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_caption",
+      "content": "Осталось перетасовок"
+    },
+    {
+      "id": "limtochess_packselect_title_normal_reward",
+      "content": "Награда за обычное столкновение"
+    },
+    {
+      "id": "limtochess_packselect_title_elite_reward",
+      "content": "Награда за элитное столкновение"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_broken",
+      "content": "Часть <b>「Телефонные столбы」</b> отсечена"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_failed",
+      "content": "Не удалось отсечь Часть <b>「Телефонные столбы」</b>"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_imminent",
+      "content": "Приближаются красные молнии"
+    },
+    {
+      "id": "limtochess_report_axis_round",
+      "content": "Х{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_identity",
+      "content": "Заменить Идентичность"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_ego",
+      "content": "Заменить ЭГО"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_help",
+      "content": "ЭГО Ресурсы не переносятся между боями. В начале каждого боя вы получаете ЭГО Ресурсы в зависимости от текущей команды.\n\nЗа каждый грех вы получаете половину от общего числа навыков этого греха среди всех Идентичностей отряда, включая Резервных (с округлением вниз).\n · Навыки 1, 2 и 3 засчитываются за 3, 2 и 1 соответственно.\n · Защитные навыки не учитываются."
+    },
+    {
+      "id": "limtochess_pass_weekly_max_limit",
+      "content": "Еженедельный лимит опыта Пропуска"
+    },
+    {
+      "id": "limtochess_beta_desc_at_all",
+      "content": "※ В БЕТА-ТЕСТЕ: игровые системы и визуальное оформление режима Схемакрафт могут изменяться в течение бета-периода."
+    },
+    {
+      "id": "limtochess_buildpower_line_change",
+      "content": "Сила сборки {0} → {1} ({2})"
+    },
+    {
+      "id": "limtochess_buildpower_line_range",
+      "content": "Сила сборки {0} → {1} ~ {2}"
+    },
+    {
+      "id": "limtochess_buildpower_roster_drop",
+      "content": "Сила при удалении: {0}"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result_pending",
+      "content": "Сила сборки: {0} после найма → ? после удаления"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result",
+      "content": "Сила сборки: {0} после найма → {1} после удаления ({2})"
+    },
+    {
+      "id": "limtochess_buildpower_roster_now",
+      "content": "Текущая: {0}"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss_weakness",
+      "content": "Финальный босс → {0} {1}"
+    },
+    {
+      "id": "limtochess_event_boss_hidden_name",
+      "content": "???"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_jun",
+      "content": "[Рек.: Рубящий · Чревоугодие · Гордыня]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_ricardo",
+      "content": "[Рек.: Дробящий · Леность · Зависть]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_cleaners",
+      "content": "[Рек.: Колющий · Похоть · Гордыня]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_alley",
+      "content": "[Рек.: Дробящий · Леность · Гордыня]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_blackcloud",
+      "content": "[Рек.: Рубящий · Гордыня]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[Рек.: Рубящий · Чревоугодие]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "Удерживайте для выбора части тела"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "Выбор части тела"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "Закрытие выбора части тела"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "Закрыть"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "Зачистки"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "Боссы"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "Состав"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "Слаженность"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "Крафт"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "Препятствия"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "Пройти Битву с боссом Схемы 1"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "Пройти Битву с боссом Схемы 2"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "Пройти Битву с боссом Схемы 3 {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "Пройти Битву с боссом Схемы 4 {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "Пройти Битву с боссом 5-ой Схемы {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "Пройти Элитное столкновение {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "Пройти Битву с боссом Схемы {0} раз(а) (суммарно)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "Пройти забег с Дзюном в качестве Финального босса"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "Одолеть Финального босса, появляющегося после выбора «Музыка, доносящаяся откуда-то издалека. У неё прилипчивый ритм.» в Событии выбора"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "Одолеть Финального босса, появляющегося после выбора «Тьма, сгущающаяся вокруг меня. Лучше достать КПК и проверить время.» в Событии выбора"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "Одолеть Финального босса, появляющегося после выбора «Чей-то лай...» в Событии выбора"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "Одолеть Финального босса, появляющегося после выбора «Рассечь грозовую гряду.» в Событии выбора"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "Одолеть Финального босса, появляющегося после выбора «Последовать за колыбельной.» в Событии выбора"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Огонь» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Кровотечение» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Тремор» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Разрыв» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Утопание» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Дыхание» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с ключевым словом «Заряд» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями, у которых 2+ Рубящих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями, у которых 2+ Колющих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями, у которых 2+ Дробящих навыка"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Корп. H в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Дома Пауков в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями «Родословной Клинка» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Сизифов (Гран-магазэна «Сизиф») в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями «Ла-Манчаленда» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями Большого Пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Указательного Пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями Среднего Пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями Безымянного Пальца в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Офиса «Рассвета» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 3+ Идентичностями Офиса «Клина» в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "Пройти Битву с боссом 5-ой Схемы {0} раз(а) в забегах, начатых со Случайной командой"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "Пройти Битву с боссом 5-ой Схемы в Ручной сборке без стартовых Идентичностей Стоимостью выше 3"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "Пройти Босса 5-ой Схемы с Мощью крафта ниже Рекомендуемой"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "Пройти Битву с боссом 5-ой Схемы при 800+ силы сборки"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "Пройти Битву с боссом 5-ой Схемы при 1 200+ силы сборки"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "Пройти Битву с боссом 5-ой Схемы при 1 500+ силы сборки"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 4+ Идентичностями с 4-й Связью в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 6+ Идентичностями с 4-й Связью в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 7+ Идентичностями с 4-й Связью в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "Пройти Битву с боссом 5-ой Схемы с 8+ Идентичностями с 4-й Связью в команде"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью И Сана с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Фауст с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Дон Кихот с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Рёшу с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Мерсо с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Хон Лу с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Хитклифа с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Измаил с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Роди с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Синклера с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Отис с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "Пройти Битву с боссом 5-ой Схемы с Идентичностью Грегора с 4-й Связью и экипированными ЭГО в каждом слоте от ZAYIN до WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "Пройти Битву с боссом 5-ой Схемы с активным(и) Препятствием(ями)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "Пройти Битву с боссом 5-ой Схемы с активной Деформацией 5-ой Схемы"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "Пройти Битву с боссом 5-ой Схемы с активным(и) Препятствием(ями) и Деформацией 5-ой Схемы"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "Дойти до Битвы с боссом 5-ой Схемы и одолеть его без повторов"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_title",
+      "content": "Повышение уровня Пропуска"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_name",
+      "content": "Пропуск Схемакрафта"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "Столкн."
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "Столкн. {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "Возможн. столкн."
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "Одност."
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "Авто"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "Достижения"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "Повторы"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "В команде"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "ПРОПУСК"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "Шансы перетасовки"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "Ниже приведены шансы при перетасовке Идентичностей и ЭГО.\nЗначения округлены вниз до сотых долей процента; фактическая сумма всех шансов составляет 100%."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "Шансы"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ Препятствия действуют на все столкновения этого забега в Схемакрафте."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "УРОВЕНЬ ПОВЫШЕН"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Ур. +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "Ранг ЭГО"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "Стоимость Идентичности"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "№{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "Повтор"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "Полоса нанесённого урона"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "Выйти"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "Заменить"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "Не заменять"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "Бросков костей"
+    }
+  ]
+}
