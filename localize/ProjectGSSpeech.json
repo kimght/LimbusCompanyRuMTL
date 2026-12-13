@@ -1,0 +1,632 @@
+{
+  "dataList": [
+    {
+      "id": "project_gs_speech_lesson_start_1",
+      "content": "<size=38>Давайте начинать.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_2",
+      "content": "<size=38>Чего вы ждёте? Я пошла вперёд.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_3",
+      "content": "<size=38>...Я готова.</size>"
+    },
+    {
+      "id": "project_gs_speech_middle_test_start",
+      "content": "<size=38>...Время доказать, на что я способна.</size>"
+    },
+    {
+      "id": "project_gs_speech_condition_highest",
+      "content": "<size=38>Голова сегодня на удивление ясная... Так что я готова к учёбе!</size>"
+    },
+    {
+      "id": "project_gs_speech_condition_medium",
+      "content": "<size=38>Да, что там у нас по расписанию?</size>"
+    },
+    {
+      "id": "project_gs_speech_condition_low",
+      "content": "<size=38>Я вымоталась... Давайте покончим с этим побыстрее.</size>"
+    },
+    {
+      "id": "project_gs_speech_condition_lowest",
+      "content": "<size=38>...Мне <i>обязательно</i> идти на занятие?</size>"
+    },
+    {
+      "id": "project_gs_speech_condition_forced_lowest",
+      "content": "<size=38>...У меня нет настроения для уроков.</size>"
+    },
+    {
+      "id": "project_gs_speech_chat_1",
+      "content": "<size=28>Среди моих наставников в детстве был мастер такой старый, что борода у него вся поседела и поредела. Иногда он давал мне леденец с корицей в награду за высший балл на опросе, но я прятала его под подушку, вместо того чтобы съесть. На вкус он был никакой, да ещё и вечно подтаивал.\nНо в последнее время... не знаю. Я ловлю себя на том, что вспоминаю ту конфету.</size>"
+    },
+    {
+      "id": "project_gs_speech_chat_2",
+      "content": "<size=38>Интересно, какие они — настоящие школы? ...А, это я не в укор вам.</size>"
+    },
+    {
+      "id": "project_gs_speech_chat_3",
+      "content": "<size=30>Вы ведь отправитесь дальше, как только уроки закончатся, верно? Грустно... грустно расставаться? Вздор! Я просто <i>мечтаю</i>, чтобы вы, назойливые клопы, наконец свалили с глаз долой!</size>"
+    },
+    {
+      "id": "project_gs_speech_neglect",
+      "content": "<size=38>...Не сейчас. У меня время чаепития.</size>"
+    },
+    {
+      "id": "project_gs_speech_continuous_click",
+      "content": "<size=38>Хватит уже! Перестаньте ко мне приставать, ясно?! Разве учителя не должны вести себя взрослее?!</size>"
+    },
+    {
+      "id": "project_gs_speech_stats_wisdom_800",
+      "content": "<size=38>Мудрый непоколебим.</size>"
+    },
+    {
+      "id": "project_gs_speech_stats_courage_800",
+      "content": "<size=38>Храбрый не ведает страха.</size>"
+    },
+    {
+      "id": "project_gs_speech_stats_benevolence_800",
+      "content": "<size=38>Милосердный не знает тревог.</size>"
+    },
+    {
+      "id": "project_gs_speech_stats_all_800",
+      "content": "<size=38>...А вы весьма неплохие учителя, знаете ли?</size>"
+    },
+    {
+      "id": "project_gs_speech_stats_all_850",
+      "content": "<size=30>Соврала бы, сказав, что ждала от всего этого чего-то стоящего, но я действительно многому у вас научилась.\n...Спасибо.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_1",
+      "content": "<size=38>Г-готов!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_2",
+      "content": "<size=38>П-подождите! Подождите меня!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_3",
+      "content": "<size=38>Фух. Ладно... Я постараюсь!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_middle_test_start",
+      "content": "<size=38>Я не могу пойти с вами, но... буду за вас болеть.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_highest",
+      "content": "<size=38>Ого. Сегодня чувствую такую лёгкость во всём теле.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_medium",
+      "content": "<size=38>Итак, чему мы учимся сегодня?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_low",
+      "content": "<size=38>Видимо, все эти занятия дают о себе знать... Ха-ха...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_lowest",
+      "content": "<size=38>Как думаете... может, сделаем сегодня выходной?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_1",
+      "content": "<size=30>Я иногда сталкиваюсь с господином Вэем и госпожой Цзыгун в коридоре. И каждый раз у них такие отрешённые лица... будто у живых мертвецов. Как думаете, что с этими двумя творится?..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_2",
+      "content": "<size=38>В школе я, кажется, ни разу не думал, что учиться весело... но здесь мне на самом деле очень нравится.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_3",
+      "content": "<size=38>Кстати говоря, а как вообще решают, какой урок будет следующим? ...Вы знаете, Менеджер?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_neglect",
+      "content": "<size=38>А! Я не дремал! Просто... задумался кое о чём.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_continuous_click",
+      "content": "<size=38>Э-эй, это уже считается школьной травлей!.. Ой, хотя... формально мы же на работе... Значит, это травля на рабочем месте?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_wisdom_800",
+      "content": "<size=38>Если я понимаю, что делаю, то могу перестать сомневаться в себе.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_courage_800",
+      "content": "<size=38>Теперь я знаю, что смогу сделать шаг вперёд... Даже когда страшно.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_benevolence_800",
+      "content": "<size=38>Быть знающим и быть добродетельным — не одно и то же, так что...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_800",
+      "content": "<size=38>Кажется, я и правда изменился... Теперь я это чувствую.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_850",
+      "content": "<size=38>Без всех вас я бы не зашёл так далеко, правда ведь?.. Спасибо вам всем.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_success",
+      "content": "<size=38>Я больше не буду прятать своё истинное «я» глубоко внутри.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_success",
+      "content": "<size=38>Да. Когда нужно что-то сказать, я буду говорить прямо.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_normal",
+      "content": "<size=38>Похоже, когда-то и я была такой...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_failure",
+      "content": "<size=38>...<i>Так</i> должно выглядеть моё отражение?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_failure",
+      "content": "<size=38>Я тебя... не узнаю...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_success",
+      "content": "<size=38>Ого! Не думала, что это и правда сработает!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_success",
+      "content": "<size=38>Так вот как это устроено.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_normal",
+      "content": "<size=38>Хм, кажется, я поняла.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_failure",
+      "content": "<size=38>Мне... придётся взглянуть на это ещё раз.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_failure",
+      "content": "<size=38>Я... чего?..</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_success",
+      "content": "<size=38>ФАНТАЗИЯ!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_success",
+      "content": "<size=38>Что за дела? Нельзя же обрывать на самом интересном месте!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_normal",
+      "content": "<size=38>Теперь ясно...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_failure",
+      "content": "<size=38>Эх, не всё же должно быть захватывающим.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_failure",
+      "content": "<size=38>Это что ещё за детский утренник?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_success",
+      "content": "<size=38>Аналогично. Я никогда не забуду это приключение.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_success",
+      "content": "<size=38>...! Есть! Проверка пройдена!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_normal",
+      "content": "<size=38>*кхе* Партия вышла... вполне достойной.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_failure",
+      "content": "<size=38>Агх! Какого чёрта оно здесь забыло?!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_failure",
+      "content": "<size=38>И то интереснее было бы просто погулять.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_success",
+      "content": "<size=38>Теперь я понимаю.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_success",
+      "content": "<size=38>Надо будет осторожнее выносить суждения.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_normal",
+      "content": "<size=38>Интересно, что они могли натворить...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_failure",
+      "content": "<size=38>Что? Да как вообще можно есть такое?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_failure",
+      "content": "<size=38>...Я не плачу.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_success",
+      "content": "<size=38>Проще простого.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_success",
+      "content": "<size=38>Задачка была не из лёгких.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_normal",
+      "content": "<size=38>Двое?.. Или их там трое?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_failure",
+      "content": "<size=38>Я не то чтобы совсем запуталась, но... хм...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_failure",
+      "content": "<size=38>И как вообще прикажете их различать?..</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_success",
+      "content": "<size=38>...М-м.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_success",
+      "content": "<size=38>...Фух, получилось.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_normal",
+      "content": "<size=38>Уже не так страшно, как раньше.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_failure",
+      "content": "<size=38>Ого, серьёзно?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_failure",
+      "content": "<size=38><i>Эй!!!</i> Обязательно было снова об этом напоминать?!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_success",
+      "content": "<size=38>Хе-хе, ну как вам моя страшная рожа?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_success",
+      "content": "<size=38>Этого должно хватить.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_normal",
+      "content": "<size=38>Эй, по крайней мере, мы получили то, зачем пришли.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_failure",
+      "content": "<size=38>...Нам точно нужно заходить так далеко?</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_failure",
+      "content": "<size=38>...Сглупила я.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_success",
+      "content": "<size=38>Ага! Справилась на отлично!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_success",
+      "content": "<size=38>Когда-то я сама была точь-в-точь как этот ребёнок.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_normal",
+      "content": "<size=38>Ваш Глав— то есть ваша старшая сестрёнка сейчас обо всём позаботится...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_failure",
+      "content": "<size=38>Откуда в вас... всё ещё... столько энергии?..</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_failure",
+      "content": "<size=38>Э-эй, это же просто червяк! Не паникуй!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_success",
+      "content": "<size=38>Эй, да это же... Это же Ху (胡)! ХУ (胡)!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_success",
+      "content": "<size=38>...Отлично, пронесло!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_normal",
+      "content": "<size=38>Сброшу эту через три хода!..</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_failure",
+      "content": "<size=38>Ху-ху... Э?! Погодите, так это же Пэн (碰)?!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_failure",
+      "content": "<size=38>Раскусили!.. Чёрт.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_success",
+      "content": "<size=38>Хех, ну поехали тогда.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_success",
+      "content": "<size=38>Ха!</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_normal",
+      "content": "<size=38>Было не так уж плохо.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_failure",
+      "content": "<size=38>У-ух, руки ужасно ноют.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_failure",
+      "content": "<size=38>Ах!! П-прости!..</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_success",
+      "content": "<size=38>...*выдох*</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_success",
+      "content": "<size=38>...Пустота формы.</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_normal",
+      "content": "<size=38>Я уже <i>почти</i> поняла...</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_failure",
+      "content": "<size=38>Кхм... *кашель*</size>"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_failure",
+      "content": "<size=38>А закуусочки в баааре есть~?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_success",
+      "content": "<size=38>Точно, ведь я хотел...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_success",
+      "content": "<size=38>На душе... как-то легче стало.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_normal",
+      "content": "<size=38>Немного неловко.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_failure",
+      "content": "<size=38>Тяжеловато смотреть этому в лицо.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_failure",
+      "content": "<size=38>Я, э-э, я... я...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_success",
+      "content": "<size=38>...О! Смотрите, оно двигается!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_success",
+      "content": "<size=38>О, так вот как оно работает.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_normal",
+      "content": "<size=38>Ага...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_failure",
+      "content": "<size=38>Да, я так и думал, что будет сложно... Ха-ха...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_failure",
+      "content": "<size=38>Э-э...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_success",
+      "content": "<size=38>ЛЕТО, НОЧЬ~</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_success",
+      "content": "<size=38>П-подождите! А как же концовка?!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_normal",
+      "content": "<size=38>О! Так вот в чём там было дело!..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_failure",
+      "content": "<size=38>Эта история какая-то... скучная.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_failure",
+      "content": "<size=38>Эм... может, у вас найдётся другая история?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_success",
+      "content": "<size=38>...Эта концовка меня прямо зацепила.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_success",
+      "content": "<size=38>О! Это тот самый момент, где...!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_normal",
+      "content": "<size=38>А мне на самом деле понравилось.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_failure",
+      "content": "<size=38>Эм... а куда подевался один из кубиков?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_failure",
+      "content": "<size=38>...Я даже походить не успел.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_success",
+      "content": "<size=38>Должно быть, вам пришлось очень несладко...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_success",
+      "content": "<size=38>О! Кажется, я понял, что вы имеете в виду.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_normal",
+      "content": "<size=38>Так вот почему... В жизни бы не догадался.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_failure",
+      "content": "<size=38>А... так вот когда вы начали курить...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_failure",
+      "content": "<size=38>Эм... минутку, мне нужно в уборную...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_success",
+      "content": "<size=38>Готово! Я нашёл их все!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_success",
+      "content": "<size=38>Фух... было близко.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_normal",
+      "content": "<size=38>По крайней мере, эти два я точно угадал...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_failure",
+      "content": "<size=38>Э-этот? Или... постойте, может, вот этот?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_failure",
+      "content": "<size=38>Ырк... ммф!..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_success",
+      "content": "<size=38>...М-м.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_success",
+      "content": "<size=38>...Фух! Всё готово!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_normal",
+      "content": "<size=38>На этот раз я продержался чуть дольше.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_failure",
+      "content": "<size=38>Погодите, неужели это правда?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_failure",
+      "content": "<size=38>М-Мерсо! Ты серьёзно вспоминаешь тот случай <i>прямо сейчас</i>?!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_success",
+      "content": "<size=38>У меня получается всё лучше, правда?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_success",
+      "content": "<size=38>О!.. Х-хорошо, я попробую.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_normal",
+      "content": "<size=38>На деле это сложнее, чем кажется...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_failure",
+      "content": "<size=38>А м-может, просто... попробуем их уговорить?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_failure",
+      "content": "<size=38>...Простите.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_success",
+      "content": "<size=38>Это был безупречный урок!..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_success",
+      "content": "<size=38>Прямо ностальгия пробрала.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_normal",
+      "content": "<size=38>Видели? Ваш старший брат тут...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_failure",
+      "content": "<size=38>П-погодите, вы опять убегаете?..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_failure",
+      "content": "<size=38>Ой... о нет! Эй, не плачь!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_success",
+      "content": "<size=38>...Ху (胡)! Четыре скрытые тройки!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_success",
+      "content": "<size=38>Фух... именно эту кость я и ждал!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_normal",
+      "content": "<size=38>Я ведь себя не выдал, правда?..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_failure",
+      "content": "<size=38>Хех... Постойте, неужели это...?!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_failure",
+      "content": "<size=38>Я... проиграл?..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_success",
+      "content": "<size=38>...Нападайте!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_success",
+      "content": "<size=38>Ха!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_normal",
+      "content": "<size=38>Фух... мы закончили?</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_failure",
+      "content": "<size=38>Ой... у меня всё тело ноет...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_failure",
+      "content": "<size=38>П-простите!..</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_success",
+      "content": "<size=38>...М-м!</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_success",
+      "content": "<size=38>...Пустота формы.</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_normal",
+      "content": "<size=38>А... ага...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_failure",
+      "content": "<size=38>Н-нгх...</size>"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_failure",
+      "content": "<size=38>*ик* Угх... чёт меня чуток развезлооо...</size>"
+    }
+  ]
+}

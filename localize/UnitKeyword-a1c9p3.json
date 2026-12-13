@@ -46,11 +46,11 @@
     },
     {
       "id": "UnitKeyword_BIG_BROTHER_PAST",
-      "content": "<color=#d40000><s>Великий Брат</s></color>"
+      "content": "<color=#7d7d7d><s>Великий Брат</s></color>"
     },
     {
       "id": "UnitKeyword_UNDERBOSS_FIRED",
-      "content": "<color=#d40000><s>Соттокапо</s></color>"
+      "content": "<color=#7d7d7d><s>Соттокапо</s></color>"
     },
     {
       "id": "UnitKeyword_SMOKE_WAR",
@@ -62,11 +62,11 @@
     },
     {
       "id": "UnitKeyword_SEVENFAMILIES_CANCELED",
-      "content": "<color=#d40000><s>Семь Семей<s></color>"
+      "content": "<color=#7d7d7d><s>Семь Семей<s></color>"
     },
     {
       "id": "UnitKeyword_MAESTRO_FORMER",
-      "content": "<color=#d40000><s>Маэстро<s></color>"
+      "content": "<color=#7d7d7d><s>Маэстро<s></color>"
     }
   ]
 }

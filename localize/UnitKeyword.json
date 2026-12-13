@@ -234,7 +234,7 @@
     },
     {
       "id": "UnitKeyword_FAMILY_GA_CANCELED",
-      "content": "<color=#d40000><s>Семья Цзя</s></color>"
+      "content": "<color=#7d7d7d><s>Семья Цзя</s></color>"
     },
     {
       "id": "UnitKeyword_BLACK_BEAST_HORSE",
@@ -250,7 +250,7 @@
     },
     {
       "id": "UnitKeyword_BLACK_BEAST_CHIEF_FORMER",
-      "content": "<color=#d40000><s>Адепт Стаи Хэйшоу</s></color>"
+      "content": "<color=#7d7d7d><s>Адепт Стаи Хэйшоу</s></color>"
     },
     {
       "id": "UnitKeyword_NIGHTSTILETTO",
@@ -302,15 +302,15 @@
     },
     {
       "id": "UnitKeyword_FINGER_CANCELED",
-      "content": "<s>Пальцы</s>"
+      "content": "<color=#7d7d7d><s>Пальцы</s></color>"
     },
     {
       "id": "UnitKeyword_MIDDLE_FINGER_CANCELED",
-      "content": "<s>Средний палец</s>"
+      "content": "<color=#7d7d7d><s>Средний палец</s></color>"
     },
     {
       "id": "UnitKeyword_SPIDER_HOUSE_CANCELED",
-      "content": "<s>Дом Пауков</s>"
+      "content": "<color=#7d7d7d><s>Дом Пауков</s></color>"
     },
     {
       "id": "UnitKeyword_LIMBUS_COMPANY_LCE_UNSETTLED",
@@ -322,11 +322,11 @@
     },
     {
       "id": "UnitKeyword_DIHUI_STAR_CANCELED",
-      "content": "<color=#d40000><s>Звезда Дихуэй</s></color>"
+      "content": "<color=#7d7d7d><s>Звезда Дихуэй</s></color>"
     },
     {
       "id": "UnitKeyword_BIG_SISTER_PAST",
-      "content": "<color=#d40000><s>Великая Сестра</s></color>"
+      "content": "<color=#7d7d7d><s>Великая Сестра</s></color>"
     },
     {
       "id": "UnitKeyword_LE_KHAKI",
@@ -339,6 +339,34 @@
     {
       "id": "UnitKeyword_FIREPUNCH_OFFICE",
       "content": "Офис Огненного кулака"
+    },
+    {
+      "id": "UnitKeyword_TEN_BLADES_EAST_CANCELED",
+      "content": "<color=#7d7d7d><s>Десять Клинков Востока</s></color>"
+    },
+    {
+      "id": "UnitKeyword_EASTERN",
+      "content": "Восток"
+    },
+    {
+      "id": "UnitKeyword_MENTOR",
+      "content": "Учитель"
+    },
+    {
+      "id": "UnitKeyword_LORD",
+      "content": "Те, кто правит"
+    },
+    {
+      "id": "UnitKeyword_SERVANT",
+      "content": "Те, кто служит"
+    },
+    {
+      "id": "UnitKeyword_LORD_CANCELED",
+      "content": "<color=#7d7d7d><s>Те, кто правит</s></color>"
+    },
+    {
+      "id": "UnitKeyword_SERVANT_CANCELED",
+      "content": "<color=#7d7d7d><s>Те, кто служит</s></color>"
     }
   ]
 }

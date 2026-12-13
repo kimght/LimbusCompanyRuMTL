@@ -619,7 +619,7 @@
           "level": 1,
           "name": "Настойчивый отзыв",
           "desc": "[WhenUse] Сила монет +1 за каждые 3 единицы счётчика [Laceration:`Кровотечения`] на цели (До 2)\n[WhenUse] Если счётчик своей [ChargeRouge:`Пульсации`] равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет и сделать все монеты этого навыка [SuperCoin:`Вечными`]\n[WhenUse] Повышает счётчик своей [ChargeRouge:`Пульсации`] на 5\n[WinDuel] Повышает счётчик своей [ChargeRouge:`Пульсации`] ещё на 5",
-          "flavor": "Just <b>who</b> in their right mind considered this a job well done? Show of hands?",
+          "flavor": "<b>Кто</b> в здравом уме мог счесть это хорошей работой? ? Поднимите руки?",
           "coinlist": [
             {
               "coindescs": [
