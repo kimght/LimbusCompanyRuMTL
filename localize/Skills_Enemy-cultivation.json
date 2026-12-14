@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] Наносит 8 [Burst:`Разрыва`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`] в следующем ходе"
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`] в следующем ходе (Единожды за навык)"
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`] (Единожды за навык)"
                 }
               ]
             },
@@ -293,7 +293,7 @@
                   "desc": "[OnSucceedAttack] Наносит 10 [Burst:`Разрыва`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`] в следующем ходе"
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
                 }
               ]
             }

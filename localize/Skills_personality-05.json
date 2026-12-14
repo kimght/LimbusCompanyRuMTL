@@ -2696,6 +2696,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Зов змея【巳募】",
+          "desc": "[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 2\n[WhenUse] Повышает счётчик [Breath:`Дыхания`] на 2 для двух других Идентичностей Стаи Хэйшоу - Ветви «Сы» на поле боя с самым ранним порядковым номером в команде (До 2 раз за ход)\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Зов змея【巳募】",
+          "desc": "<style=\"highlight\">[WhenUse] Если сумма силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 2\n[WhenUse] Повышает счётчик [Breath:`Дыхания`] на 2 для двух других Идентичностей Стаи Хэйшоу - Ветви «Сы» на поле боя с самым ранним порядковым номером в команде (До 2 раз за ход)\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [SnakePoison:`Змеиный яд`](;SnakePoisonJin)</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Зов змея【巳募】",
+          "desc": "<style=\"highlight\">[WhenUse] Если есть [SnakeStance:`Змеиная рука`], Итоговая сила +1</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 2\n[WhenUse] Повышает счётчик [Breath:`Дыхания`] на 2 для двух других Идентичностей Стаи Хэйшоу - Ветви «Сы» на поле боя с самым ранним порядковым номером в команде (До 2 раз за ход)\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [SnakePoison:`Змеиный яд`](;SnakePoisonJin)"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [ParryingResultDown:`Понижение силы в столкновении`] на следующий ход</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Змеиный клык",
+          "desc": "[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 2\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Змеиный клык",
+          "desc": "<style=\"highlight\">[WhenUse] Если сумма силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели равна 6 и более, Сила монет +1</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 2\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] При 30 и более [Breath:`Дыхания`] тратит 10 единиц его силы, чтобы вновь подкинуть эту монету 1 раз</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Змеиный клык",
+          "desc": "<style=\"highlight\">[WhenUse] Если есть [SnakeStance:`Змеиная рука`], Итоговая сила +1</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели <style=\"highlight\">(До 2)</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на <style=\"highlight\">3</style>\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит 1 [DefenseDown:`Понижение уровня защиты`] на следующий ход</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 30 и более [Breath:`Дыхания`] тратит 10 единиц его силы, чтобы вновь подкинуть эту монету 1 раз"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Удушающая змеиная спираль【絶巳絞殺】",
+          "desc": "[BeforeUse] При 15 и более [SnakeHeatMeursault:`Теневой поступи главы змей`] использует альтернативный третий навык <color=#014fd6>「Смертельный шквал главы змей 【伯巳絶命巳亂】」</color> вместо этого\n[WhenUse] Если есть [SnakeStance:`Змеиная рука`], Итоговая сила +1\n[WhenUse] Если сумма силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели равна 6 и более, Сила монет +1\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 3\n[WhenUse] Получает 3 [SnakeStance:`Змеиной руки`]\n[WhenUse] Итоговая сила +1 против целей со [BurstPoison:`Смертным ритуалом 【Яд】`]\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [SnakePoison:`Змеиного яда`](;SnakePoisonJin)"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели ещё на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Удушающая змеиная спираль【絶巳絞殺】",
+          "desc": "[BeforeUse] При 15 и более [SnakeHeatMeursault:`Теневой поступи главы змей`] использует альтернативный третий навык <color=#014fd6>「Смертельный шквал главы змей 【伯巳絶命巳亂】」</color> вместо этого\n[WhenUse] Если есть [SnakeStance:`Змеиная рука`], Итоговая сила +<style=\"highlight\">2</style>\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели <style=\"highlight\">(До 2)</style>\n<style=\"highlight\">[WhenUse] Наносит на (Сила своего [Breath:`Дыхания`])% больше урона (До 30%)</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 3\n[WhenUse] Получает 3 [SnakeStance:`Змеиной руки`]\n[WhenUse] Итоговая сила +1 против целей со [BurstPoison:`Смертным ритуалом 【Яд】`]\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] цели на 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [SnakePoison:`Змеиного яда`](;SnakePoisonJin)"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели ещё на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 20% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обратный натиск【反蹴】",
+          "desc": "[CanDuelGuard:`Блок столкновением`]\n[StartBattle] Получает 3 [SnakeStance:`Змеиной руки`] на следующий ход\n[StartBattle] Повышает счётчик своего [Breath:`Дыхания`] на 2 (До 2 раз за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Обратный натиск【反蹴】",
+          "desc": "[CanDuelGuard:`Блок столкновением`]\n[StartBattle] Получает 3 [SnakeStance:`Змеиной руки`] на следующий ход\n[StartBattle] Повышает счётчик своего [Breath:`Дыхания`] на 2 (До 2 раз за ход)\n<style=\"highlight\">[StartBattle] Получает 4 [Breath:`Дыхания`] (До 2 раз за ход)\n[WhenUse] Сила монеты +1 при 10 и более Дыхания</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Смертельный шквал главы змей【伯巳絶命巳亂】",
+          "desc": "※ Атакует [WideAreaRampage:`Нефокусированным залпом`]\n\n[WhenUse] Если есть [SnakeStance:`Змеиная рука`], то наносит на 15% больше урона\n[WhenUse] Если сумма силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели равна 6 и более, Сила монет +1\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 3\n[WhenUse] Получает 3 [SnakeStance:`Змеиной руки`]\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] всех целей этого навыка на 1\n[EndSkill] Теряет 15 [SnakeHeatMeursault:`Теневой поступи главы змей`]\n[EndSkill] Наносит 2 [SnakePoison:`Змеиного яда`](;SnakePoisonJin) всем целям, по которым попал навык",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst:`Разрыва`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели ещё на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Смертельный шквал главы змей【伯巳絶命巳亂】",
+          "desc": "※ Атакует [WideAreaRampage:`Нефокусированным залпом`]\n\n[WhenUse] Если есть [SnakeStance:`Змеиная рука`], то наносит на <style=\"highlight\">30%</style> больше урона\n[WhenUse] Сила монет +1 <style=\"highlight\">за каждые 6</style> единиц в сумме силы своего [Breath:`Дыхания`] и [Burst:`Разрыва`] на цели <style=\"highlight\">(До 2)</style>\n<style=\"highlight\">[WhenUse] Наносит на (Сила своего [Breath:`Дыхания`])% больше урона (До 30%)</style>\n[WhenUse] Повышает счётчик своего [Breath:`Дыхания`] на 3\n[WhenUse] Получает 3 [SnakeStance:`Змеиной руки`]\n[WinDuel] Повышает счётчик [Burst:`Разрыва`] всех целей этого навыка на 1\n[EndSkill] Теряет 15 [SnakeHeatMeursault:`Теневой поступи главы змей`]\n[EndSkill] Наносит 2 [SnakePoison:`Змеиного яда`](;SnakePoisonJin) всем целям, по которым попал навык",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 2<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели ещё на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 10% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 20% от итогового урона этой монеты</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный 30% от итогового урона этой монеты</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
