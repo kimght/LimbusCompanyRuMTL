@@ -1,0 +1,307 @@
+{
+  "dataList": [
+    {
+      "id": 163501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Зарождение весны",
+          "desc": "[EndSkill] Если у цели нет [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath), то она теряет 5 <color=#80c9ff>СД</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Sinking:`Утопания`] на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Уход осени",
+          "desc": "[EndSkill] Если у цели нет [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath), то она теряет 5 <color=#80c9ff>СД</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking:`Утопания`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Кукла, мечтавшая стать человеком",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 3 единицы в сумме силы [Vibration:`Тремора`] и [Sinking:`Утопания`] на цели (До 2)\n[EndSkill] Если у цели нет [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath), то она теряет 5 <color=#80c9ff>СД</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон по <color=#80c9ff>СД</color>, равный силе [Sinking:`Утопания`] на цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Человек, мечтавший стать куклой",
+          "desc": "※ Атакует [WideAreaRampage:`Нефокусированным залпом`]\n\n[WhenUse] Итоговая сила +1 за каждые 3 единицы в сумме силы [Vibration:`Тремора`] и [Sinking:`Утопания`] на главной цели (До 2)\n[EndSkill] Все цели без [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath) теряют 10 <color=#80c9ff>СД</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [AlriuneSillageMirror:`Слабого аромата`](;AlriuneSillage)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 [AlriuneSillageMirror:`Слабого аромата`](;AlriuneSillage)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "Эта монета попадает по всем целям навыка независимо от эффекта [WideAreaRampage:`Нефокусированного залпа`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration:`Тремор`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Благоухающий лавровый венок",
+          "desc": "[nxCenterLine]\n\nНе наносит урона и не активирует эффект [Sinking:`Утопания`] при попадании\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Даёт [FlowerLaurelWreathMirror:`Лавровый венок искупления`](;FlowerLaurelWreath)</color></mark></b></u> (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает цели 20 <color=#80c9ff>СД</color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163506,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Лелея надежду вернуться в прах...",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 3 единицы в сумме силы [Vibration:`Тремора`] и [Sinking:`Утопания`] на главной цели (До 8)\n[WhenUse] Итоговая сила +5, если главная цель не имеет [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath)\n\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей, а также активировать эффект [Sinking:`Утопания`] при попадании\n\n[EndSkill] Все цели без [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath) теряют <nobr>10 <color=#80c9ff>СД</color></nobr>\n[EndSkillAll] Значение своих [AlriunePetal:`Лепестков`] сбрасывается до 0",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит [Sinking:`Утопание`] и [Vibration:`Тремор`], равные значению [AlriuneSillageMirror:`Слабого аромата`](;AlriuneSillage) на цели"
+                },
+                {
+                  "desc": ""
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163507,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "...Оно вернётся в могилу вместе со всем, что жаждет жить.",
+          "desc": "※ Не вызывает активацию Защитных навыков цели\n\n[CantDuel]\n[CantChangeTarget]\n[StartBattle] Отменяет этот навык, если цель не в состоянии Паники или [EgoErode:`Коррозии ЭГО`](:nolink)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <color=#ff6000><mark=#ff000040><b><u>дополнительный фиксированный урон, равный 120% от</u></b></mark></color> максимальных <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163508,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Когда цветы заменяют собой все желания в сердцах людей...",
+          "desc": "※ Не наносит урона по <color=#00ff9c>ОЗ</color>\n\n[nxCenterLine]\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Если у цели нет [FlowerLaurelWreathMirror:`Лаврового венка искупления`](;FlowerLaurelWreath), то она теряет 25 <color=#80c9ff>СД</color></color></mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Sinking:`Утопания`]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цветочный холм",
+          "desc": "※ Не наносит урона по <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [AlriuneSillageMirror:`Слабый аромат`](;AlriuneSillage)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [AlriuneSillageMirror:`Слабый аромат`](;AlriuneSillage)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Трещина в сердце",
+          "desc": "※ Не наносит урона по <color=#00ff9c>ОЗ</color>\n\n[WhenUse] Итоговая сила +1 за каждые 3 единицы в сумме силы всех негативных эффектов на цели (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Sinking:`Утопания`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vulnerable:`Уязвимость`] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Всепоглощающее отчаяние",
+          "desc": "※ Не наносит урона по <color=#00ff9c>ОЗ</color>\n\n[WhenUse] Итоговая сила +1 за каждые 3 единицы в сумме силы всех негативных эффектов на цели (До 3)\n[DefeatDuel] Не активирует эффект [Sinking:`Утопания`] при попадании",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Наносит урон по <color=#80c9ff>СД</color>, равный силе [Sinking:`Утопания`] на цели</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
