@@ -343,7 +343,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] цели)% больше урона (До 20%)"
+                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] на цели)% больше урона (До 20%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит (1 + Число грехов в наибольшем резонансе × 1.5) [Laceration:`Кровотечения`] (До 10; округляется вниз)"
@@ -364,7 +364,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] цели)% больше урона (До <style=\"highlight\">40%</style>)"
+                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] на цели)% больше урона (До <style=\"highlight\">40%</style>)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит (<style=\"highlight\">3</style> + Число грехов в наибольшем резонансе × <style=\"highlight\">2</style>) [Laceration:`Кровотечения`] (До <style=\"highlight\">15</style>; округляется вниз)"
@@ -385,7 +385,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] цели)% больше урона (До <style=\"highlight\">60%</style>)"
+                  "desc": "[OnSucceedAttack] Если на цели уже есть [Laceration:`Кровотечение`], то наносит ей на (Сумма силы и счётчика [Laceration:`Кровотечения`] на цели)% больше урона (До <style=\"highlight\">60%</style>)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит (<style=\"highlight\">10</style> + Число грехов в наибольшем резонансе × <style=\"highlight\">2.5</style>) [Laceration:`Кровотечения`] (До <style=\"highlight\">25</style>; округляется вниз)"
