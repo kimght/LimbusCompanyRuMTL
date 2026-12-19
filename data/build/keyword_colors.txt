@@ -1666,3 +1666,10 @@ SamjaeGeombeop ¤ #f8c200
 SipOfAlcoholAlly ¤ #f8c200
 Paju ¤ #e30000
 Hoegwangbanjo ¤ #a16a3b
+DrunkTeaching ¤ #f8c200
+DrunkTeacher ¤ #f8c200
+DrunkAwakeningHard ¤ #f8c200
+DrunkIntoxication ¤ #f8c200
+DrunkEmpty ¤ #f8c200
+DrunkShieldTurn ¤ #a16a3b
+VulnerableShieldChun ¤ #e30000
