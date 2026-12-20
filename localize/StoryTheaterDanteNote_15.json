@@ -1,0 +1,20 @@
+{
+  "dataList": [
+    {
+      "id": "LeNoir",
+      "content": "Ле Нуар"
+    },
+    {
+      "id": "LeRouge",
+      "content": "Ле Руж"
+    },
+    {
+      "id": "LeKhaki",
+      "content": "Ле Хаки"
+    },
+    {
+      "id": "LeNeant",
+      "content": "Ле Неан"
+    }
+  ]
+}

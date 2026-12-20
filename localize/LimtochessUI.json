@@ -4402,7 +4402,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401005013",
-      "content": "За один забег пройти Битву с боссом 5-ой Схемы, перетасовав Идентичности 5 раз или более"
+      "content": "За один забег пройти Битву с боссом 5-ой Схемы, перетасовав Наборы 5 раз или более"
     },
     {
       "id": "mission_ui_condition_tags_401005014",
@@ -4649,22 +4649,6 @@
       "content": "Связь {0} (Макс.)"
     },
     {
-      "id": "limtochess_egogrowth_slot_cost",
-      "content": "Нужно Унив. крупиц ЭГО: {0}"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "Нужно Унив. крупиц ЭГО: {0} (не хватает)"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_max",
-      "content": "Уже достигнут максимальный Уровень связи."
-    },
-    {
-      "id": "limtochess_egogrowth_notice_short",
-      "content": "Недостаточно Универсальных крупиц ЭГО."
-    },
-    {
       "id": "limtochess_egogrowth_confirm",
       "content": "Повысить Связь"
     },
@@ -4805,10 +4789,6 @@
       "content": "+"
     },
     {
-      "id": "limtochess_egogrowth_desc_stored",
-      "content": "Выберите экипированное или находящееся в запасе ЭГО и используйте Универсальные крупицы ЭГО, чтобы повысить его Уровень связи. При найме соответствующего Грешника ЭГО будет экипировано уже с повышенным уровнем.\nПовышенный уровень действует только в течение текущего забега в Схемакрафте."
-    },
-    {
       "id": "limtochess_egogrowth_slot_stored",
       "content": "{0} · В запасе"
     },
@@ -4850,7 +4830,7 @@
     },
     {
       "id": "limtochess_confirm_ego_swap_choice_desc",
-      "content": "Заменить ЭГО ({0})?\n · Замена: {1} «{2}», превратить «{3}» в {4} Универсальных крупиц ЭГО\n · Получить "
+      "content": "Заменить ЭГО ({0})?\n · Замена: {1} «{2}», превратить «{3}» в {4} Универсальных крупиц ЭГО\n · Получить: {1} «{3}», превратить «{2}» в {4} Универсальных крупиц ЭГО"
     },
     {
       "id": "limtochess_ink_start_reroll_cost",
@@ -4909,18 +4889,6 @@
       "content": "Забрать все"
     },
     {
-      "id": "limtochess_egogrowth_desc_sinner",
-      "content": "Выберите Грешника для повышения Связи ЭГО."
-    },
-    {
-      "id": "limtochess_egogrowth_back",
-      "content": "К выбору Грешника"
-    },
-    {
-      "id": "limtochess_egogrowth_sinner_head",
-      "content": "Связь ЭГО ({0})"
-    },
-    {
       "id": "limtochess_egogrowth_cancel",
       "content": "Отмена"
     },
@@ -4929,12 +4897,24 @@
       "content": "Подтвердить"
     },
     {
-      "id": "limtochess_egogrowth_current_deck",
-      "content": "Обзор текущей команды"
-    },
-    {
       "id": "limtochess_sideview_focus_badge",
       "content": "В фокусе: {0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "Универсальные крупицы ЭГО" 
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "Недостаточно универсальных крупиц ЭГО." 
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": " Все ЭГО уже на максимальном уровне Связи."
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "{0} связь ЭГО: уровень связи {1} → {2} уровня"
     }
   ]
 }
