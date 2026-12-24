@@ -2107,6 +2107,46 @@
     {
       "id": "unitinfo_synergy_member_ego_required_level",
       "content": "{0} - Уровень связи {1}"
+    },
+    {
+      "id": "buy_skin",
+      "content": "Купить Фасад"
+    },
+    {
+      "id": "mainui_lobby_illust_skin_empty",
+      "content": "Не имеется Фасадов."
+    },
+    {
+      "id": "xmas26_attendance_makeup_title",
+      "content": "Закрашивание пропусков"
+    },
+    {
+      "id": "xmas26_attendance_makeup_desc",
+      "content": "Вы можете купить разблокированную награду за <color=#E5452F>{0} Платного Безумства</color> (Награды разблокируются в 06:00 (KST) каждый день)."
+    },
+    {
+      "id": "xmas26_attendance_makeup_consume",
+      "content": "(Стоимость: {0} Платного Безумства)"
+    },
+    {
+      "id": "xmas26_attendance_title",
+      "content": "[font=bebas]<cspace=-1px><size=86%>Отметки о посещаемости на Рождество</size></cspace>"
+    },
+    {
+      "id": "xmas26_attendance_desc",
+      "content": "• Собирайте отметки о посещении во время ивента для получения наград.\n• Отметки разблокируются ежедневно в 6:00 (KST).\n• Вы можете потратить 130 Платного Безумства, чтобы получить пропущенные."
+    },
+    {
+      "id": "xmas26_vending_skin_package_desc",
+      "content": "You can obtain the following items from this 2026 Christmas Event commemorative pack.\n\n· Façade: Vigil of the Nativity: Loading Sledfuls of Gifts for Our Neighbors of the Outskirts\n· User Banner: 2026 Christmas Event Banner\n· Ticket Deco: 2026 Christmas Event\n\nObtaining a duplicate of a User Banner or a Ticket Deco you already have will yield 25 Thread Crates each instead."
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_title",
+      "content": "Награда за дубликат"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_desc",
+      "content": "Если вы уже получили этот предмет, то его дубликат будет заменён на следующее:"
     }
   ]
 }
