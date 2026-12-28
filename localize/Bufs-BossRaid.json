@@ -260,14 +260,14 @@
       "name": "Верность учению",
       "desc": "Максимальное значение: 4\n· Уровень атаки +(Значение этого эффекта × 2) (До 8)\n· Наносит на (Значение этого эффекта × 10) больше урона (До 40%)\n· При повышении значения этого эффекта своя <color=#80c9ff>СД</color> повышается на 10",
       "summary": "",
-      "flavor": "Well done."
+      "flavor": "Прекрасно."
     },
     {
       "id": "DrunkTeacher",
       "name": "Наставник своих учеников",
       "desc": "· Все Грешники получают [DrunkTeaching:`Верность учению`]",
       "summary": "",
-      "flavor": "Had our paths crossed but a little sooner... No. Perhaps only here, at this moment, could I have known such savor in a swig of wine."
+      "flavor": "Пересекись наши пути немного раньше... Нет. Возможно, только здесь, в этот момент, я мог бы познать такой вкус в глотке вина."
     },
     {
       "id": "DrunkAwakeningHard",
@@ -292,7 +292,7 @@
       "name": "Защитный ореол【護雲】",
       "desc": "Максимальное значение: 3\n· Использует Защитный навык <color=#9808de>「Опьянённое размышление 【醉靠】」</color> после {0} ходов",
       "summary": "",
-      "flavor": "Picture yourself clad in a mantle of wind—one that wards you from harm. That wind is the culmination of all you have lived through and attained in your pursuit of the art of battle. Such is the wind that shall be your shield."
+      "flavor": "Представьте себя облачённым в плащ из ветра, того который защитит вас от вреда. Этот ветер — кульминация всего, что вы пережили и достигли в своём стремлении к искусству битвы. Именно такой ветер станет вашим щитом."
     },
     {
       "id": "VulnerableShieldChun",
