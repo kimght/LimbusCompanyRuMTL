@@ -241,6 +241,110 @@
       "name": "Затхлая сырость",
       "desc": "Получает на 30% меньше урона от [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`] и [Burst:`Разрыва`]. Теряет на 30% меньше <color=#80c9ff>СД</color> от [Sinking:`Утопания`]. Поднятие Границы Выносливости от [VibrationExplosion:`Провокации Тремора`] снижено на 50%.\n\nИмеет [PanicChangeLock:`Неизменный тип Паники`]. Если в Панике к концу хода, то выходит из неё и сбрасывает <color=#80c9ff>СД</color> до 0.",
       "flavor": "Эпохи Аквариума больше нет, но это тело всё ещё хранит слабый след вод тех дней — влагу, которая ещё не обратилась в нить."
+    },
+    {
+      "id": 164101,
+      "name": "Продолжающаяся битва",
+      "desc": "Входит в битву с 45 <color=#80c9ff>СД</color>."
+    },
+    {
+      "id": 164102,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p2.json','148801','name')]",
+      "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p2.json','148801','desc')]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p2.json','148801','flavor')]"
+    },
+    {
+      "id": 164610,
+      "name": "Внушительные габариты",
+      "desc": "Получает на (Текущее значение [UnresolvedFeelings] × 2)% меньше урона. (До 60%)"
+    },
+    {
+      "id": 164302,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151702','name')]",
+      "desc": "Все Грешники получают [BuffetScruple:`Пережитое с Буфи`]. (Включая тех, что в запасе)\n\nПри использовании навыка: <color=#ff6000><mark=#ff000040><b><u>теряет 10 <color=#80c9ff>СД</color>, если</u></b></mark></color> являющийся целью Грешник ещё имеет [BuffetScruple].",
+      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151702','summary')]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151702','flavor')]"
+    },
+    {
+      "id": 164303,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151703','name')]",
+      "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151703','name')]\n\nПолучает на 70% меньше урона; это сопротивление снижается на 8% за каждое имеющееся [BuffetDream:`Воспоминание Буфи`].",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151703','flavor')]"
+    },
+    {
+      "id": 164305,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151705','name')]",
+      "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151705','desc')]",
+      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151705','summary')]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','151705','flavor')]"
+    },
+    {
+      "id": 164701,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148501','name')]",
+      "desc": "Получает на 50% меньше урона от [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`], [Burst:`Разрыва`], и [Sinking:`Утопания`].\n\nИмеет [PanicChangeLock:`Неизменный тип паники`].\nЕсли в Панике к концу хода, то восстанавливается от неё и сбрасывает <color=#80c9ff>СД</color> до 30.\n\nВходит в битву с 30 <color=#80c9ff>СД</color> и [UnstableConnection:`Зыбким богоявлением`].\n\nИспользует мощный навык в третьем ходе.\n- Во время этого хода получает <color=#ff6000><mark=#ff000040><b><u>[ParryingResultDown:`Понижение силы в столкновении`] при получении урона</u></b></mark></color> от Грешников. (Единожды за ход на Грешника)\n\nКогда <color=#00ff9c>ОЗ</color> <b>Надзирателя</b> падают до 1, бой переходит в следующую фазу.",
+      "summary": "Получает меньше урона от [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`], [Burst:`Разрыва`] и [Sinking:`Утопания`]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148501','flavor')]"
+    },
+    {
+      "id": 164702,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148502','name')]",
+      "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148502','desc')]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148502','flavor')]"
+    },
+    {
+      "id": 164704,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148704','name')]",
+      "desc": "Входит в битву с 3 единицами силы [ChargeNoir:`Презервации`].\n\nПолучает 1 силу [ChargeNoir:`Презервации`] каждый раз, когда тратит 10-ую единицу счётчика [ChargeNoir:`Презервации`].\n\nНачало хода: если счётчик своей [ChargeNoir:`Презервации`] ниже 10, то повышает её счётчик 5.\n\nНе теряет счётчик [ChargeNoir:`Презервации`] в конце хода.",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148704','flavor')]"
+    },
+    {
+      "id": 164711,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148511','name')]",
+      "desc": "Начало хода: двое случайных Грешников получают [GoldenHideWarderFirstPhase:`Гулкий пульс`] и [GoldenFabricWarderFirstPhase:`Безмолвие`] по отдельности.",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148511','flavor')]"
+    },
+    {
+      "id": 164804,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148604','flavor')]",
+      "desc": "Получает 1 силу [ChargeNoir:`Презервации`] каждый раз, когда тратит 10-ую единицу счётчика [ChargeNoir:`Презервации`].\n\nНачало хода после перехода в следующую фазу: если сила своей [ChargeNoir:`Презервации`] ниже 5, то поднимает её до 5 и получает по 1 [Vulnerable:`Уязвимости`] до конца текущей фазы за каждую полученную таким образом единицу силы [ChargeNoir:`Презервации`].\n\nНачало хода: если счётчик своей [ChargeNoir:`Презервации`] ниже 10, то повышает её счётчик 5.\n\nНе теряет счётчик [ChargeNoir:`Презервации`] в конце хода.\n\nМаксимальный счётчик [ChargeNoir:`Презервации`] увеличивается на 5.\n- Если сила [ChargeNoir:`Презервации`] равна 10 и более, то он увеличивается на 10 вместо 5.",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148604','flavor')]"
+    },
+    {
+      "id": 164904,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148704','name')]",
+      "desc": "Получает 1 силу [ChargeNoir:`Презервации`] каждый раз, когда тратит 10-ую единицу счётчика [ChargeNoir:`Презервации`].\n\nНачало хода после перехода в следующую фазу: если сила своей [ChargeNoir:`Презервации`] ниже 10, то поднимает её до 10 и получает по 1 [Vulnerable:`Уязвимости`] до конца текущей фазы за каждую полученную таким образом единицу силы [ChargeNoir:`Презервации`].\n\nНачало хода: если счётчик своей [ChargeNoir:`Презервации`] ниже 10, то повышает её счётчик 5.\n\nНе теряет счётчик [ChargeNoir:`Презервации`] в конце хода.\n\nМаксимальный счётчик [ChargeNoir:`Презервации`] увеличивается на 10.",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148704','flavor')]"
+    },
+    {
+      "id": 164801,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148601','name')]",
+      "desc": "Получает на 50% меньше урона от [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`], [Burst:`Разрыва`], и [Sinking:`Утопания`].\n\nНачало первого хода второй фазы:\n- Восстанавливает <color=#80c9ff>СД</color> до 45;\n- Сохраняет силу и счётчик [ChargeNoir:`Презервации`] с первой фазы;\n- Получает [EncompassingVoiceSecondPhase:`Голос обсидианового бога`] и 3 [LeaderVoiceSecondPhase:`Надзирателя сизифова наказания`].\n\n\nИмеет [PanicChangeLock:`Неизменный тип паники`].\nЕсли в Панике к концу хода, то восстанавливается от неё и сбрасывает <color=#80c9ff>СД</color> до 30.",
+      "summary": "Получает меньше урона от [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`], [Burst:`Разрыва`] и [Sinking:`Утопания`]"
+    },
+    {
+      "id": 164802,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148602','name')]",
+      "desc": "Начало хода: если в конце предыдущего хода значение [EncompassingVoiceSecondPhase:`Голоса обсидианового бога`] достигло 100 и он преобразовался в [SpreadingVoiceSecondPhase:`Божественность обсидианового бога`], то <color=#ff6000><mark=#ff000040><b><u>меняет поведение во время этого хода и экипирует мощный навык</u></b></mark></color> <color=#fed133>「Суждение... Приговор... Осуждение!」</color>.\n- Повышает свою Минимальную и Максимальную Скорость на 20 при этом;\n- Если проигрывает в столкновении этим навыком, то меняет поведение в следующем ходе и экипирует навык <color=#a5fe06>「Исполнение приговора」</color>, связанный с [GoldenHideWarderSecondPhase:`Гулким пульсом`](;GoldenHideWarderFirstPhase).\n\nКаждый раз, когда [SpreadingVoiceSecondPhase:`Божественность обсидианового бога`] и [EncompassingVoiceSecondPhase:`Голос обсидианового бога`] <color=#ff6000><mark=#ff000040><b><u>преобразуются между собой</u></b></mark></color>: восстанавливает 45 <color=#80c9ff>СД</color> и получает 1 [LeaderVoiceSecondPhase:`Надзирателя сизифова наказания`].",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148602','flavor')]"
+    },
+    {
+      "id": 164901,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148701','name')]",
+      "desc": "Начало первого хода третьей фазы:\n- Восстанавливает <color=#80c9ff>СД</color> до 45;\n- Сохраняет силу и счётчик [ChargeNoir:`Презервации`] со второй фазы;\n- Получает 100 [SpreadingVoiceThirdPhase:`Божественности обсидианового бога`](;SpreadingVoiceSecondPhase) и 3 [LeaderVoiceThirdPhase:`Капеллана сизифова наказания`].\n\n\nДля [Combustion:`Огня`], [Laceration:`Кровотечения`], [Vibration:`Тремора`], [Burst:`Разрыва`] и [Sinking:`Утопания`] на себе:\n- <color=#ff6000><mark=#ff000040><b><u>Максимальная сила: 50</u></b></mark></color>;\n- <color=#ff6000><mark=#ff000040><b><u>Максимальный счётчик: 15</u></b></mark></color>;\n- Получает на 75% меньше урона от них.\n\n<color=#ff6000><mark=#ff000040><b><u>После 10 и более комбо</u></b></mark></color> в столкновении с одним и тем же Грешником получает Силу в столкновении, равную числу комбо.\n\nИмеет [PanicChangeLock:`Неизменный тип паники`]. <color=#80c9ff>СД</color> <b>Капеллана</b> <color=#ff6000><mark=#ff000040><b><u>не падает ниже 0.</u></b></mark></color>",
+      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148701','summary')]"
+    },
+    {
+      "id": 164902,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','name')]",
+      "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','desc')]",
+      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','summary')]",
+      "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','flavor')]"
+    },
+    {
+      "id": 165002,
+      "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','152002','name')]",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> <b>Свечи воздаяния</b> увеличиваются на 1% от максимальных ОЗ <b>Надзирателя</b>.\n\n[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','152002','desc')]",
+      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','152002','summary')]"
     }
   ]
 }
