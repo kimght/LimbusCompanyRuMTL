@@ -337,7 +337,6 @@
       "id": 164902,
       "name": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','name')]",
       "desc": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','desc')]",
-      "summary": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','summary')]",
       "flavor": "[@Reference:DataListDirect('Passives_Abnormality-a1c10p3.json','148702','flavor')]"
     },
     {
