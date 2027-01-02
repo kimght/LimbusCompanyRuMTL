@@ -3105,6 +3105,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Плетение узора",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WhenUse] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6 (До 2 раз за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration:`Тремор`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly:`Окрашенную нить`](;ThreadDye)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Тратит 4 своих [Agility:`Спешки`], чтобы вновь подкинуть эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Плетение узора",
+          "desc": "<style=\"highlight\">Если быстрее цели, то Сила в столкновении повышается на (Разница в Скорости / 2) (До 3; округляется вниз)</style>\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WhenUse] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6 (До 2 раз за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <style=\"highlight\">2</style> [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly:`Окрашенную нить`](;ThreadDye)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Тратит 4 своих [Agility:`Спешки`], чтобы вновь подкинуть эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Плетение узора",
+          "desc": "Если быстрее цели, то Сила в столкновении повышается <style=\"highlight\">на разницу в Скорости</style> (До 3)\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, то получает +1 к Итоговой силе и наносит на 20% больше урона</style>\n[WhenUse] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 6 (До 2 раз за ход)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly:`Окрашенную нить`](;ThreadDye)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Тратит 4 своих [Agility:`Спешки`], чтобы вновь подкинуть эту монету 1 раз"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цепной и закрытый стежок",
+          "desc": "[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WinDuel] Получает 1 [Agility:`Спешку`] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если есть 2 и более [Agility:`Спешки`], то [VibrationExplosion:`Провоцирует Тремор`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Цепной и закрытый стежок",
+          "desc": "<style=\"highlight\">Если своя Скорость выше Скорости цели на 2 и более, Сила монет +1</style>\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n[WinDuel] Получает 1 [Agility:`Спешку`] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] цели на 1</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если есть 2 и более [Agility:`Спешки`], то [VibrationExplosion:`Провоцирует Тремор`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Цепной и закрытый стежок",
+          "desc": "Если своя Скорость выше Скорости цели на 2 и более, Сила монет +1\n[WhenUse] Тратит 3 единицы счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Итоговой силе\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, то получает +1 к Силе монет и наносит на 40% больше урона</style>\n[WinDuel] Получает 1 [Agility:`Спешку`] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] цели на <style=\"highlight\">2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если есть 2 и более [Agility:`Спешки`], то [VibrationExplosion:`Провоцирует Тремор`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Двухигольный плоский шов с нижним застилом и радужным оверлоком",
+          "desc": "※ Атакует [WideAreaRampage:`Нефокусированным залпом`]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly:`Среднего глянца`](;SpreadingDye) (Единожды за ход)\n[WhenUse] Тратит 5 единиц счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Силе монет\n[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 2 и более, то получает +1 к Силе монет и наносит на 10% больше урона\n[WhenUse] Получает 1 [Agility:`Спешку`] на следующий ход (Единожды за ход)\n[WhenUse] Если имеется 12 и более [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`], то этот навык получает следующие эффекты (Единожды за ход):\n- Наносит на (Излишнее Количество целей по сравнению с фактическим × 30)% больше урона (В фокусированных битвах считаются Части)\n- Итоговая сила +1\n- Все монеты становятся [SuperCoin:`Вечными`]\n- Последняя монета получает +4 к Итоговой силе и попадает по всем целям независимо от эффекта [WideAreaRampage:`Нефокусированного залпа`]\n- [EndSkill] Теряет 12 [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если есть 2 и более [Agility:`Спешки`], то [VibrationExplosion:`Провоцирует Тремор`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Двухигольный плоский шов с нижним застилом и радужным оверлоком",
+          "desc": "※ Атакует [WideAreaRampage:`Нефокусированным залпом`]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly:`Среднего глянца`](;SpreadingDye) (Единожды за ход)\n[WhenUse] Тратит 5 единиц счётчика своей [ChargeNoirAlly:`Презервации`](;ChargeNoir), чтобы получить +1 к Силе монет\n[WhenUse] Сила монет +1 <style=\"highlight\">(До 2)</style> и на 10% больше урона <style=\"highlight\">(До 20%)</style> <style=\"highlight\">за каждые 2 единицы силы</style> своей [ChargeNoirAlly:`Презервации`](;ChargeNoir)\n[WhenUse] Получает 1 [Agility:`Спешку`] на следующий ход (Единожды за ход)\n[WhenUse] Если имеется 12 и более [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`], то этот навык получает следующие эффекты (Единожды за ход):\n- Наносит на (Излишнее Количество целей по сравнению с фактическим × 30)% больше урона (В фокусированных битвах считаются Части)\n- Итоговая сила +1\n- Все монеты становятся [SuperCoin:`Вечными`]\n- Последняя монета получает +4 к Итоговой силе и попадает по всем целям независимо от эффекта [WideAreaRampage:`Нефокусированного залпа`]\n- [EndSkill] Теряет 12 [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">2</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если есть 2 и более [Agility:`Спешки`], то [VibrationExplosion:`Провоцирует Тремор`] цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Набор оборотов",
+          "desc": "[DuelCounter]\n[StartBattle] Получает 3 [SpreadingDyeAlly:`Среднего глянца`](;SpreadingDye) (Единожды за ход)\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на (Единожды за ход)\n[StartBattle] Получает 1 [Agility:`Спешку`] на следующий ход (Единожды за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 2"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Набор оборотов",
+          "desc": "[DuelCounter]\n<style=\"highlight\">Если своя Скорость выше Скорости цели на 2 и более, Сила монет +1</style>\n[StartBattle] Получает 3 [SpreadingDyeAlly:`Среднего глянца`](;SpreadingDye) (Единожды за ход)\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на (Единожды за ход)\n[StartBattle] Получает 1 [Agility:`Спешку`] на следующий ход (Единожды за ход)\n<style=\"highlight\">[BeforeUse] Если имеется 12 и более [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`], то использует свой третий навык <color=#fed133>「Двухигольный плоский шов с нижним застилом и радужным оверлоком」</color> вместо этого (Единожды за ход)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 2"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Набор оборотов",
+          "desc": "[DuelCounter]\nЕсли своя Скорость выше Скорости цели на 2 и более, Сила монет +1\n[StartBattle] Получает 3 [SpreadingDyeAlly:`Среднего глянца`](;SpreadingDye) (Единожды за ход)\n[StartBattle] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на (Единожды за ход)\n[StartBattle] Получает 1 [Agility:`Спешку`] на следующий ход (Единожды за ход)\n[BeforeUse] Если имеется 12 и более [CompressedCylinderIgnition:`Ускорения регулятора количества стежков`], то использует свой третий навык <color=#fed133>「Двухигольный плоский шов с нижним застилом и радужным оверлоком」</color> вместо этого (Единожды за ход)\n<style=\"highlight\">[WhenUse] Если сила своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) равна 3 и более, Сила монет +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей [ChargeNoirAlly:`Презервации`](;ChargeNoir) на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

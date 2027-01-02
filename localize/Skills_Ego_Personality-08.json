@@ -1132,10 +1132,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход</style>"
@@ -1145,7 +1145,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
                   "desc": "[OnStartCoin] Если уже есть [YesdragonHarpoon:`Клин для похорон цветов - Весна`], то Итоговая сила этой монеты повышается на 3"
@@ -1154,7 +1154,7 @@
                   "desc": "[OnStartCoin] Тратит 10% своих <color=#00ff9c>ОЗ</color>, чтобы нанести на 30% больше урона (Этот эффект не может Оглушить или убить Измаил)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 5 [YesdragonBlood:`Осквернённых кровавых слёз`]</style>"
@@ -1172,20 +1172,20 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
                   "desc": "<style=\"highlight\">На 50% больше урона при Критическом попадании</style>"
@@ -1197,7 +1197,7 @@
                   "desc": "[OnStartCoin] Тратит 10% своих <color=#00ff9c>ОЗ</color>, чтобы нанести на <style=\"highlight\">50%</style> больше урона (Этот эффект не может Оглушить или убить Измаил)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 5 [YesdragonBlood:`Осквернённых кровавых слёз`]"
@@ -1264,30 +1264,30 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
                   "desc": "Итоговая сила этой монеты +5"
@@ -1296,7 +1296,7 @@
                   "desc": "[OnStartCoin] Тратит 51% своих <color=#00ff9c>ОЗ</color> (Включая <color=#366ffb>OЗ Щита</color>; этот эффект не может Оглушить или убить Измаил) и наносит дополнительный урон <color=#a5fe06>Чревоугодием</color>, равный (Сумма потраченных <color=#00ff9c>ОЗ</color> и <color=#366ffb>OЗ Щита</color> / 10)% от итогового урона этой монеты (До 20%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Получает 1 [AttackUp:`Повышение уровня атаки`] на следующий ход (Единожды за ход)</style>"
@@ -1317,30 +1317,30 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [ShamrockTakeDamageUp:`Уязвимость к Чревоугодию`] и 1 [AttackDmgDown:`Понижение урона`] на следующий ход"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
                   "desc": "Итоговая сила этой монеты +5"
@@ -1352,10 +1352,10 @@
                   "desc": "[OnStartCoin] Тратит 51% своих <color=#00ff9c>ОЗ</color> (Включая <color=#366ffb>OЗ Щита</color>; этот эффект не может Оглушить или убить Измаил) и наносит дополнительный урон <color=#a5fe06>Чревоугодием</color>, равный (Сумма потраченных <color=#00ff9c>ОЗ</color> и <color=#366ffb>OЗ Щита</color> / 10)% от итогового урона этой монеты (До 20%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 3"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 1 [AttackUp:`Повышение уровня атаки`] на следующий ход (Единожды за ход)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 1 [AttackUp:`Повышение уровня атаки`] на следующий ход (Единожды за ход)"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 5 [YesdragonBlood:`Осквернённых кровавых слёз`]"

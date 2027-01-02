@@ -9,7 +9,7 @@
     {
       "id": "VibrationNesting",
       "name": "Тремор — Суперпозиция",
-      "desc": "<line-height=134%><size=90%><b>Является [PersonalityVibration:`Особым* Тремором`](:nolink)</b></size>\n<line-height=100%>· Сочетает в себе эффекты [PersonalityVibration:`Особых видов Тремора`], которые были на цели до [FusionVibration:`Наложением амплитуды`] и нанеслись вместе с ней",
+      "desc": "<line-height=134%><size=90%><b>Является [PersonalityVibration:`Особым* Тремором`](:nolink)</b></size>\n<line-height=100%>· Образуется при [FusionVibration:`Наложении амплитуды`]\n· Сочетает в себе эффекты [PersonalityVibration:`Особых видов Тремора`], которые были на цели до [FusionVibration:`Наложением амплитуды`] и нанеслись вместе с ней",
       "summary": "",
       "undefined": "-"
     },

@@ -1503,7 +1503,6 @@ HeavyBlackYarn ¤ #f8c200
 HideBlackYarn ¤ #a16a3b
 AngryBlackYarn ¤ #f8c200
 NoirNail ¤ #e30000
-RouteBOneLeg ¤ #f8c200
 SapsareeGold ¤ #f8c200
 GoldenManager ¤ #f8c200
 SisyphusSapphire ¤ #f8c200
@@ -1673,3 +1672,16 @@ DrunkIntoxication ¤ #f8c200
 DrunkEmpty ¤ #f8c200
 DrunkShieldTurn ¤ #a16a3b
 VulnerableShieldChun ¤ #e30000
+SpreadingDyeAlly ¤ #f8c200
+ThreadDyeAlly ¤ #e30000
+CompressedCylinderIgnition ¤ #f8c200
+OvertimePayDonQuixote ¤ #a16a3b
+ChristmasGiftBox ¤ #f8c200
+ChristmasCryingChild ¤ #a16a3b
+SynergyActivationConditions_OvertimeReindeer ¤ #a16a3b
+BuffetSwordMirror ¤ #e30000
+BirdFree ¤ #f8c200
+ReliefSenseMirror ¤ #f8c200
+UnresolvedFeelingsMirror ¤ #f8c200
+WarinessMirror ¤ #e30000
+RestrictDeniedExtreme ¤ #e30000

@@ -3621,7 +3621,7 @@
                   "desc": "<style=\"highlight\">[OnStartCoin] Наносит на (Сила × счётчик своего [Breath:`Дыхания`])% больше урона (До 10%)</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 }
               ]
             }
@@ -3645,7 +3645,7 @@
                   "desc": "[OnStartCoin] Наносит на (Сила × счётчик своего [Breath:`Дыхания`])% больше урона (До <style=\"highlight\">20%</style>)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 }
               ]
             }
@@ -3733,7 +3733,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 }
               ]
             },

@@ -2732,14 +2732,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит 1 [SnakePoison:`Змеиный яд`](;SnakePoisonJin)</style>"
@@ -2759,14 +2759,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Наносит 1 [SnakePoison:`Змеиный яд`](;SnakePoisonJin)"
@@ -2814,7 +2814,7 @@
                   "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -2831,21 +2831,21 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] При 30 и более [Breath:`Дыхания`] тратит 10 единиц его силы, чтобы вновь подкинуть эту монету 1 раз</style>"
@@ -2854,7 +2854,7 @@
                   "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -2871,14 +2871,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:`Разрыва`]"
                 },
                 {
                   "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Наносит 1 [DefenseDown:`Понижение уровня защиты`] на следующий ход</style>"
@@ -2888,7 +2888,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 },
                 {
                   "desc": "[OnSucceedAttack] При 30 и более [Breath:`Дыхания`] тратит 10 единиц его силы, чтобы вновь подкинуть эту монету 1 раз"
@@ -2897,7 +2897,7 @@
                   "desc": "[OnSucceedAttack] Накладывает [BurstPoison:`Смертный ритуал 【Яд】`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 1 [SnakeStance:`Змеиную руку`]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -2972,17 +2972,17 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 }
               ]
             },
@@ -3002,7 +3002,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Burst:`Разрыв`]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -3047,7 +3047,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin:`Вечная монета`]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin:`Вечная монета`]"
                 }
               ]
             }
@@ -3138,30 +3138,30 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Получает 2 [Breath:`Дыхания`]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 2"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 4 [Burst:`Разрыва`]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst:`Разрыва`]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -3180,10 +3180,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"
@@ -3196,10 +3196,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                  "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Burst:`Разрыва`] на 1"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Понижает [BurstPoison:`Смертный ритуал 【Яд】`] цели на 1"

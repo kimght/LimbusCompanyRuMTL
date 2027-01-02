@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": "abnormality_guide_book_title",
+      "content": "Журналы наблюдений"
+    },
+    {
+      "id": "abnormality_guide_book_sort_serial_number",
+      "content": "Код классификации"
+    },
+    {
+      "id": "abnormality_guide_book_sort_grade",
+      "content": "Уровень риска"
+    },
+    {
+      "id": "abnormality_guide_book_filter_grade",
+      "content": "Уровень риска"
+    },
+    {
+      "id": "abnormality_guide_book_list_empty",
+      "content": "Результаты не найдены."
+    }
+  ]
+}

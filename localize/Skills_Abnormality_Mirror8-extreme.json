@@ -302,6 +302,401 @@
           ]
         }
       ]
+    },
+    {
+      "id": 164101,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148801','$.levelList')"
+      }
+    },
+    {
+      "id": 164102,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148802','$.levelList')"
+      }
+    },
+    {
+      "id": 164103,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148803','$.levelList')"
+      }
+    },
+    {
+      "id": 164104,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148804','$.levelList')"
+      }
+    },
+    {
+      "id": 164105,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148805','$.levelList')"
+      }
+    },
+    {
+      "id": 164106,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148806','$.levelList')"
+      }
+    },
+    {
+      "id": 164107,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','148807','$.levelList')"
+      }
+    },
+    {
+      "id": 164201,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','149101','$.levelList')"
+      }
+    },
+    {
+      "id": 164202,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','149102','$.levelList')"
+      }
+    },
+    {
+      "id": 164203,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','149103','$.levelList')"
+      }
+    },
+    {
+      "id": 164607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p1.json','148107','$.levelList[0].name')]",
+          "desc": "[nxCenterLine]\n\n[StartBattle] Получает <color=#366ffb>OЗ Щита</color> в размере 20% от своих максимальных <color=#00ff9c>ОЗ</color>\n- [BeforeAttack] Вновь подкидывает последнюю монету (Количество оставшихся <color=#366ffb>OЗ Щита</color> / Половина количества <color=#366ffb>OЗ Щита</color>, полученного от этого навыка) раз (До 2 раз; округляется вниз; в оставшихся <color=#366ffb>OЗ Щита</color> учитываются также и те, что были получены от эффектов принятых в текущей экспедиции [MD6LimitBaseN:`Совершенных испытаний`](:nolink))\n\n[WhenUse] Итоговая сила +1 и Сила монет +1 за каждые 6 единиц в сумме силы [Vibration:`Тремора`] и [Sinking:`Утопания`] на главной цели (До 4 каждой)\n[DefeatDuel] Наносит на 75% меньше урона и не может Оглушить цель, а также активировать эффект [Sinking:`Утопания`] при попадании",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p1.json','148107','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164608,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p1.json','148108','$.levelList')"
+      }
+    },
+    {
+      "id": 164609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p1.json','148109','$.levelList[0].name')]",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n\n[nxCenterLine]\n\n[StartBattle] Получает <color=#366ffb>OЗ Щита</color> в размере 30% от своих максимальных <color=#00ff9c>ОЗ</color>\n- [BeforeAttack] Вновь подкидывает последнюю монету (Количество оставшихся <color=#366ffb>OЗ Щита</color> / 25% количества <color=#366ffb>OЗ Щита</color>, полученного от этого навыка) раз (До 3 раз; округляется вниз; в оставшихся <color=#366ffb>OЗ Щита</color> учитываются также и те, что были получены от эффектов принятых в текущей экспедиции [MD6LimitBaseN:`Совершенных испытаний`](:nolink))\n\n[WhenUse]\n- Итоговая сила +1 и Сила монет +1 за каждые 6 единиц в сумме силы [Vibration:`Тремора`] и [Sinking:`Утопания `] на главной цели (До 4 каждой)\n- Сила в столкновении +1 за каждые 2 [Wariness:`Сдержанной осторожности`] на главной цели (До 5)\n- Наносит на (Значение [Wariness:`Сдержанной осторожности`] на цели × 10)% больше урона (До 100%; для каждой цели отдельно)\n[DefeatDuel] Наносит на 75% меньше урона и не может Оглушить целей, а также активировать эффект [Sinking:`Утопания`] при попадании",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p1.json','148109','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164306,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151706','$.levelList')"
+      }
+    },
+    {
+      "id": 164308,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151708','$.levelList')"
+      }
+    },
+    {
+      "id": 164309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151709','$.levelList[0].name')]",
+          "desc": "※ Не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\n<color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет [BuffetScruple:`Пережитое с Буфи`]</u></b></mark></color>, Сила монет -3\n[WhenUse] Если количество [BuffetDream:`Воспоминаний Буфи`] ниже 5, то все монеты этого навыка становятся [SuperCoin:`Вечными`]\n[WhenUse] Итоговая сила +2 за каждые 6 [Laceration:`Кровотечения`] на главной цели (До 6)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Получает 1 [BuffetDream:`Воспоминания Буфи`]</u></b></mark></color>",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151709','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151710','$.levelList[0].name')]",
+          "desc": "[DuelCounter]\n[WhenUse] Сила монет +1 за каждые 4 [Laceration:`Кровотечения`] на атакующем (До 2)\n[WhenUse] Количество целей +1 <color=#ff6000><mark=#ff000040><b><u>за каждые 5</u></b></mark></color> <nobr>[BoneNail:`Отвращённого`]</nobr> на всех противниках в сумме (До 4 дополнительных целей)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "@References": {
+                "coindescs": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151710','$.levelList[0].coinlist[0].coindescs')"
+              }
+            },
+            {
+              "@References": {
+                "coindescs": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151710','$.levelList[0].coinlist[1].coindescs')"
+              }
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151710','$.levelList[0].coinlist[2].coindescs[0].desc')]"
+                },
+                {
+                  "desc": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151710','$.levelList[0].coinlist[2].coindescs[1].desc')]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон <color=#fe6f01>Похотью</color>, равный (Потраченное количество [BoneNail:`Отвращённого`] × 10)% от итогового урона этой монеты"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Laceration:`Кровотечения`] за каждые 4 потраченных [BoneNail:`Отвращённого`] (До 5)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164313,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','151713','$.levelList')"
+      }
+    },
+    {
+      "id": 164703,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148503','$.levelList')"
+      }
+    },
+    {
+      "id": 164704,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148504','$.levelList')"
+      }
+    },
+    {
+      "id": 164705,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148505','$.levelList')"
+      }
+    },
+    {
+      "id": 164803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148603','$.levelList[0].name')]",
+          "desc": "[nxCenterLine]\n\nЕсли значение текущего [ConfessionSecondPhase:`Доказательства исповеди`] на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[BeforeAttack] Если значение текущего [ConfessionSecondPhase:`Доказательства исповеди`] на главной цели равно 5+ / 9, <color=#ff6000><mark=#ff000040><b><u>Количество целей +1 / +3 соответственно</u></b></mark></color>\n[WhenUse] Полностью тратит счётчик своей [ChargeNoir:`Презервации`], чтобы получить +2 к Силе монет\n\n[DefeatDuel] Получает 3 [Paralysis:`Паралича`]\n[DefeatDuel] Наносит на 70% меньше урона и не может Оглушить целей",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148603','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148709','$.levelList[0].name')]",
+          "desc": "※ Не вызывает активацию Защитных навыков цели\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[StartDuel] Если цель имеет [GoldenHideWarderThirdPhase:`Гулкий пульс`](;GoldenHideWarderFirstPhase) или [GoldenFabricWarderThirdPhase:`Безмолвие`](;GoldenFabricWarderFirstPhase), <color=#ff6000><mark=#ff000040><b><u>Сила в столкновении -20</u></b></mark></color>\n[DefeatDuel] Не может Оглушить цель или опустить её <color=#00ff9c>ОЗ</color> ниже 1\n[DefeatDuel] Получает 10 [Vulnerable:`Уязвимости`] на этот и следующий ход\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Теряет 50% имеющихся <color=#366ffb>OЗ Щита</color></u></b></mark></color> в конце атаки этим навыком",
+          "coinlist": [
+            {
+              "@References": {
+                "coindescs": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148709','$.levelList[0].coinlist[0].coindescs')"
+              }
+            },
+            {
+              "@References": {
+                "coindescs": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148709','$.levelList[0].coinlist[1].coindescs')"
+              }
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148709','$.levelList[0].coinlist[2].coindescs[0].desc')]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>200%</u></b></mark></color> от текущих <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148607','$.levelList[0].name')]",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n※ <b>Надзиратель</b> не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\nЕсли значение текущего [ConfessionSecondPhase:`Доказательства исповеди`] на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет [GoldenFabricWarderSecondPhase:`Безмолвие`](;GoldenFabricWarderFirstPhase)</u></b></mark></color>: Итоговая сила -10, Сила в столкновении -10\n\n[WhenUse] Полностью тратит счётчик своей [ChargeNoir:`Презервации`], чтобы получить +2 к Силе монет\n[WhenUse] Тратит до 40 [SpreadingVoiceSecondPhase:`Божественности обсидианового бога`], чтобы получить +3 к Итоговой силе и нанести на 50% больше урона\n\n[WhenUse] Наносит на (Оставшееся значение [SpreadingVoiceSecondPhase:`Божественности обсидианового бога`])% больше урона; после этого теряет её всю в конце атаки и она превращается обратно в [EncompassingVoiceSecondPhase:`Голос обсидианового бога`]\n- [DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Не теряет</u></b></mark></color> [SpreadingVoiceSecondPhase:`Божественность обсидианового бога`]\n\n[DefeatDuel] Получает 5 [Paralysis:`Параличей`]\n[DefeatDuel] Наносит на 75% меньше урона и не может Оглушить целей\n\n[EndSkill] Заканчивает этот ход и получает 2 [Vulnerable:`Уязвимости`] на следующий ход",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148607','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164903,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148703','$.levelList')"
+      }
+    },
+    {
+      "id": 164907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148707','$.levelList[0].name')]",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\nНаносит на 5% больше урона за каждого [ConfessionThirdPhase:`〜`] на цели (До 45%; для каждой цели отдельно)\n\nЕсли значение текущего [ConfessionThirdPhase:`〜`] на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет [GoldenFabricWarderThirdPhase:`Безмолвие`](;GoldenFabricWarderFirstPhase)</u></b></mark></color>:\n- Итоговая сила -10, Сила в столкновении -10\n- Все Грешники получают <color=#366ffb>OЗ Щита</color> во время получения урона от этого навыка, равные 50% от их максимальных <color=#00ff9c>ОЗ</color>\n\n[WhenUse] Полностью тратит счётчик своей [ChargeNoir:`Презервации`], чтобы получить +2 к Силе монет\n[WhenUse] Тратит до 40 [SpreadingVoiceThirdPhase:`Божественности обсидианового бога`](;SpreadingVoiceSecondPhase), чтобы получить +3 к Итоговой силе и нанести на 50% больше урона\n\n[WhenUse] Наносит на (Оставшееся значение [SpreadingVoiceThirdPhase:`Божественности обсидианового бога`](;SpreadingVoiceSecondPhase))% больше урона; после этого теряет её всю в конце атаки и она превращается обратно в [EncompassingVoiceThirdPhase:`Голос обсидианового бога`](;EncompassingVoiceSecondPhase)\n- [DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Не теряет</u></b></mark></color> [SpreadingVoiceThirdPhase:`Божественность обсидианового бога`](;SpreadingVoiceSecondPhase)\n\n[DefeatDuel] Получает 5 [Paralysis:`Параличей`]\n[DefeatDuel] Наносит на 90% меньше урона и не может Оглушить целей\n\n[EndSkill] Заканчивает этот ход и получает 2 [Vulnerable:`Уязвимости`] на следующий ход",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148707','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 163701,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150301','$.levelList')"
+      }
+    },
+    {
+      "id": 163702,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150302','$.levelList')"
+      }
+    },
+    {
+      "id": 163703,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150303','$.levelList')"
+      }
+    },
+    {
+      "id": 163704,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150304','$.levelList')"
+      }
+    },
+    {
+      "id": 163705,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150305','$.levelList')"
+      }
+    },
+    {
+      "id": 163706,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150306','$.levelList')"
+      }
+    },
+    {
+      "id": 163707,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150307','$.levelList')"
+      }
+    },
+    {
+      "id": 163708,
+      "@References": {
+        "levelList": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p2.json','150308','$.levelList')"
+      }
+    },
+    {
+      "id": 164701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148501','$.levelList[0].name')]",
+          "desc": "[WhenUse] Итоговая сила +2 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 8)\n[WhenUse] Если счётчик своей [ChargeNoir:`Презервации`] равен 10 и более, Сила в столкновении +1\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 3\n[DefeatDuel] Не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148501','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148502','$.levelList[0].name')]",
+          "desc": "[WhenUse] Итоговая сила +3 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 12)\n[WhenUse] Если счётчик своей [ChargeNoir:`Презервации`] равен 15 и более, то тратит 5 его единиц, чтобы получить +2 к Итоговой силе\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 5\n[DefeatDuel] Не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148502','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148605','$.levelList[0].name')]",
+          "desc": "Если значение текущего [ConfessionSecondPhase:`Доказательства исповеди`] на цели равно 9, Итоговая сила +2\n\n[WhenUse] Тратит до 15 [SpreadingVoiceSecondPhase:`Божественности обсидианового бога`], чтобы получить +1 к Итоговой силе и нанести на 15% больше урона\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 4\n[DefeatDuel] Наносит на 70% меньше урона и не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148605','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148606','$.levelList[0].name')]",
+          "desc": "Если значение текущего [ConfessionSecondPhase:`Доказательства исповеди`] на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n\n[WhenUse] Тратит до 15 [SpreadingVoiceSecondPhase:`Божественности обсидианового бога`], чтобы получить +2 к Итоговой силе и нанести на 30% больше урона\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 4\n[DefeatDuel] Наносит на 70% меньше урона и не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148606','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148705','$.levelList[0].name')]",
+          "desc": "Если значение текущего [ConfessionThirdPhase:`〜`] на цели равно 9, Итоговая сила +2\n\n[WhenUse] Тратит до 15 [SpreadingVoiceThirdPhase:`Божественности обсидианового бога`](;SpreadingVoiceSecondPhase), чтобы получить +1 к Итоговой силе и нанести на 15% больше урона\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 5\n[DefeatDuel] Наносит на 70% меньше урона и не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148705','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148706','$.levelList[0].name')]",
+          "desc": "Если значение текущего [ConfessionThirdPhase:`〜`] на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n\n[WhenUse] Тратит до 15 [SpreadingVoiceThirdPhase:`Божественности обсидианового бога`](;SpreadingVoiceSecondPhase), чтобы получить +2 к Итоговой силе и нанести на 30% больше урона\n[WhenUse] Повышает счётчик своей [ChargeNoir:`Презервации`] на 6\n[DefeatDuel] Наносит на 70% меньше урона и не может Оглушить цель",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148706','$.levelList[0].coinlist')"
+          }
+        }
+      ]
+    },
+    {
+      "id": 164908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "[@Reference:DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148708','$.levelList[0].name')]",
+          "desc": "※ Нацеливется на Грешника, имеющего [RestrainingNailThirdPhase:`Гвозди[TabExplain] 【Исключение】`]\n※ Не вызывает активацию Защитных навыков цели\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[CantChangeTarget]\n- Однако Грешник с [GoldenHideWarderThirdPhase:`Гулким пульсом`](;GoldenHideWarderFirstPhase) <color=#ff6000><mark=#ff000040><b><u>может перехватить этот навык</u></b></mark></color> независимо от своей Скорости\n\n[WhenUse] Если цель имеет [GoldenHideWarderThirdPhase:`Гулкий пульс`](;GoldenHideWarderFirstPhase), Сила в столкновении -25\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Если цель имеет [GoldenHideWarderThirdPhase:`Гулкий пульс`](;GoldenHideWarderFirstPhase), то </u></b></mark></color>она получает <color=#366ffb>OЗ Щита</color> в размере 250% от своих максимальных <color=#00ff9c>ОЗ</color> во время получения урона от этого навыка\n[DefeatDuel] Получает 5 [Vulnerable:`Уязвимости`] на следующий ход\n\n[EndBattle] Теряет всю оставшуюся [SpreadingVoiceThirdPhase:`Божественность обсидианового бога`](;SpreadingVoiceSecondPhase), превращая её в [EncompassingVoiceThirdPhase:`Голос обсидианового бога`](;EncompassingVoiceSecondPhase)",
+          "@References": {
+            "coinlist": "DataListRelativeJsonPath('Skills_Abnormality-a1c10p3.json','148708','$.levelList[0].coinlist')"
+          }
+        }
+      ]
     }
   ]
 }

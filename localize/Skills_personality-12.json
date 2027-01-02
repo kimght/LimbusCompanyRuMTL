@@ -3584,7 +3584,7 @@
         {
           "level": 1,
           "name": "Завязывание свободных концов нити",
-          "desc": "<b>[SupportAlly:`Двойственный`] навык</b>\n\n※ Внешние эффекты не могут вызвать повторное использование этого навыка\n\n[BeforeUse] Получает другую [@Tuple(RougeGregRed,RougeGregYellow,RougeGregBlue):`Нить`](#f8c200) на другую в зависимости от текущей:\n- [RougeGregRed:`Рубиновая нить желания`] → [RougeGregYellow:`Золотая нить жажды`]\n- [RougeGregYellow:`Золотая нить жажды`] → [RougeGregBlue:`Сапфировая нить комфорта`]\n- [RougeGregBlue:`Сапфировая нить комфорта`] → [RougeGregRed:`Рубиновая нить желания`]\n- Отсутствует → [RougeGregRed:`Рубиновая нить желания`]",
+          "desc": "<b>[SupportAlly:`Двойственный`] навык</b>\n\n※ Внешние эффекты не могут вызвать повторное использование этого навыка\n\n[BeforeUse] Получает другую [@Tuple(RougeGregRed,RougeGregYellow,RougeGregBlue):`Нить`](#f8c200) в зависимости от текущей:\n- [RougeGregRed:`Рубиновая нить желания`] → [RougeGregYellow:`Золотая нить жажды`]\n- [RougeGregYellow:`Золотая нить жажды`] → [RougeGregBlue:`Сапфировая нить комфорта`]\n- [RougeGregBlue:`Сапфировая нить комфорта`] → [RougeGregRed:`Рубиновая нить желания`]\n- Отсутствует → [RougeGregRed:`Рубиновая нить желания`]",
           "coinlist": [
             {
               "coindescs": [

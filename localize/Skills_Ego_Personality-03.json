@@ -1052,6 +1052,262 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2031111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 для (Число грехов в наибольшем резонансе) Идентичностей на поле боя с самым ранним порядковым номером в команде\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × 5)% больше урона по главной цели (До 40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "<style=\"highlight\">Сила в столкновении +1 за каждые 6 единиц в сумме силы своего [Breath:`Дыхания`] и [Vibration:`Тремора`] на всех целях этого ЭГО Навыка (До 3)</style>\n[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 для (Число грехов в наибольшем резонансе) Идентичностей на поле боя с самым ранним порядковым номером в команде\n<style=\"highlight\">[BeforeAttack] Получает (Количество ходов, которые Дон Кихот провела на поле боя) [Breath:`Дыхания`] (До 10)</style>\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × <style=\"highlight\">10</style>)% больше урона по главной цели (До <style=\"highlight\">80%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "Сила в столкновении +1 за каждые 6 единиц в сумме силы своего [Breath:`Дыхания`] и [Vibration:`Тремора`] на всех целях этого ЭГО Навыка (До <style=\"highlight\">4</style>)\n[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 для (Число грехов в наибольшем резонансе <style=\"highlight\">+ 3</style>) Идентичностей на поле боя с самым ранним порядковым номером в команде\n[BeforeAttack] Получает (Количество ходов, которые Дон Кихот провела на поле боя + <style=\"highlight\">4</style>) [Breath:`Дыхания`] (До 10)\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">3</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × <style=\"highlight\">20</style>)% больше урона по главной цели (До <style=\"highlight\">120%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2031121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "[CantIdentify] (Случайные цели)\n[BeforeAttack] Базовая сила -4 за каждую расколотую в столкновении [SuperCoin:`Вечную монету`] (До -12)\n[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 всем Идентичностям включая себя\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × 5)% больше урона по главной цели (До 40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Даёт 1 [OvertimePayDonQuixote:`Доплату за работу в праздничные дни`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "[CantIdentify] (Случайные цели)\n<style=\"highlight\">Сила в столкновении +1 за каждые 6 единиц в сумме силы своего [Breath:`Дыхания`] и [Vibration:`Тремора`] на всех целях этого ЭГО Навыка (До 3)</style>\n[BeforeAttack] Базовая сила -4 за каждую расколотую в столкновении [SuperCoin:`Вечную монету`] (До -12)\n[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 всем Идентичностям включая себя\n<style=\"highlight\">[BeforeAttack] При 30 и более [Breath:`Дыхания`] тратит 10 его единиц, чтобы нанести на 20% больше урона</style>\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">2</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × <style=\"highlight\">10</style>)% больше урона по главной цели (До <style=\"highlight\">80%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Даёт 1 [OvertimePayDonQuixote:`Доплату за работу в праздничные дни`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "ТВ-Спецвыпуск: Рождественская смена",
+          "abName": "Десятый олень",
+          "desc": "[CantIdentify] (Случайные цели)\nСила в столкновении +1 за каждые 6 единиц в сумме силы своего [Breath:`Дыхания`] и [Vibration:`Тремора`] на всех целях этого ЭГО Навыка (До <style=\"highlight\">4</style>)\n[BeforeAttack] Базовая сила -4 за каждую расколотую в столкновении [SuperCoin:`Вечную монету`] (До -12)\n[BeforeAttack] Повышает счётчик [Breath:`Дыхания`] на 4 всем Идентичностям включая себя\n[BeforeAttack] При 30 и более [Breath:`Дыхания`] тратит 10 его единиц, чтобы нанести на 20% больше урона\n[EndSkill] Даёт 2 [OvertimePayDonQuixote:`Доплаты за работу в праздничные дни`] всем Идентичностям и всем противникам, на кооторых можно нацелиться (Частям противников в фокусированных битвах)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик [Vibration:`Тремора`] на <style=\"highlight\">3</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:`Тремора`]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin:`Вечная монета`]"
+                },
+                {
+                  "desc": "На (Количество ходов, которые Дон Кихот провела на поле боя × <style=\"highlight\">20</style>)% больше урона по главной цели (До <style=\"highlight\">120%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:`Провоцирует Тремор`] и понижает его счётчик на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Даёт 1 [OvertimePayDonQuixote:`Доплату за работу в праздничные дни`]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [IndigoTakeDamageUp:`Уязвимость к Гордыне`] и 1 [AmberTakeDamageUp:`Уязвимость к Лености`] на этот и следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

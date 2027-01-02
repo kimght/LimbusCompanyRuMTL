@@ -566,7 +566,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Начинание",
+          "name": "Набор оборотов",
           "desc": "[StartBattle]\n- <color=#ff6000><mark color=#ff000040><b><u>Получает <color=#366ffb>OЗ Щита</color> в размере 30% от своих максимальных <color=#00ff9c>ОЗ</color></color></mark></b></u>\n- Повышает счётчик своей [ChargeKhaki:`Инерции течения`] до максимума\n- Получает 1 [SpreadingDye] на следующий ход",
           "coinlist": [
             {
